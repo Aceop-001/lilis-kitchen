@@ -2,8 +2,8 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-11-29T05:37:15+05:30",
- "repo_count": 471,
+ "metadata_refreshed": "2026-11-30T05:35:03+05:30",
+ "repo_count": 476,
  "category_count": 18,
  "categories": [
   {
@@ -24,7 +24,7 @@
    "id": "03-llm-inference-local-ai-and-model-serving",
    "title": "🧠 LLM inference, local AI, and model serving",
    "description": "Tools for running, serving, and optimizing AI models locally or on your own infrastructure.",
-   "count": 32,
+   "count": 33,
    "file": "catalog/categories/03-llm-inference-local-ai-and-model-serving.json"
   },
   {
@@ -59,14 +59,14 @@
    "id": "08-databases-storage-backups-and-synchronization",
    "title": "💾 Databases, storage, backups, and synchronization",
    "description": "Databases, storage engines, backup tools, and file synchronization.",
-   "count": 19,
+   "count": 20,
    "file": "catalog/categories/08-databases-storage-backups-and-synchronization.json"
   },
   {
    "id": "09-security-privacy-and-reverse-engineering",
    "title": "🔐 Security, privacy, and reverse engineering",
    "description": "Security, privacy, and reverse-engineering tools.",
-   "count": 54,
+   "count": 55,
    "file": "catalog/categories/09-security-privacy-and-reverse-engineering.json"
   },
   {
@@ -87,7 +87,7 @@
    "id": "12-self-hosted-applications-and-infrastructure",
    "title": "🏠 Self-hosted applications and infrastructure",
    "description": "Self-hosted applications and infrastructure you can run yourself.",
-   "count": 32,
+   "count": 34,
    "file": "catalog/categories/12-self-hosted-applications-and-infrastructure.json"
   },
   {
