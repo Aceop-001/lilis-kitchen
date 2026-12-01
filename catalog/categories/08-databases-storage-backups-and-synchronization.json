@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-11-30T05:35:03+05:30",
+ "metadata_refreshed": "2026-12-01T05:39:41+05:30",
  "category": "💾 Databases, storage, backups, and synchronization",
  "category_id": "08-databases-storage-backups-and-synchronization",
- "repo_count": 20,
+ "repo_count": 21,
  "repositories": [
   {
    "name": "benbjohnson/litestream",
@@ -39,7 +39,7 @@
    "description": "ClickHouse® is a real-time analytics database management system",
    "description_source": "github",
    "language": "C++",
-   "stars": 51200,
+   "stars": 51300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -56,6 +56,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "infino-ai/infino",
+   "url": "https://github.com/infino-ai/infino",
+   "category": "💾 Databases, storage, backups, and synchronization",
+   "category_id": "08-databases-storage-backups-and-synchronization",
+   "description": "Search library with full-text, vector and SQL indexes inside Parquet. ~2× faster than Lucene on top-k.",
+   "description_source": "github",
+   "language": "Rust",
+   "stars": 172,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "kividbio/kividb",
    "url": "https://github.com/kividbio/kividb",
    "category": "💾 Databases, storage, backups, and synchronization",
@@ -63,7 +75,7 @@
    "description": "A fast, multi-threaded Redis® and Valkey alternative written in Rust: drop-in compatible, with full-text and vector search built in",
    "description_source": "github",
    "language": "Rust",
-   "stars": 1600,
+   "stars": 1700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +207,7 @@
    "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 115600,
+   "stars": 115700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -207,7 +219,7 @@
    "description": "Open Source Continuous File Synchronization",
    "description_source": "github",
    "language": "Go",
-   "stars": 91000,
+   "stars": 91100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -243,7 +255,7 @@
    "description": "Peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 129,
+   "stars": 146,
    "archived": false,
    "metadata_status": "live"
   }
