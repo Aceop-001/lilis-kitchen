@@ -2,8 +2,8 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-01T05:39:41+05:30",
- "repo_count": 480,
+ "metadata_refreshed": "2026-12-02T05:34:21+05:30",
+ "repo_count": 485,
  "category_count": 18,
  "categories": [
   {
@@ -38,7 +38,7 @@
    "id": "05-ai-coding-assistants-and-developer-productivity",
    "title": "💻 AI coding assistants and developer productivity",
    "description": "AI coding assistants and tools that make developers more productive.",
-   "count": 23,
+   "count": 24,
    "file": "catalog/categories/05-ai-coding-assistants-and-developer-productivity.json"
   },
   {
@@ -52,7 +52,7 @@
    "id": "07-apis-mcp-servers-and-integrations",
    "title": "🔌 APIs, MCP servers, and integrations",
    "description": "API tooling, Model Context Protocol (MCP) servers, and service integrations.",
-   "count": 15,
+   "count": 16,
    "file": "catalog/categories/07-apis-mcp-servers-and-integrations.json"
   },
   {
@@ -73,14 +73,14 @@
    "id": "10-programming-languages-compilers-and-developer-tooling",
    "title": "🧰 Programming languages, compilers, and developer tooling",
    "description": "Programming languages, compilers, and developer tooling.",
-   "count": 39,
+   "count": 40,
    "file": "catalog/categories/10-programming-languages-compilers-and-developer-tooling.json"
   },
   {
    "id": "11-web-development-and-application-frameworks",
    "title": "🌐 Web development and application frameworks",
    "description": "Web development and application frameworks.",
-   "count": 26,
+   "count": 27,
    "file": "catalog/categories/11-web-development-and-application-frameworks.json"
   },
   {
@@ -115,7 +115,7 @@
    "id": "16-useful-command-line-tools-and-small-utilities",
    "title": "🐚 Useful command-line tools and small utilities",
    "description": "Handy command-line tools and small utilities.",
-   "count": 47,
+   "count": 48,
    "file": "catalog/categories/16-useful-command-line-tools-and-small-utilities.json"
   },
   {

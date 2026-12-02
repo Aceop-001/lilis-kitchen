@@ -61,9 +61,9 @@ Matches span categories: 🤖 AI agents and agent frameworks (2); 📖 RAG, vect
 
 ## 📚 The Vault
 
-**480 unique repositories** across **18 categories**.
+**485 unique repositories** across **18 categories**.
 
-**Last metadata refresh:** 2026-12-01 05:39 IST
+**Last metadata refresh:** 2026-12-02 05:34 IST
 
 **Main project areas:** 🤖 AI agents and agent frameworks · 🧩 Agent skills, reusable instructions, and tool integrations · 🧠 LLM inference, local AI, and model serving · 📖 RAG, vector search, and knowledge management · 💻 AI coding assistants and developer productivity · ⚡ Automation, workflows, and scripting · 🔌 APIs, MCP servers, and integrations · 💾 Databases, storage, backups, and synchronization · 🔐 Security, privacy, and reverse engineering · 🧰 Programming languages, compilers, and developer tooling · 🌐 Web development and application frameworks · 🏠 Self-hosted applications and infrastructure · 🔍 Observability, testing, and debugging · 📊 Data engineering and analytics · 🎓 Research tools, documentation, and learning resources · 🐚 Useful command-line tools and small utilities · 🗽 Digital independence and long-term personal infrastructure · 📁 Security, privacy, and reverse engineering
 
@@ -75,18 +75,18 @@ Star counts and primary languages come from GitHub at refresh time. Descriptions
 2. [🧩 Agent skills, reusable instructions, and tool integrations](#-agent-skills-reusable-instructions-and-tool-integrations) (17)
 3. [🧠 LLM inference, local AI, and model serving](#-llm-inference-local-ai-and-model-serving) (33)
 4. [📖 RAG, vector search, and knowledge management](#-rag-vector-search-and-knowledge-management) (19)
-5. [💻 AI coding assistants and developer productivity](#-ai-coding-assistants-and-developer-productivity) (23)
+5. [💻 AI coding assistants and developer productivity](#-ai-coding-assistants-and-developer-productivity) (24)
 6. [⚡ Automation, workflows, and scripting](#-automation-workflows-and-scripting) (14)
-7. [🔌 APIs, MCP servers, and integrations](#-apis-mcp-servers-and-integrations) (15)
+7. [🔌 APIs, MCP servers, and integrations](#-apis-mcp-servers-and-integrations) (16)
 8. [💾 Databases, storage, backups, and synchronization](#-databases-storage-backups-and-synchronization) (21)
 9. [🔐 Security, privacy, and reverse engineering](#-security-privacy-and-reverse-engineering) (55)
-10. [🧰 Programming languages, compilers, and developer tooling](#-programming-languages-compilers-and-developer-tooling) (39)
-11. [🌐 Web development and application frameworks](#-web-development-and-application-frameworks) (26)
+10. [🧰 Programming languages, compilers, and developer tooling](#-programming-languages-compilers-and-developer-tooling) (40)
+11. [🌐 Web development and application frameworks](#-web-development-and-application-frameworks) (27)
 12. [🏠 Self-hosted applications and infrastructure](#-self-hosted-applications-and-infrastructure) (35)
 13. [🔍 Observability, testing, and debugging](#-observability-testing-and-debugging) (23)
 14. [📊 Data engineering and analytics](#-data-engineering-and-analytics) (20)
 15. [🎓 Research tools, documentation, and learning resources](#-research-tools-documentation-and-learning-resources) (29)
-16. [🐚 Useful command-line tools and small utilities](#-useful-command-line-tools-and-small-utilities) (47)
+16. [🐚 Useful command-line tools and small utilities](#-useful-command-line-tools-and-small-utilities) (48)
 17. [🗽 Digital independence and long-term personal infrastructure](#-digital-independence-and-long-term-personal-infrastructure) (26)
 18. [📁 Security, privacy, and reverse engineering](#-security-privacy-and-reverse-engineering) (1)
 
@@ -100,7 +100,7 @@ Frameworks and toolkits for building autonomous AI agents and multi-agent workfl
 
 The self-managing agent platform
 
-⭐ Stars: 43.3k  
+⭐ Stars: 43.4k  
 💻 Language: Python  
 🔗 [github.com/agno-agi/agno](https://github.com/agno-agi/agno)
 
@@ -108,7 +108,7 @@ The self-managing agent platform
 
 Browser Use: open source browser agent infrastructure
 
-⭐ Stars: 122.4k  
+⭐ Stars: 122.5k  
 💻 Language: Python  
 🔗 [github.com/browser-use/browser-use](https://github.com/browser-use/browser-use)
 
@@ -116,7 +116,7 @@ Browser Use: open source browser agent infrastructure
 
 Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console
 
-⭐ Stars: 228  
+⭐ Stars: 244  
 💻 Language: Go  
 🔗 [github.com/codegeek04/agent-desktop-fleet](https://github.com/codegeek04/agent-desktop-fleet)
 
@@ -132,15 +132,15 @@ Framework for orchestrating role-playing, autonomous AI agents. By fostering col
 
 Towards a More Autonomous Agent System
 
-⭐ Stars: 24.9k  
+⭐ Stars: 25k  
 💻 Language: TypeScript  
 🔗 [github.com/deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)
 
 ### 6. [developing-gamer/agent-sim](https://github.com/developing-gamer/agent-sim)
 
-iOS simulators for AI agents, on Linux. The agent layer for x86Sim.
+iOS simulators for AI agents, on Linux VMs (No GPU).
 
-⭐ Stars: 650  
+⭐ Stars: 676  
 💻 Language: Rust  
 🔗 [github.com/developing-gamer/agent-sim](https://github.com/developing-gamer/agent-sim)
 
@@ -204,7 +204,7 @@ Let agents control any remote computer, anytime, anywhere. Self-hosted AI agent 
 
 Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design sys…
 
-⭐ Stars: 839  
+⭐ Stars: 865  
 💻 Language: TypeScript  
 🔗 [github.com/JimLiu/open-artifact](https://github.com/JimLiu/open-artifact)
 
@@ -220,7 +220,7 @@ Poki uses your iPhone like you do. An open-source agent app that runs on your iP
 
 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。
 
-⭐ Stars: 6.9k  
+⭐ Stars: 7k  
 💻 Language: TypeScript  
 🔗 [github.com/kkkkhazix/agent-autoloop](https://github.com/kkkkhazix/agent-autoloop)
 
@@ -228,7 +228,7 @@ Poki uses your iPhone like you do. An open-source agent app that runs on your iP
 
 Build resilient agents.
 
-⭐ Stars: 45.6k  
+⭐ Stars: 45.7k  
 💻 Language: Python  
 🔗 [github.com/langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)
 
@@ -252,7 +252,7 @@ Mastra is the modern TypeScript framework for AI-powered applications and agents
 
 The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
 
-⭐ Stars: 69.8k  
+⭐ Stars: 69.9k  
 💻 Language: Python  
 🔗 [github.com/mem0ai/mem0](https://github.com/mem0ai/mem0)
 
@@ -292,7 +292,7 @@ A lightweight, powerful framework for multi-agent workflows
 
 🙌 OpenHands: AI-Driven Development
 
-⭐ Stars: 94.6k  
+⭐ Stars: 94.7k  
 💻 Language: TypeScript  
 🔗 [github.com/openhands/openhands](https://github.com/openhands/openhands)
 
@@ -316,7 +316,7 @@ AgentRun is an open-source agent operating system that supercharges your agents.
 
 A browser built for agents - no focus stealing, a tiny footprint, all tabs in one view.
 
-⭐ Stars: 303  
+⭐ Stars: 304  
 💻 Language: Swift  
 🔗 [github.com/paul-nameless/agweb](https://github.com/paul-nameless/agweb)
 
@@ -364,7 +364,7 @@ SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM 
 
 Computer use CLI for AI agents
 
-⭐ Stars: 27.5k  
+⭐ Stars: 27.7k  
 💻 Language: Rust  
 🔗 [github.com/vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop)
 
@@ -372,7 +372,7 @@ Computer use CLI for AI agents
 
 An on-device AI agent for Android that operates apps and the web to get things done for you.
 
-⭐ Stars: 10.4k  
+⭐ Stars: 10.6k  
 💻 Language: Kotlin  
 🔗 [github.com/wangzan101/mika](https://github.com/wangzan101/mika)
 
@@ -411,7 +411,7 @@ AGENTS.md — a simple, open format for guiding coding agents
 
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing rout…
 
-⭐ Stars: 157.6k  
+⭐ Stars: 157.8k  
 💻 Language: TypeScript  
 🔗 [github.com/anthropics/claude-code](https://github.com/anthropics/claude-code)
 
@@ -419,7 +419,7 @@ Claude Code is an agentic coding tool that lives in your terminal, understands y
 
 Public repository for Agent Skills
 
-⭐ Stars: 202.8k  
+⭐ Stars: 203.3k  
 💻 Language: Python  
 🔗 [github.com/anthropics/skills](https://github.com/anthropics/skills)
 
@@ -427,7 +427,7 @@ Public repository for Agent Skills
 
 Agent skill: describe your stack in a sentence, get an architecture diagram with official logos
 
-⭐ Stars: 3k  
+⭐ Stars: 3.1k  
 💻 Language: TypeScript  
 🔗 [github.com/caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)
 
@@ -435,7 +435,7 @@ Agent skill: describe your stack in a sentence, get an architecture diagram with
 
 A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
 
-⭐ Stars: 80.7k  
+⭐ Stars: 80.8k  
 💻 Language: Python  
 🔗 [github.com/composiohq/awesome-claude-skills](https://github.com/composiohq/awesome-claude-skills)
 
@@ -443,7 +443,7 @@ A curated list of awesome Claude Skills, resources, and tools for customizing Cl
 
 Turn one image of anything into a 3D sculpt measured against that image: registered views, map-fitting passes, Blender replay and timelap…
 
-⭐ Stars: 364  
+⭐ Stars: 378  
 💻 Language: Python  
 🔗 [github.com/gokayfem/image-to-sculpt](https://github.com/gokayfem/image-to-sculpt)
 
@@ -451,7 +451,7 @@ Turn one image of anything into a 3D sculpt measured against that image: registe
 
 An open-source AI agent that brings the power of Gemini directly into your terminal.
 
-⭐ Stars: 109.4k  
+⭐ Stars: 109.5k  
 💻 Language: TypeScript  
 🔗 [github.com/google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)
 
@@ -459,7 +459,7 @@ An open-source AI agent that brings the power of Gemini directly into your termi
 
 Keep your coding agent up to date with the latest web best practices
 
-⭐ Stars: 28.1k  
+⭐ Stars: 28.4k  
 💻 Language: Unknown  
 🔗 [github.com/googlechrome/modern-web-guidance](https://github.com/googlechrome/modern-web-guidance)
 
@@ -467,7 +467,7 @@ Keep your coding agent up to date with the latest web best practices
 
 A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding compan…
 
-⭐ Stars: 59.1k  
+⭐ Stars: 59.2k  
 💻 Language: Python  
 🔗 [github.com/hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)
 
@@ -475,7 +475,7 @@ A hand-picked collection of the finest of resources for the most awesome of agen
 
 An agentic skills framework & software development methodology that works.
 
-⭐ Stars: 330.8k  
+⭐ Stars: 330.6k  
 💻 Language: Shell  
 🔗 [github.com/obra/superpowers](https://github.com/obra/superpowers)
 
@@ -483,7 +483,7 @@ An agentic skills framework & software development methodology that works.
 
 Lightweight coding agent that runs in your terminal
 
-⭐ Stars: 136.9k  
+⭐ Stars: 137k  
 💻 Language: Rust  
 🔗 [github.com/openai/codex](https://github.com/openai/codex)
 
@@ -546,7 +546,7 @@ Tools for running, serving, and optimizing AI models locally or on your own infr
 
 Open full-duplex voice models that hear your tone and speak with one. One GPU with vLLM-Omni, or fully offline on a Mac with MLX. Zero-sh…
 
-⭐ Stars: 635  
+⭐ Stars: 666  
 💻 Language: Python  
 🔗 [github.com/adventists-ai/sophon-realtime](https://github.com/adventists-ai/sophon-realtime)
 
@@ -554,7 +554,7 @@ Open full-duplex voice models that hear your tone and speak with one. One GPU wi
 
 Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pur…
 
-⭐ Stars: 4.2k  
+⭐ Stars: 4.6k  
 💻 Language: Assembly  
 🔗 [github.com/alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
 
@@ -562,7 +562,7 @@ Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch M
 
 Live, multi-camera object tracking with SAM3, SAM 2 and EdgeTAM, on one GPU or many. One model per GPU serves every camera: faster than t…
 
-⭐ Stars: 294  
+⭐ Stars: 295  
 💻 Language: Python  
 🔗 [github.com/aryamandarda/tamserve](https://github.com/aryamandarda/tamserve)
 
@@ -570,7 +570,7 @@ Live, multi-camera object tracking with SAM3, SAM 2 and EdgeTAM, on one GPU or m
 
 The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails…
 
-⭐ Stars: 64.2k  
+⭐ Stars: 64.3k  
 💻 Language: Python  
 🔗 [github.com/berriai/litellm](https://github.com/berriai/litellm)
 
@@ -578,7 +578,7 @@ The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in
 
 The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in th…
 
-⭐ Stars: 149.4k  
+⭐ Stars: 149.5k  
 💻 Language: Python  
 🔗 [github.com/comfy-org/comfyui](https://github.com/comfy-org/comfyui)
 
@@ -610,7 +610,7 @@ Tensor library for machine learning
 
 LLM inference in C/C++
 
-⭐ Stars: 136.8k  
+⭐ Stars: 136.9k  
 💻 Language: C++  
 🔗 [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
 
@@ -618,7 +618,7 @@ LLM inference in C/C++
 
 Port of OpenAI's Whisper model in C/C++
 
-⭐ Stars: 55.7k  
+⭐ Stars: 55.8k  
 💻 Language: C++  
 🔗 [github.com/ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)
 
@@ -626,7 +626,7 @@ Port of OpenAI's Whisper model in C/C++
 
 Haru: a low-latency, multilingual, full-duplex spoken dialogue model
 
-⭐ Stars: 902  
+⭐ Stars: 926  
 💻 Language: Python  
 🔗 [github.com/higurashi-ai/haru](https://github.com/higurashi-ai/haru)
 
@@ -642,7 +642,7 @@ Large Language Model Text Generation Inference *(archived)*
 
 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models…
 
-⭐ Stars: 169.4k  
+⭐ Stars: 169.5k  
 💻 Language: Python  
 🔗 [github.com/huggingface/transformers](https://github.com/huggingface/transformers)
 
@@ -674,7 +674,7 @@ GPU tensor unlock source for RTX 4090 and experimental RTX 4070 Ti SUPER; firmwa
 
 A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from…
 
-⭐ Stars: 54.1k  
+⭐ Stars: 54.2k  
 💻 Language: C  
 🔗 [github.com/justvugg/colibri](https://github.com/justvugg/colibri)
 
@@ -682,7 +682,7 @@ A hierarchical inference engine for frontier MoE models: hot experts on the GPU 
 
 See inside any GGUF: where two quantizations part ways, token by token, and what each sampler cuts. Live in your browser, powered by llam…
 
-⭐ Stars: 126  
+⭐ Stars: 127  
 💻 Language: TypeScript  
 🔗 [github.com/manuelgscom/inside-llm](https://github.com/manuelgscom/inside-llm)
 
@@ -714,7 +714,7 @@ Distribute and run LLMs with a single file.
 
 A 4.5M-parameter two-voice English text-to-speech model, trained from scratch
 
-⭐ Stars: 957  
+⭐ Stars: 966  
 💻 Language: Python  
 🔗 [github.com/n4ze3m/tiny-voca](https://github.com/n4ze3m/tiny-voca)
 
@@ -722,7 +722,7 @@ A 4.5M-parameter two-voice English text-to-speech model, trained from scratch
 
 Local LLM inference server for NVIDIA SM120/SM121 GPUs (incl. DGX Spark) that compiles models with PyTorch at build time and serves them… *(vault note)* *(renamed from nvidia/flare-local-inference)*
 
-⭐ Stars: 924  
+⭐ Stars: 929  
 💻 Language: Rust  
 🔗 [github.com/NVIDIA/hyperflare-inference](https://github.com/NVIDIA/hyperflare-inference)
 
@@ -738,7 +738,7 @@ TensorRT LLM provides users with an easy-to-use Python API to define Large Langu
 
 Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 
-⭐ Stars: 188.7k  
+⭐ Stars: 188.8k  
 💻 Language: Go  
 🔗 [github.com/ollama/ollama](https://github.com/ollama/ollama)
 
@@ -746,7 +746,7 @@ Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Ge
 
 User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 
-⭐ Stars: 159.9k  
+⭐ Stars: 160k  
 💻 Language: Svelte  
 🔗 [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui)
 
@@ -754,7 +754,7 @@ User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 
 Fast, accurate OCR with correctness assessment.
 
-⭐ Stars: 1.1k  
+⭐ Stars: 1.2k  
 💻 Language: TypeScript  
 🔗 [github.com/openbmb/minicpm-ocr](https://github.com/openbmb/minicpm-ocr)
 
@@ -770,7 +770,7 @@ The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token contex
 
 SGLang is a high-performance serving framework for large language models and multimodal models.
 
-⭐ Stars: 39.2k  
+⭐ Stars: 39.3k  
 💻 Language: Python  
 🔗 [github.com/sgl-project/sglang](https://github.com/sgl-project/sglang)
 
@@ -778,7 +778,7 @@ SGLang is a high-performance serving framework for large language models and mul
 
 Faster Whisper transcription with CTranslate2
 
-⭐ Stars: 27.1k  
+⭐ Stars: 27.2k  
 💻 Language: Python  
 🔗 [github.com/systran/faster-whisper](https://github.com/systran/faster-whisper)
 
@@ -794,7 +794,7 @@ Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8
 
 HyperFlow H3 Flash: Video Rebirth's 13.7B, 4- to 8-step compressed MiniMax-H3 for joint video and audio generation (INT8 and GGUF)
 
-⭐ Stars: 257  
+⭐ Stars: 260  
 💻 Language: Python  
 🔗 [github.com/video-rebirth/hyperflow-h3-flash](https://github.com/video-rebirth/hyperflow-h3-flash)
 
@@ -802,7 +802,7 @@ HyperFlow H3 Flash: Video Rebirth's 13.7B, 4- to 8-step compressed MiniMax-H3 fo
 
 A high-throughput and memory-efficient inference and serving engine for LLMs
 
-⭐ Stars: 97.9k  
+⭐ Stars: 98k  
 💻 Language: Python  
 🔗 [github.com/vllm-project/vllm](https://github.com/vllm-project/vllm)
 
@@ -841,7 +841,7 @@ Open-source AI orchestration framework for building context-engineered, producti
 
 Get your documents ready for gen AI
 
-⭐ Stars: 71.2k  
+⭐ Stars: 71.3k  
 💻 Language: Python  
 🔗 [github.com/docling-project/docling](https://github.com/docling-project/docling)
 
@@ -881,7 +881,7 @@ Developer-friendly OSS embedded retrieval library for multimodal AI. Search More
 
 The agent engineering platform.
 
-⭐ Stars: 150.2k  
+⭐ Stars: 150.3k  
 💻 Language: Python  
 🔗 [github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain)
 
@@ -984,7 +984,7 @@ aider is AI pair programming in your terminal
 
 The open source coding agent.
 
-⭐ Stars: 230.2k  
+⭐ Stars: 230.5k  
 💻 Language: TypeScript  
 🔗 [github.com/anomalyco/opencode](https://github.com/anomalyco/opencode)
 
@@ -992,7 +992,7 @@ The open source coding agent.
 
 The lossless, headless coding agent harness. One 7 MB static binary, four tools, plain stdin/stdout, no silent cuts.
 
-⭐ Stars: 102  
+⭐ Stars: 101  
 💻 Language: Go  
 🔗 [github.com/balanov/uncut](https://github.com/balanov/uncut)
 
@@ -1064,7 +1064,7 @@ ThinkRail is the agentic IDE that gets better every time you use it
 
 Real-time analytics dashboard for coding agents in your terminal: Claude Code, OpenAI Codex and Google Antigravity together. Every agent…
 
-⭐ Stars: 106  
+⭐ Stars: 110  
 💻 Language: Rust  
 🔗 [github.com/koorchik/swarmy](https://github.com/koorchik/swarmy)
 
@@ -1072,7 +1072,7 @@ Real-time analytics dashboard for coding agents in your terminal: Claude Code, O
 
 Visual Studio Code
 
-⭐ Stars: 195.9k  
+⭐ Stars: 196k  
 💻 Language: TypeScript  
 🔗 [github.com/microsoft/vscode](https://github.com/microsoft/vscode)
 
@@ -1092,7 +1092,15 @@ A framework for managing and maintaining multi-language pre-commit hooks.
 💻 Language: Python  
 🔗 [github.com/pre-commit/pre-commit](https://github.com/pre-commit/pre-commit)
 
-### 16. [roocodeinc/roo-code](https://github.com/roocodeinc/roo-code)
+### 16. [raine/draftmux](https://github.com/raine/draftmux)
+
+Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview
+
+⭐ Stars: 135  
+💻 Language: Rust  
+🔗 [github.com/raine/draftmux](https://github.com/raine/draftmux)
+
+### 17. [roocodeinc/roo-code](https://github.com/roocodeinc/roo-code)
 
 Roo Code gives you a whole dev team of AI agents in your code editor. *(archived)*
 
@@ -1100,7 +1108,7 @@ Roo Code gives you a whole dev team of AI agents in your code editor. *(archived
 💻 Language: TypeScript  
 🔗 [github.com/roocodeinc/roo-code](https://github.com/roocodeinc/roo-code)
 
-### 17. [rudderlabs/devbox](https://github.com/rudderlabs/devbox)
+### 18. [rudderlabs/devbox](https://github.com/rudderlabs/devbox)
 
 Open source autonomous engineering harness in your cloud. One sandbox per task, no real secrets inside.
 
@@ -1108,7 +1116,7 @@ Open source autonomous engineering harness in your cloud. One sandbox per task, 
 💻 Language: TypeScript  
 🔗 [github.com/rudderlabs/devbox](https://github.com/rudderlabs/devbox)
 
-### 18. [sandflow-ai/sand3d](https://github.com/sandflow-ai/sand3d)
+### 19. [sandflow-ai/sand3d](https://github.com/sandflow-ai/sand3d)
 
 3D modeling in Python, built for LLMs.
 
@@ -1116,15 +1124,15 @@ Open source autonomous engineering harness in your cloud. One sandbox per task, 
 💻 Language: HTML  
 🔗 [github.com/sandflow-ai/sand3d](https://github.com/sandflow-ai/sand3d)
 
-### 19. [skorokithakis/symphony](https://github.com/skorokithakis/symphony)
+### 20. [skorokithakis/symphony](https://github.com/skorokithakis/symphony)
 
 A self-hosted web UI that runs your coding agent on tickets, in a sandbox, on your own machine.
 
-⭐ Stars: 53  
+⭐ Stars: 64  
 💻 Language: Python  
 🔗 [github.com/skorokithakis/symphony](https://github.com/skorokithakis/symphony)
 
-### 20. [tabbyml/tabby](https://github.com/tabbyml/tabby)
+### 21. [tabbyml/tabby](https://github.com/tabbyml/tabby)
 
 Self-hosted AI coding assistant
 
@@ -1132,7 +1140,7 @@ Self-hosted AI coding assistant
 💻 Language: Rust  
 🔗 [github.com/tabbyml/tabby](https://github.com/tabbyml/tabby)
 
-### 21. [tals/corgi](https://github.com/tals/corgi)
+### 22. [tals/corgi](https://github.com/tals/corgi)
 
 Happy helper for your terminal
 
@@ -1140,19 +1148,19 @@ Happy helper for your terminal
 💻 Language: TypeScript  
 🔗 [github.com/tals/corgi](https://github.com/tals/corgi)
 
-### 22. [yamadashy/repomix](https://github.com/yamadashy/repomix)
+### 23. [yamadashy/repomix](https://github.com/yamadashy/repomix)
 
 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your co…
 
-⭐ Stars: 29.5k  
+⭐ Stars: 29.6k  
 💻 Language: TypeScript  
 🔗 [github.com/yamadashy/repomix](https://github.com/yamadashy/repomix)
 
-### 23. [zed-industries/zed](https://github.com/zed-industries/zed)
+### 24. [zed-industries/zed](https://github.com/zed-industries/zed)
 
 Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
 
-⭐ Stars: 96.1k  
+⭐ Stars: 96.2k  
 💻 Language: Rust  
 🔗 [github.com/zed-industries/zed](https://github.com/zed-industries/zed)
 
@@ -1175,7 +1183,7 @@ AI Agents & MCPs & AI Workflow Automation • (\~400 MCP servers for AI agents) 
 
 Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate eve…
 
-⭐ Stars: 71.6k  
+⭐ Stars: 71.7k  
 💻 Language: Python  
 🔗 [github.com/ansible/ansible](https://github.com/ansible/ansible)
 
@@ -1191,7 +1199,7 @@ Apache Airflow - A platform to programmatically author, schedule, and monitor wo
 
 🤖 Just a command runner
 
-⭐ Stars: 36.9k  
+⭐ Stars: 37k  
 💻 Language: Rust  
 🔗 [github.com/casey/just](https://github.com/casey/just)
 
@@ -1223,7 +1231,7 @@ Create agents that monitor and act on your behalf. Your agents are standing by!
 
 Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
 
-⭐ Stars: 101.4k  
+⭐ Stars: 101.5k  
 💻 Language: TypeScript  
 🔗 [github.com/microsoft/playwright](https://github.com/microsoft/playwright)
 
@@ -1231,7 +1239,7 @@ Playwright is a framework for Web Testing and Automation. It allows testing Chro
 
 Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ in…
 
-⭐ Stars: 212.6k  
+⭐ Stars: 212.8k  
 💻 Language: TypeScript  
 🔗 [github.com/n8n-io/n8n](https://github.com/n8n-io/n8n)
 
@@ -1286,11 +1294,19 @@ API tooling, Model Context Protocol (MCP) servers, and service integrations.
 
 A fast, keyboard-driven TUI API client & webhook inspector. No cloud, no Electron, 100% local-first.
 
-⭐ Stars: 193  
+⭐ Stars: 194  
 💻 Language: Python  
 🔗 [github.com/4yk5/ghostman](https://github.com/4yk5/ghostman)
 
-### 2. [github/github-mcp-server](https://github.com/github/github-mcp-server)
+### 2. [enterpilot/gomodel](https://github.com/enterpilot/gomodel)
+
+AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gem…
+
+⭐ Stars: 1.4k  
+💻 Language: Go  
+🔗 [github.com/enterpilot/gomodel](https://github.com/enterpilot/gomodel)
+
+### 3. [github/github-mcp-server](https://github.com/github/github-mcp-server)
 
 GitHub's official MCP Server
 
@@ -1298,7 +1314,7 @@ GitHub's official MCP Server
 💻 Language: Go  
 🔗 [github.com/github/github-mcp-server](https://github.com/github/github-mcp-server)
 
-### 3. [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+### 4. [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
 
 Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative t…
 
@@ -1306,15 +1322,15 @@ Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-
 💻 Language: TypeScript  
 🔗 [github.com/hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
 
-### 4. [hridaya423/phonedriver](https://github.com/hridaya423/phonedriver)
+### 5. [hridaya423/phonedriver](https://github.com/hridaya423/phonedriver)
 
 MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text.…
 
-⭐ Stars: 450  
+⭐ Stars: 454  
 💻 Language: Rust  
 🔗 [github.com/hridaya423/phonedriver](https://github.com/hridaya423/phonedriver)
 
-### 5. [kong/kong](https://github.com/kong/kong)
+### 6. [kong/kong](https://github.com/kong/kong)
 
 🦍 The API and AI Gateway
 
@@ -1322,7 +1338,7 @@ MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and cont
 💻 Language: Lua  
 🔗 [github.com/kong/kong](https://github.com/kong/kong)
 
-### 6. [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)
+### 7. [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)
 
 Playwright MCP server
 
@@ -1330,7 +1346,7 @@ Playwright MCP server
 💻 Language: TypeScript  
 🔗 [github.com/microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)
 
-### 7. [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector)
+### 8. [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector)
 
 Deterministic testing tools for MCP servers
 
@@ -1338,7 +1354,7 @@ Deterministic testing tools for MCP servers
 💻 Language: TypeScript  
 🔗 [github.com/modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector)
 
-### 8. [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol)
+### 9. [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol)
 
 Specification and documentation for the Model Context Protocol
 
@@ -1346,7 +1362,7 @@ Specification and documentation for the Model Context Protocol
 💻 Language: TypeScript  
 🔗 [github.com/modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol)
 
-### 9. [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk)
+### 10. [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk)
 
 The official Python SDK for Model Context Protocol servers and clients
 
@@ -1354,7 +1370,7 @@ The official Python SDK for Model Context Protocol servers and clients
 💻 Language: Python  
 🔗 [github.com/modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk)
 
-### 10. [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)
+### 11. [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)
 
 Model Context Protocol Reference Servers
 
@@ -1362,7 +1378,7 @@ Model Context Protocol Reference Servers
 💻 Language: TypeScript  
 🔗 [github.com/modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)
 
-### 11. [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk)
+### 12. [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk)
 
 The official TypeScript SDK for Model Context Protocol servers and clients
 
@@ -1370,7 +1386,7 @@ The official TypeScript SDK for Model Context Protocol servers and clients
 💻 Language: TypeScript  
 🔗 [github.com/modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk)
 
-### 12. [oai/openapi-specification](https://github.com/oai/openapi-specification)
+### 13. [oai/openapi-specification](https://github.com/oai/openapi-specification)
 
 The OpenAPI Specification Repository
 
@@ -1378,7 +1394,7 @@ The OpenAPI Specification Repository
 💻 Language: Markdown  
 🔗 [github.com/oai/openapi-specification](https://github.com/oai/openapi-specification)
 
-### 13. [prefecthq/fastmcp](https://github.com/prefecthq/fastmcp)
+### 14. [prefecthq/fastmcp](https://github.com/prefecthq/fastmcp)
 
 🚀 The fast, Pythonic way to build MCP servers and clients.
 
@@ -1386,7 +1402,7 @@ The OpenAPI Specification Repository
 💻 Language: Python  
 🔗 [github.com/prefecthq/fastmcp](https://github.com/prefecthq/fastmcp)
 
-### 14. [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
+### 15. [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
 
 A collection of MCP servers.
 
@@ -1394,7 +1410,7 @@ A collection of MCP servers.
 💻 Language: Unknown  
 🔗 [github.com/punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
 
-### 15. [usebruno/bruno](https://github.com/usebruno/bruno)
+### 16. [usebruno/bruno](https://github.com/usebruno/bruno)
 
 Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)
 
@@ -1437,7 +1453,7 @@ ClickHouse® is a real-time analytics database management system
 
 DuckDB is a high-performance analytical database system
 
-⭐ Stars: 43.5k  
+⭐ Stars: 43.6k  
 💻 Language: C++  
 🔗 [github.com/duckdb/duckdb](https://github.com/duckdb/duckdb)
 
@@ -1445,7 +1461,7 @@ DuckDB is a high-performance analytical database system
 
 Search library with full-text, vector and SQL indexes inside Parquet. \~2× faster than Lucene on top-k.
 
-⭐ Stars: 172  
+⭐ Stars: 179  
 💻 Language: Rust  
 🔗 [github.com/infino-ai/infino](https://github.com/infino-ai/infino)
 
@@ -1461,7 +1477,7 @@ A fast, multi-threaded Redis® and Valkey alternative written in Rust: drop-in c
 
 Cross-platform backup tool for Windows, macOS & Linux with fast, incremental backups, client-side end-to-end encryption, compression and…
 
-⭐ Stars: 14.9k  
+⭐ Stars: 15k  
 💻 Language: Go  
 🔗 [github.com/kopia/kopia](https://github.com/kopia/kopia)
 
@@ -1501,7 +1517,7 @@ Mirror of the official PostgreSQL GIT repository. Note that this is just a \*mir
 
 For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data s…
 
-⭐ Stars: 77.8k  
+⭐ Stars: 77.9k  
 💻 Language: C  
 🔗 [github.com/redis/redis](https://github.com/redis/redis)
 
@@ -1517,7 +1533,7 @@ Fast, secure, efficient backup program
 
 SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designe…
 
-⭐ Stars: 36.3k  
+⭐ Stars: 36.4k  
 💻 Language: Go  
 🔗 [github.com/seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs)
 
@@ -1525,7 +1541,7 @@ SeaweedFS is a distributed storage system for object storage (S3), file systems,
 
 Fast and lightweight DB Client made in Rust and GPUI.
 
-⭐ Stars: 2.2k  
+⭐ Stars: 2.3k  
 💻 Language: Rust  
 🔗 [github.com/shayanabbas1/dbdelve](https://github.com/shayanabbas1/dbdelve)
 
@@ -1573,7 +1589,7 @@ A flexible distributed key-value database that is optimized for caching and othe
 
 Peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated wi…
 
-⭐ Stars: 146  
+⭐ Stars: 156  
 💻 Language: Rust  
 🔗 [github.com/zabaca/peat](https://github.com/zabaca/peat)
 
@@ -1620,7 +1636,7 @@ Bitwarden infrastructure/backend (API, database, Docker, etc).
 
 Agentic ASPM, the open source Snyk alternative. A full security audit in one command
 
-⭐ Stars: 195  
+⭐ Stars: 218  
 💻 Language: TypeScript  
 🔗 [github.com/cybedefend/cybedefend](https://github.com/cybedefend/cybedefend)
 
@@ -1628,7 +1644,7 @@ Agentic ASPM, the open source Snyk alternative. A full security audit in one com
 
 Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden\_rs
 
-⭐ Stars: 71.9k  
+⭐ Stars: 72k  
 💻 Language: Rust  
 🔗 [github.com/dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden)
 
@@ -1644,7 +1660,7 @@ An experimental Switch 2 Emulator built for Windows, Linux and MacOS. *(renamed 
 
 Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior spe…
 
-⭐ Stars: 596  
+⭐ Stars: 625  
 💻 Language: JavaScript  
 🔗 [github.com/erkamyaman/rea-games](https://github.com/erkamyaman/rea-games)
 
@@ -1652,7 +1668,7 @@ Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove
 
 Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile forma…
 
-⭐ Stars: 930  
+⭐ Stars: 955  
 💻 Language: Rust  
 🔗 [github.com/erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything)
 
@@ -1684,7 +1700,7 @@ Main repo for hosting release binaries
 
 f\*ck\_data\_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
 
-⭐ Stars: 3.3k  
+⭐ Stars: 3.7k  
 💻 Language: Python  
 🔗 [github.com/gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)
 
@@ -1700,7 +1716,7 @@ Simple and flexible tool for managing secrets
 
 Nintendo Switch userland code execution using Civilization 7 game cartridge
 
-⭐ Stars: 783  
+⭐ Stars: 784  
 💻 Language: JavaScript  
 🔗 [github.com/gezine/civswitch](https://github.com/gezine/civswitch)
 
@@ -1716,7 +1732,7 @@ Find secrets with Gitleaks 🔑
 
 A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executa…
 
-⭐ Stars: 804  
+⭐ Stars: 812  
 💻 Language: C++  
 🔗 [github.com/gothamor/gta-vcs-recomp](https://github.com/gothamor/gta-vcs-recomp)
 
@@ -1740,7 +1756,7 @@ Low-interaction honeypot for supermarket refrigeration controllers (Danfoss AK-S
 
 AI-first external attack surface assessment with continuous discovery, evidence-based vulnerability validation, and developer-agent MCP i…
 
-⭐ Stars: 828  
+⭐ Stars: 832  
 💻 Language: Python  
 🔗 [github.com/hevnsnt/cvengine](https://github.com/hevnsnt/cvengine)
 
@@ -1772,7 +1788,7 @@ An open source, self-hosted implementation of the Tailscale control server
 
 Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向…
 
-⭐ Stars: 15k  
+⭐ Stars: 15.4k  
 💻 Language: Python  
 🔗 [github.com/juneyaooo/rea-video](https://github.com/juneyaooo/rea-video)
 
@@ -1796,7 +1812,7 @@ KeePassXC is a cross-platform community-driven port of the Windows application �
 
 See and operate an unmodified iPhone from a Linux PC: AirPlay mirror in, Bluetooth HID mouse/keyboard out, plus a CLI and skill for agents.
 
-⭐ Stars: 725  
+⭐ Stars: 728  
 💻 Language: Python  
 🔗 [github.com/lxe/phoneuse](https://github.com/lxe/phoneuse)
 
@@ -1812,7 +1828,7 @@ An interactive TLS-capable intercepting HTTP proxy for penetration testers and s
 
 Ghidra is a software reverse engineering (SRE) framework
 
-⭐ Stars: 101.8k  
+⭐ Stars: 101.9k  
 💻 Language: Java  
 🔗 [github.com/nationalsecurityagency/ghidra](https://github.com/nationalsecurityagency/ghidra)
 
@@ -1844,7 +1860,7 @@ Node script plus Codex skills that check a website or local PHP binary against t
 
 OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.
 
-⭐ Stars: 9.3k  
+⭐ Stars: 9.4k  
 💻 Language: Go  
 🔗 [github.com/openbao/openbao](https://github.com/openbao/openbao)
 
@@ -1860,7 +1876,7 @@ General purpose TLS and crypto library
 
 A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collabor… *(renamed from opentrap/opentrap)*
 
-⭐ Stars: 686  
+⭐ Stars: 1.2k  
 💻 Language: Java  
 🔗 [github.com/scottsturrock/open-suite](https://github.com/scottsturrock/open-suite)
 
@@ -1884,7 +1900,7 @@ The Security Toolkit for LLM Interactions *(archived)*
 
 An open-source reimplementation of the phone side of Android Auto
 
-⭐ Stars: 690  
+⭐ Stars: 702  
 💻 Language: Kotlin  
 🔗 [github.com/prototux/aare](https://github.com/prototux/aare)
 
@@ -1892,7 +1908,7 @@ An open-source reimplementation of the phone side of Android Auto
 
 UNIX-like reverse engineering framework and command-line toolset
 
-⭐ Stars: 25.5k  
+⭐ Stars: 25.6k  
 💻 Language: C  
 🔗 [github.com/radareorg/radare2](https://github.com/radareorg/radare2)
 
@@ -1900,7 +1916,7 @@ UNIX-like reverse engineering framework and command-line toolset
 
 iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)
 
-⭐ Stars: 4k  
+⭐ Stars: 4.5k  
 💻 Language: Swift  
 🔗 [github.com/reukix/reloc](https://github.com/reukix/reloc)
 
@@ -1916,7 +1932,7 @@ Free and Open Source Reverse Engineering Platform powered by rizin
 
 Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.
 
-⭐ Stars: 510  
+⭐ Stars: 588  
 💻 Language: Python  
 🔗 [github.com/root0ne/gguf-radar](https://github.com/root0ne/gguf-radar)
 
@@ -1932,7 +1948,7 @@ Lightweight static analysis for many languages. Find bug variants with patterns 
 
 This is an open source, all-in-one, static recompilation project that I built from the ground up for the Xbox 360 Gears of War series. Al…
 
-⭐ Stars: 636  
+⭐ Stars: 644  
 💻 Language: C++  
 🔗 [github.com/shagg88/cogbox](https://github.com/shagg88/cogbox)
 
@@ -1940,7 +1956,7 @@ This is an open source, all-in-one, static recompilation project that I built fr
 
 Craft Anything: understand how any software works, and craft your own.
 
-⭐ Stars: 46.3k  
+⭐ Stars: 46.9k  
 💻 Language: Rust  
 🔗 [github.com/storytold/craft-anything](https://github.com/storytold/craft-anything)
 
@@ -1948,7 +1964,7 @@ Craft Anything: understand how any software works, and craft your own.
 
 The easiest, most secure way to use WireGuard and 2FA.
 
-⭐ Stars: 39.9k  
+⭐ Stars: 40k  
 💻 Language: Go  
 🔗 [github.com/tailscale/tailscale](https://github.com/tailscale/tailscale)
 
@@ -1964,7 +1980,7 @@ Theorem statements about OSS-Fuzz fuzz targets as compiled RISC-V binaries, and 
 
 Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero…
 
-⭐ Stars: 911  
+⭐ Stars: 1k  
 💻 Language: Python  
 🔗 [github.com/ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections)
 
@@ -1996,7 +2012,7 @@ Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Wind
 
 A Meta Quest emulator for PC VR. Play the Quest games you own on Windows and Linux.
 
-⭐ Stars: 465  
+⭐ Stars: 470  
 💻 Language: C++  
 🔗 [github.com/villagers654/venture](https://github.com/villagers654/venture)
 
@@ -2020,7 +2036,7 @@ An open-source user mode debugger for Windows. Optimized for reverse engineering
 
 揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.
 
-⭐ Stars: 1.9k  
+⭐ Stars: 2k  
 💻 Language: Kotlin  
 🔗 [github.com/ybblab/Jiumi](https://github.com/ybblab/Jiumi)
 
@@ -2051,7 +2067,7 @@ An extremely fast Python dead code finder, written in Rust.
 
 An extremely fast Python linter and code formatter, written in Rust.
 
-⭐ Stars: 51.6k  
+⭐ Stars: 51.7k  
 💻 Language: Rust  
 🔗 [github.com/astral-sh/ruff](https://github.com/astral-sh/ruff)
 
@@ -2107,7 +2123,7 @@ Bring (back) sanity to your code
 
 One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding
 
-⭐ Stars: 840  
+⭐ Stars: 843  
 💻 Language: Go  
 🔗 [github.com/devvmhq/devvm](https://github.com/devvmhq/devvm)
 
@@ -2115,7 +2131,7 @@ One VM for every project. An isolated sandbox with your project’s toolchain, r
 
 Develop desktop apps with native UI or web frontend in Go
 
-⭐ Stars: 7.2k  
+⭐ Stars: 7.3k  
 💻 Language: Go  
 🔗 [github.com/egoist/mygo](https://github.com/egoist/mygo)
 
@@ -2123,7 +2139,7 @@ Develop desktop apps with native UI or web frontend in Go
 
 Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave…
 
-⭐ Stars: 5.1k  
+⭐ Stars: 5.3k  
 💻 Language: Rust  
 🔗 [github.com/EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)
 
@@ -2131,7 +2147,7 @@ Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the
 
 Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own t…
 
-⭐ Stars: 471  
+⭐ Stars: 482  
 💻 Language: Rust  
 🔗 [github.com/el4cteo/shrink-anything](https://github.com/el4cteo/shrink-anything)
 
@@ -2139,19 +2155,27 @@ Less code, same tests passing: delete the dead code, files, dependencies and ass
 
 Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby…
 
-⭐ Stars: 12.1k  
+⭐ Stars: 12.7k  
 💻 Language: Rust  
 🔗 [github.com/erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)
 
-### 15. [firenook-dev/firenook](https://github.com/firenook-dev/firenook)
+### 15. [finiteloop/truss](https://github.com/finiteloop/truss)
+
+Truss is a programming language designed for agent-written software
+
+⭐ Stars: 433  
+💻 Language: Rust  
+🔗 [github.com/finiteloop/truss](https://github.com/finiteloop/truss)
+
+### 16. [firenook-dev/firenook](https://github.com/firenook-dev/firenook)
 
 A faster drop-in replacement for the Firebase Local Emulator Suite: keep your firebase.json, SDKs and ports, and get 40× faster writes, 1…
 
-⭐ Stars: 111  
+⭐ Stars: 112  
 💻 Language: Rust  
 🔗 [github.com/firenook-dev/firenook](https://github.com/firenook-dev/firenook)
 
-### 16. [golang/go](https://github.com/golang/go)
+### 17. [golang/go](https://github.com/golang/go)
 
 The Go programming language
 
@@ -2159,7 +2183,7 @@ The Go programming language
 💻 Language: Go  
 🔗 [github.com/golang/go](https://github.com/golang/go)
 
-### 17. [ivankovic/omnidiff](https://github.com/ivankovic/omnidiff)
+### 18. [ivankovic/omnidiff](https://github.com/ivankovic/omnidiff)
 
 Fast, robust, accurate diffing
 
@@ -2167,7 +2191,7 @@ Fast, robust, accurate diffing
 💻 Language: Rust  
 🔗 [github.com/ivankovic/omnidiff](https://github.com/ivankovic/omnidiff)
 
-### 18. [jdx/mise](https://github.com/jdx/mise)
+### 19. [jdx/mise](https://github.com/jdx/mise)
 
 dev tools, env vars, task runner
 
@@ -2175,15 +2199,15 @@ dev tools, env vars, task runner
 💻 Language: Rust  
 🔗 [github.com/jdx/mise](https://github.com/jdx/mise)
 
-### 19. [libracoder/kiri](https://github.com/libracoder/kiri)
+### 20. [libracoder/kiri](https://github.com/libracoder/kiri)
 
 A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
 
-⭐ Stars: 14.7k  
+⭐ Stars: 15.1k  
 💻 Language: Rust  
 🔗 [github.com/libracoder/kiri](https://github.com/libracoder/kiri)
 
-### 20. [llvm/llvm-project](https://github.com/llvm/llvm-project)
+### 21. [llvm/llvm-project](https://github.com/llvm/llvm-project)
 
 The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.
 
@@ -2191,15 +2215,15 @@ The LLVM Project is a collection of modular and reusable compiler and toolchain 
 💻 Language: LLVM  
 🔗 [github.com/llvm/llvm-project](https://github.com/llvm/llvm-project)
 
-### 21. [makepad/relax](https://github.com/makepad/relax)
+### 22. [makepad/relax](https://github.com/makepad/relax)
 
 Relax Rust JIT
 
-⭐ Stars: 696  
+⭐ Stars: 703  
 💻 Language: Rust  
 🔗 [github.com/makepad/relax](https://github.com/makepad/relax)
 
-### 22. [matheuzgomes/gawain](https://github.com/matheuzgomes/gawain)
+### 23. [matheuzgomes/gawain](https://github.com/matheuzgomes/gawain)
 
 Every Python type declared, every covenant kept.
 
@@ -2207,15 +2231,15 @@ Every Python type declared, every covenant kept.
 💻 Language: Rust  
 🔗 [github.com/matheuzgomes/gawain](https://github.com/matheuzgomes/gawain)
 
-### 23. [microsoft/typescript](https://github.com/microsoft/typescript)
+### 24. [microsoft/typescript](https://github.com/microsoft/typescript)
 
 TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
 
-⭐ Stars: 111.9k  
+⭐ Stars: 112k  
 💻 Language: Go  
 🔗 [github.com/microsoft/typescript](https://github.com/microsoft/typescript)
 
-### 24. [nixos/nixpkgs](https://github.com/nixos/nixpkgs)
+### 25. [nixos/nixpkgs](https://github.com/nixos/nixpkgs)
 
 Nix Packages collection & NixOS
 
@@ -2223,7 +2247,7 @@ Nix Packages collection & NixOS
 💻 Language: Nix  
 🔗 [github.com/nixos/nixpkgs](https://github.com/nixos/nixpkgs)
 
-### 25. [nodejs/node](https://github.com/nodejs/node)
+### 26. [nodejs/node](https://github.com/nodejs/node)
 
 Node.js JavaScript runtime ✨🐢🚀✨
 
@@ -2231,7 +2255,7 @@ Node.js JavaScript runtime ✨🐢🚀✨
 💻 Language: JavaScript  
 🔗 [github.com/nodejs/node](https://github.com/nodejs/node)
 
-### 26. [oven-sh/bun](https://github.com/oven-sh/bun)
+### 27. [oven-sh/bun](https://github.com/oven-sh/bun)
 
 Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
 
@@ -2239,15 +2263,15 @@ Incredibly fast JavaScript runtime, bundler, test runner, and package manager �
 💻 Language: Rust  
 🔗 [github.com/oven-sh/bun](https://github.com/oven-sh/bun)
 
-### 27. [pithings/unkernel](https://github.com/pithings/unkernel)
+### 28. [pithings/unkernel](https://github.com/pithings/unkernel)
 
 A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 
-⭐ Stars: 4.9k  
+⭐ Stars: 5.5k  
 💻 Language: TypeScript  
 🔗 [github.com/pithings/unkernel](https://github.com/pithings/unkernel)
 
-### 28. [python/cpython](https://github.com/python/cpython)
+### 29. [python/cpython](https://github.com/python/cpython)
 
 The Python programming language
 
@@ -2255,55 +2279,55 @@ The Python programming language
 💻 Language: Python  
 🔗 [github.com/python/cpython](https://github.com/python/cpython)
 
-### 29. [rauchg/xeet](https://github.com/rauchg/xeet)
+### 30. [rauchg/xeet](https://github.com/rauchg/xeet)
 
 X posts rendered to PNG without a browser, in safe Rust and WebAssembly.
 
-⭐ Stars: 156  
+⭐ Stars: 157  
 💻 Language: JavaScript  
 🔗 [github.com/rauchg/xeet](https://github.com/rauchg/xeet)
 
-### 30. [rivet-dev/open-orange](https://github.com/rivet-dev/open-orange)
+### 31. [rivet-dev/open-orange](https://github.com/rivet-dev/open-orange)
 
 Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.
 
-⭐ Stars: 901  
+⭐ Stars: 903  
 💻 Language: TypeScript  
 🔗 [github.com/rivet-dev/open-orange](https://github.com/rivet-dev/open-orange)
 
-### 31. [rust-lang/rust](https://github.com/rust-lang/rust)
+### 32. [rust-lang/rust](https://github.com/rust-lang/rust)
 
 Empowering everyone to build reliable and efficient software.
 
-⭐ Stars: 122.7k  
+⭐ Stars: 122.8k  
 💻 Language: Rust  
 🔗 [github.com/rust-lang/rust](https://github.com/rust-lang/rust)
 
-### 32. [scarletkc/colab-playground](https://github.com/scarletkc/colab-playground)
+### 33. [scarletkc/colab-playground](https://github.com/scarletkc/colab-playground)
 
 A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins.
 
-⭐ Stars: 588  
+⭐ Stars: 597  
 💻 Language: Rust  
 🔗 [github.com/scarletkc/colab-playground](https://github.com/scarletkc/colab-playground)
 
-### 33. [springcraft-ai/springrep](https://github.com/springcraft-ai/springrep)
+### 34. [springcraft-ai/springrep](https://github.com/springcraft-ai/springrep)
 
 An exact B-rep geometry kernel in Rust
 
-⭐ Stars: 90  
+⭐ Stars: 93  
 💻 Language: Rust  
 🔗 [github.com/springcraft-ai/springrep](https://github.com/springcraft-ai/springrep)
 
-### 34. [staryone/motlab](https://github.com/staryone/motlab)
+### 35. [staryone/motlab](https://github.com/staryone/motlab)
 
 Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your…
 
-⭐ Stars: 604  
+⭐ Stars: 662  
 💻 Language: JavaScript  
 🔗 [github.com/staryone/motlab](https://github.com/staryone/motlab)
 
-### 35. [tractordev/webframe](https://github.com/tractordev/webframe)
+### 36. [tractordev/webframe](https://github.com/tractordev/webframe)
 
 Run a web page like a program
 
@@ -2311,15 +2335,15 @@ Run a web page like a program
 💻 Language: Go  
 🔗 [github.com/tractordev/webframe](https://github.com/tractordev/webframe)
 
-### 36. [tree-sitter/tree-sitter](https://github.com/tree-sitter/tree-sitter)
+### 37. [tree-sitter/tree-sitter](https://github.com/tree-sitter/tree-sitter)
 
 An incremental parsing system for programming tools
 
-⭐ Stars: 27.6k  
+⭐ Stars: 27.7k  
 💻 Language: Rust  
 🔗 [github.com/tree-sitter/tree-sitter](https://github.com/tree-sitter/tree-sitter)
 
-### 37. [Weft-Rust/Weft](https://github.com/Weft-Rust/Weft)
+### 38. [Weft-Rust/Weft](https://github.com/Weft-Rust/Weft)
 
 Voxel sandbox engine in Rust and Vulkan where the base game is itself a mod built only on the public SDK. *(vault note)* *(renamed from vortexso4/weft)*
 
@@ -2327,7 +2351,7 @@ Voxel sandbox engine in Rust and Vulkan where the base game is itself a mod buil
 💻 Language: Rust  
 🔗 [github.com/Weft-Rust/Weft](https://github.com/Weft-Rust/Weft)
 
-### 38. [webassembly/spec](https://github.com/webassembly/spec)
+### 39. [webassembly/spec](https://github.com/webassembly/spec)
 
 WebAssembly specification, reference interpreter, and test suite.
 
@@ -2335,7 +2359,7 @@ WebAssembly specification, reference interpreter, and test suite.
 💻 Language: WebAssembly  
 🔗 [github.com/webassembly/spec](https://github.com/webassembly/spec)
 
-### 39. [ziglang/zig](https://github.com/ziglang/zig)
+### 40. [ziglang/zig](https://github.com/ziglang/zig)
 
 Moved to Codeberg
 
@@ -2350,7 +2374,15 @@ Moved to Codeberg
 
 Web development and application frameworks.
 
-### 1. [bigskysoftware/htmx](https://github.com/bigskysoftware/htmx)
+### 1. [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)
+
+An \<img\> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.
+
+⭐ Stars: 573  
+💻 Language: TypeScript  
+🔗 [github.com/antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)
+
+### 2. [bigskysoftware/htmx](https://github.com/bigskysoftware/htmx)
 
 \</\> htmx - high power tools for HTML
 
@@ -2358,15 +2390,15 @@ Web development and application frameworks.
 💻 Language: JavaScript  
 🔗 [github.com/bigskysoftware/htmx](https://github.com/bigskysoftware/htmx)
 
-### 2. [django/django](https://github.com/django/django)
+### 3. [django/django](https://github.com/django/django)
 
 The Web framework for perfectionists with deadlines.
 
-⭐ Stars: 91.8k  
+⭐ Stars: 91.9k  
 💻 Language: Python  
 🔗 [github.com/django/django](https://github.com/django/django)
 
-### 3. [electron/electron](https://github.com/electron/electron)
+### 4. [electron/electron](https://github.com/electron/electron)
 
 :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS
 
@@ -2374,15 +2406,15 @@ The Web framework for perfectionists with deadlines.
 💻 Language: C++  
 🔗 [github.com/electron/electron](https://github.com/electron/electron)
 
-### 4. [fastapi/fastapi](https://github.com/fastapi/fastapi)
+### 5. [fastapi/fastapi](https://github.com/fastapi/fastapi)
 
 FastAPI framework, high performance, easy to learn, fast to code, ready for production
 
-⭐ Stars: 105.1k  
+⭐ Stars: 105.2k  
 💻 Language: Python  
 🔗 [github.com/fastapi/fastapi](https://github.com/fastapi/fastapi)
 
-### 5. [flutter/flutter](https://github.com/flutter/flutter)
+### 6. [flutter/flutter](https://github.com/flutter/flutter)
 
 Flutter makes it easy and fast to build beautiful apps for mobile and beyond
 
@@ -2390,7 +2422,7 @@ Flutter makes it easy and fast to build beautiful apps for mobile and beyond
 💻 Language: Dart  
 🔗 [github.com/flutter/flutter](https://github.com/flutter/flutter)
 
-### 6. [gohugoio/hugo](https://github.com/gohugoio/hugo)
+### 7. [gohugoio/hugo](https://github.com/gohugoio/hugo)
 
 The world’s fastest framework for building websites.
 
@@ -2398,7 +2430,7 @@ The world’s fastest framework for building websites.
 💻 Language: Go  
 🔗 [github.com/gohugoio/hugo](https://github.com/gohugoio/hugo)
 
-### 7. [honojs/hono](https://github.com/honojs/hono)
+### 8. [honojs/hono](https://github.com/honojs/hono)
 
 Web framework built on Web Standards
 
@@ -2406,15 +2438,15 @@ Web framework built on Web Standards
 💻 Language: TypeScript  
 🔗 [github.com/honojs/hono](https://github.com/honojs/hono)
 
-### 8. [humpalumps/ultra-water](https://github.com/humpalumps/ultra-water)
+### 9. [humpalumps/ultra-water](https://github.com/humpalumps/ultra-water)
 
 Real-time FFT ocean renderer for three.js (WebGL2): shore breakers, foam, caustics, underwater rendering and buoyancy at 170–300 fps
 
-⭐ Stars: 694  
+⭐ Stars: 695  
 💻 Language: JavaScript  
 🔗 [github.com/humpalumps/ultra-water](https://github.com/humpalumps/ultra-water)
 
-### 9. [laravel/framework](https://github.com/laravel/framework)
+### 10. [laravel/framework](https://github.com/laravel/framework)
 
 Laravel is a web application framework with expressive, elegant syntax.
 
@@ -2422,7 +2454,7 @@ Laravel is a web application framework with expressive, elegant syntax.
 💻 Language: PHP  
 🔗 [github.com/laravel/framework](https://github.com/laravel/framework)
 
-### 10. [livliv-dev/player](https://github.com/livliv-dev/player)
+### 11. [livliv-dev/player](https://github.com/livliv-dev/player)
 
 A lightweight 2.5D character player for the web, with lip sync and webcam face tracking.
 
@@ -2430,39 +2462,39 @@ A lightweight 2.5D character player for the web, with lip sync and webcam face t
 💻 Language: TypeScript  
 🔗 [github.com/livliv-dev/player](https://github.com/livliv-dev/player)
 
-### 11. [meshy-dev/threert](https://github.com/meshy-dev/threert)
+### 12. [meshy-dev/threert](https://github.com/meshy-dev/threert)
 
 Hardware ray-traced three.js: a real-time path tracer behind a three.js-style API. Rust + wgpu engine, TypeScript scene and gameplay pack…
 
-⭐ Stars: 777  
+⭐ Stars: 789  
 💻 Language: Rust  
 🔗 [github.com/meshy-dev/threert](https://github.com/meshy-dev/threert)
 
-### 12. [opencoredev/islandcn](https://github.com/opencoredev/islandcn)
+### 13. [opencoredev/islandcn](https://github.com/opencoredev/islandcn)
 
 The open-source Dynamic Island for React, installed with shadcn.
 
-⭐ Stars: 875  
+⭐ Stars: 876  
 💻 Language: TypeScript  
 🔗 [github.com/opencoredev/islandcn](https://github.com/opencoredev/islandcn)
 
-### 13. [r44vc0rp/dashsplat](https://github.com/r44vc0rp/dashsplat)
+### 14. [r44vc0rp/dashsplat](https://github.com/r44vc0rp/dashsplat)
 
 Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diff…
 
-⭐ Stars: 397  
+⭐ Stars: 406  
 💻 Language: Python  
 🔗 [github.com/r44vc0rp/dashsplat](https://github.com/r44vc0rp/dashsplat)
 
-### 14. [rails/rails](https://github.com/rails/rails)
+### 15. [rails/rails](https://github.com/rails/rails)
 
 Ruby on Rails
 
-⭐ Stars: 59.1k  
+⭐ Stars: 59.2k  
 💻 Language: Ruby  
 🔗 [github.com/rails/rails](https://github.com/rails/rails)
 
-### 15. [react/react](https://github.com/react/react)
+### 16. [react/react](https://github.com/react/react)
 
 The library for web and native user interfaces.
 
@@ -2470,39 +2502,39 @@ The library for web and native user interfaces.
 💻 Language: JavaScript  
 🔗 [github.com/react/react](https://github.com/react/react)
 
-### 16. [shadcn-ui/ui](https://github.com/shadcn-ui/ui)
+### 17. [shadcn-ui/ui](https://github.com/shadcn-ui/ui)
 
 Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and mak…
 
-⭐ Stars: 129.5k  
+⭐ Stars: 129.7k  
 💻 Language: TypeScript  
 🔗 [github.com/shadcn-ui/ui](https://github.com/shadcn-ui/ui)
 
-### 17. [sveltejs/svelte](https://github.com/sveltejs/svelte)
+### 18. [sveltejs/svelte](https://github.com/sveltejs/svelte)
 
 web development for the rest of us
 
-⭐ Stars: 90k  
+⭐ Stars: 90.1k  
 💻 Language: JavaScript  
 🔗 [github.com/sveltejs/svelte](https://github.com/sveltejs/svelte)
 
-### 18. [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)
+### 19. [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)
 
 A utility-first CSS framework for rapid UI development.
 
-⭐ Stars: 99k  
+⭐ Stars: 99.1k  
 💻 Language: TypeScript  
 🔗 [github.com/tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)
 
-### 19. [tauri-apps/tauri](https://github.com/tauri-apps/tauri)
+### 20. [tauri-apps/tauri](https://github.com/tauri-apps/tauri)
 
 Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
 
-⭐ Stars: 113.3k  
+⭐ Stars: 113.4k  
 💻 Language: Rust  
 🔗 [github.com/tauri-apps/tauri](https://github.com/tauri-apps/tauri)
 
-### 20. [vercel/ai](https://github.com/vercel/ai)
+### 21. [vercel/ai](https://github.com/vercel/ai)
 
 The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered application…
 
@@ -2510,7 +2542,7 @@ The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a fre
 💻 Language: TypeScript  
 🔗 [github.com/vercel/ai](https://github.com/vercel/ai)
 
-### 21. [vercel/next.js](https://github.com/vercel/next.js)
+### 22. [vercel/next.js](https://github.com/vercel/next.js)
 
 The React Framework
 
@@ -2518,15 +2550,15 @@ The React Framework
 💻 Language: JavaScript  
 🔗 [github.com/vercel/next.js](https://github.com/vercel/next.js)
 
-### 22. [vitejs/vite](https://github.com/vitejs/vite)
+### 23. [vitejs/vite](https://github.com/vitejs/vite)
 
 Next generation frontend tooling. It's fast!
 
-⭐ Stars: 84.2k  
+⭐ Stars: 84.3k  
 💻 Language: TypeScript  
 🔗 [github.com/vitejs/vite](https://github.com/vitejs/vite)
 
-### 23. [vuejs/core](https://github.com/vuejs/core)
+### 24. [vuejs/core](https://github.com/vuejs/core)
 
 🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.
 
@@ -2534,7 +2566,7 @@ Next generation frontend tooling. It's fast!
 💻 Language: TypeScript  
 🔗 [github.com/vuejs/core](https://github.com/vuejs/core)
 
-### 24. [wesbos/3d-model-anything](https://github.com/wesbos/3d-model-anything)
+### 25. [wesbos/3d-model-anything](https://github.com/wesbos/3d-model-anything)
 
 Capture iPhone LiDAR and photos, reconstruct editable Three.js rooms, and explore them in a browser.
 
@@ -2542,15 +2574,15 @@ Capture iPhone LiDAR and photos, reconstruct editable Three.js rooms, and explor
 💻 Language: Swift  
 🔗 [github.com/wesbos/3d-model-anything](https://github.com/wesbos/3d-model-anything)
 
-### 25. [wevm/ondine](https://github.com/wevm/ondine)
+### 26. [wevm/ondine](https://github.com/wevm/ondine)
 
 Fast and simple diagrams.
 
-⭐ Stars: 454  
+⭐ Stars: 456  
 💻 Language: Rust  
 🔗 [github.com/wevm/ondine](https://github.com/wevm/ondine)
 
-### 26. [withastro/astro](https://github.com/withastro/astro)
+### 27. [withastro/astro](https://github.com/withastro/astro)
 
 The web framework for content-driven websites.
 
@@ -2585,7 +2617,7 @@ Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
 
 An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stac…
 
-⭐ Stars: 67.4k  
+⭐ Stars: 67.5k  
 💻 Language: PHP  
 🔗 [github.com/coollabsio/coolify](https://github.com/coollabsio/coolify)
 
@@ -2617,7 +2649,7 @@ A free, self-hostable news aggregator…
 
 A Kubernetes cluster whose nodes are browser tabs
 
-⭐ Stars: 306  
+⭐ Stars: 337  
 💻 Language: Go  
 🔗 [github.com/fzakaria/tabernetes](https://github.com/fzakaria/tabernetes)
 
@@ -2633,7 +2665,7 @@ The authentication glue you need.
 
 One self-hosted app for your shows, movies and music.
 
-⭐ Stars: 3.1k  
+⭐ Stars: 3.2k  
 💻 Language: Go  
 🔗 [github.com/holyarrs/holyarrs](https://github.com/holyarrs/holyarrs)
 
@@ -2649,7 +2681,7 @@ High performance self-hosted photo and video management solution.
 
 Verso for Immich: a native app for your Immich library on the iPhone, the iPad, the Apple TV, the Mac and Linux, with phone backup and th…
 
-⭐ Stars: 85  
+⭐ Stars: 84  
 💻 Language: Swift  
 🔗 [github.com/jakobhviid/verso](https://github.com/jakobhviid/verso)
 
@@ -2657,7 +2689,7 @@ Verso for Immich: a native app for your Immich library on the iPhone, the iPad, 
 
 The Free Software Media System - Server Backend & API
 
-⭐ Stars: 59.9k  
+⭐ Stars: 60k  
 💻 Language: C#  
 🔗 [github.com/jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)
 
@@ -2673,7 +2705,7 @@ Lightweight Kubernetes
 
 Open Source Identity and Access Management For Modern Applications and Services
 
-⭐ Stars: 38.1k  
+⭐ Stars: 38.2k  
 💻 Language: Java  
 🔗 [github.com/keycloak/keycloak](https://github.com/keycloak/keycloak)
 
@@ -2681,7 +2713,7 @@ Open Source Identity and Access Management For Modern Applications and Services
 
 Production-Grade Container Scheduling and Management
 
-⭐ Stars: 129.4k  
+⭐ Stars: 129.5k  
 💻 Language: Go  
 🔗 [github.com/kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)
 
@@ -2721,7 +2753,7 @@ Minimalist and opinionated feed reader
 
 The official NGINX Open Source repository.
 
-⭐ Stars: 34k  
+⭐ Stars: 34.1k  
 💻 Language: C  
 🔗 [github.com/nginx/nginx](https://github.com/nginx/nginx)
 
@@ -2729,7 +2761,7 @@ The official NGINX Open Source repository.
 
 Add AirPrint / AirScan support to your old printer, using just a cheap ESP32-S3
 
-⭐ Stars: 364  
+⭐ Stars: 366  
 💻 Language: C  
 🔗 [github.com/ngxson/esp32-usb-to-airprint](https://github.com/ngxson/esp32-usb-to-airprint)
 
@@ -2745,7 +2777,7 @@ The open-source Amazon SES replacement. Built in Rust.
 
 Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app…
 
-⭐ Stars: 896  
+⭐ Stars: 953  
 💻 Language: TypeScript  
 🔗 [github.com/opentodoapp/opentodo](https://github.com/opentodoapp/opentodo)
 
@@ -2753,7 +2785,7 @@ Your tasks, your server. An open-source, local-first task manager you can host y
 
 OpenTofu lets you declaratively manage your cloud infrastructure.
 
-⭐ Stars: 31k  
+⭐ Stars: 31.1k  
 💻 Language: Go  
 🔗 [github.com/opentofu/opentofu](https://github.com/opentofu/opentofu)
 
@@ -2761,7 +2793,7 @@ OpenTofu lets you declaratively manage your cloud infrastructure.
 
 RediWM is a Wayland compositor written in Zig (OpenGL ES) that includes everything in one process
 
-⭐ Stars: 231  
+⭐ Stars: 248  
 💻 Language: Zig  
 🔗 [github.com/oxydizer/rediwm](https://github.com/oxydizer/rediwm)
 
@@ -2769,7 +2801,7 @@ RediWM is a Wayland compositor written in Zig (OpenGL ES) that includes everythi
 
 A community-supported supercharged document management system: scan, index and archive all your documents
 
-⭐ Stars: 48.8k  
+⭐ Stars: 48.9k  
 💻 Language: Python  
 🔗 [github.com/paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)
 
@@ -2793,7 +2825,7 @@ Making Docker and Kubernetes management easy.
 
 Prusa Connect: a local server for your printers
 
-⭐ Stars: 338  
+⭐ Stars: 344  
 💻 Language: Go  
 🔗 [github.com/prusa3d/prusa-connect](https://github.com/prusa3d/prusa-connect)
 
@@ -2809,7 +2841,7 @@ A self-hostable Git server for agent-scale traffic: packs in object storage, per
 
 Native macOS, Windows & Linux (GNOME, KDE Plasma, Omarchy) menu bar & tray monitor for Bambu Lab 3D printers: progress, floating camera,…
 
-⭐ Stars: 249  
+⭐ Stars: 250  
 💻 Language: C#  
 🔗 [github.com/rolottr/bambu-bar](https://github.com/rolottr/bambu-bar)
 
@@ -2825,7 +2857,7 @@ The open source ServerOS panel: one place to run the Linux servers you already o
 
 Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
 
-⭐ Stars: 1.5k  
+⭐ Stars: 1.7k  
 💻 Language: Rust  
 🔗 [github.com/sol1560/captae](https://github.com/sol1560/captae)
 
@@ -2833,7 +2865,7 @@ Local media downloader and library for macOS, Windows and Linux, with a browser 
 
 High-performance, low-latency remote desktop QUIC transport · hardware encoding and decoding · up to 120 fps Windows · macOS · Linux · An…
 
-⭐ Stars: 2k  
+⭐ Stars: 2.1k  
 💻 Language: Rust  
 🔗 [github.com/sqlpxc/airhand](https://github.com/sqlpxc/airhand)
 
@@ -2872,7 +2904,7 @@ Stack trace visualizer
 
 The LLM Evaluation Framework
 
-⭐ Stars: 19.7k  
+⭐ Stars: 19.8k  
 💻 Language: Python  
 🔗 [github.com/confident-ai/deepeval](https://github.com/confident-ai/deepeval)
 
@@ -2896,7 +2928,7 @@ The open and composable observability and data visualization platform. Visualize
 
 A modern load testing tool, using Go and JavaScript
 
-⭐ Stars: 32.4k  
+⭐ Stars: 32.5k  
 💻 Language: Go  
 🔗 [github.com/grafana/k6](https://github.com/grafana/k6)
 
@@ -2928,7 +2960,7 @@ CNCF Jaeger, a Distributed Tracing Platform
 
 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One o…
 
-⭐ Stars: 38k  
+⭐ Stars: 38.1k  
 💻 Language: TypeScript  
 🔗 [github.com/langfuse/langfuse](https://github.com/langfuse/langfuse)
 
@@ -2936,7 +2968,7 @@ CNCF Jaeger, a Distributed Tracing Platform
 
 Open one URL in Firefox, Chromium, Epiphany and more side by side, each a real browser in its own Linux VM running in WebAssembly in your…
 
-⭐ Stars: 135  
+⭐ Stars: 140  
 💻 Language: TypeScript  
 🔗 [github.com/michidk/sidebyside](https://github.com/michidk/sidebyside)
 
@@ -2976,7 +3008,7 @@ The pytest framework makes it easy to write small tests, yet scales to support c
 
 Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores data in PostgreSQL or ClickHouse. Accepts OpenTelemetry d…
 
-⭐ Stars: 630  
+⭐ Stars: 634  
 💻 Language: TypeScript  
 🔗 [github.com/replit/datacat](https://github.com/replit/datacat)
 
@@ -3008,7 +3040,7 @@ SigNoz is an open-source, OpenTelemetry-native observability platform for your t
 
 The open-source agent for CI/CD reliability.
 
-⭐ Stars: 17k  
+⭐ Stars: 17.3k  
 💻 Language: Python  
 🔗 [github.com/tracer-cloud/opensre](https://github.com/tracer-cloud/opensre)
 
@@ -3079,7 +3111,7 @@ Apache Spark - A unified analytics engine for large-scale data processing
 
 Apache Superset is a Data Visualization and Data Exploration Platform
 
-⭐ Stars: 75.7k  
+⭐ Stars: 75.8k  
 💻 Language: Python  
 🔗 [github.com/apache/superset](https://github.com/apache/superset)
 
@@ -3087,7 +3119,7 @@ Apache Superset is a Data Visualization and Data Exploration Platform
 
 Builds vector tilesets from geographic features, like tippecanoe, several times faster
 
-⭐ Stars: 77  
+⭐ Stars: 78  
 💻 Language: Rust  
 🔗 [github.com/birkskyum/manby](https://github.com/birkskyum/manby)
 
@@ -3143,7 +3175,7 @@ Always know what to expect from your data.
 
 The data transformation tool the open-source community deserves. Build visual DuckDB pipelines in SQL or Python and trace a result cell b…
 
-⭐ Stars: 301  
+⭐ Stars: 309  
 💻 Language: Python  
 🔗 [github.com/hugues31/duckpad](https://github.com/hugues31/duckpad)
 
@@ -3167,7 +3199,7 @@ A reactive notebook for Python — run reproducible experiments, query with SQL,
 
 The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar\_chart:
 
-⭐ Stars: 50.7k  
+⭐ Stars: 50.8k  
 💻 Language: Clojure  
 🔗 [github.com/metabase/metabase](https://github.com/metabase/metabase)
 
@@ -3199,7 +3231,7 @@ Streamlit — The agent-native framework for data apps and dashboards.
 
 Opensource Revenue-first analytics for indie hackers & solo founders
 
-⭐ Stars: 847  
+⭐ Stars: 846  
 💻 Language: TypeScript  
 🔗 [github.com/surendrapandar/minilytics](https://github.com/surendrapandar/minilytics)
 
@@ -3230,7 +3262,7 @@ An autonomous agent that conducts deep research on any data using any LLM provid
 
 A Lean formalization of the Classification of Finite Simple Groups
 
-⭐ Stars: 182  
+⭐ Stars: 181  
 💻 Language: Lean  
 🔗 [github.com/axiommath/cfsg](https://github.com/axiommath/cfsg)
 
@@ -3246,7 +3278,7 @@ An NES CPU compiled into the weights of a stock Qwen3.5 model
 
 Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.
 
-⭐ Stars: 379.9k  
+⭐ Stars: 380k  
 💻 Language: Python  
 🔗 [github.com/donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)
 
@@ -3270,7 +3302,7 @@ freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming,
 
 64-bit out-of-order superscalar RISC-V processor (RV64IMAFDV + Zba/Zbb) in SystemVerilog. Boots Linux 6.6.50 + BusyBox under Sv39 virtual…
 
-⭐ Stars: 69  
+⭐ Stars: 70  
 💻 Language: C++  
 🔗 [github.com/fursoy/fursoy-cpu](https://github.com/fursoy/fursoy-cpu)
 
@@ -3278,7 +3310,7 @@ freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming,
 
 Web Extension for saving a faithful copy of a complete web page in a single HTML file
 
-⭐ Stars: 23k  
+⭐ Stars: 23.1k  
 💻 Language: JavaScript  
 🔗 [github.com/gildas-lormeau/singlefile](https://github.com/gildas-lormeau/singlefile)
 
@@ -3286,7 +3318,7 @@ Web Extension for saving a faithful copy of a complete web page in a single HTML
 
 Humanoid whole-body motion tracking with one differentiable world model.
 
-⭐ Stars: 2.1k  
+⭐ Stars: 2.2k  
 💻 Language: Python  
 🔗 [github.com/hybridrobotics/supermimic](https://github.com/hybridrobotics/supermimic)
 
@@ -3302,7 +3334,7 @@ Animated, steppable code explainers. Zero-dependency TypeScript, SVG output, bro
 
 Universal markup converter
 
-⭐ Stars: 47.1k  
+⭐ Stars: 47.2k  
 💻 Language: Haskell  
 🔗 [github.com/jgm/pandoc](https://github.com/jgm/pandoc)
 
@@ -3310,7 +3342,7 @@ Universal markup converter
 
 A complete computer science study plan to become a software engineer.
 
-⭐ Stars: 365.2k  
+⭐ Stars: 365.3k  
 💻 Language: Unknown  
 🔗 [github.com/jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university)
 
@@ -3318,7 +3350,7 @@ A complete computer science study plan to become a software engineer.
 
 The simplest, fastest repository for training/finetuning medium-sized GPTs.
 
-⭐ Stars: 65.2k  
+⭐ Stars: 65.3k  
 💻 Language: Python  
 🔗 [github.com/karpathy/nanogpt](https://github.com/karpathy/nanogpt)
 
@@ -3358,7 +3390,7 @@ Project documentation with Markdown.
 
 A collective list of free APIs
 
-⭐ Stars: 502.3k  
+⭐ Stars: 502.4k  
 💻 Language: Python  
 🔗 [github.com/public-apis/public-apis](https://github.com/public-apis/public-apis)
 
@@ -3382,7 +3414,7 @@ Create book from markdown files. Like Gitbook but implemented in Rust
 
 😎 Awesome lists about all kinds of interesting topics \[NOTE: Pull requests are temporarily disabled until I have a chance to catch up wit…
 
-⭐ Stars: 545.5k  
+⭐ Stars: 546k  
 💻 Language: Unknown  
 🔗 [github.com/sindresorhus/awesome](https://github.com/sindresorhus/awesome)
 
@@ -3390,7 +3422,7 @@ Create book from markdown files. Like Gitbook but implemented in Rust
 
 A lightweight, scaleable rigid-body physics solver
 
-⭐ Stars: 293  
+⭐ Stars: 297  
 💻 Language: Python  
 🔗 [github.com/skild-ai/steel](https://github.com/skild-ai/steel)
 
@@ -3461,7 +3493,7 @@ A smarter cd command. Supports all major shells.
 
 Local voice dictation for mac, windows and linux
 
-⭐ Stars: 9.3k  
+⭐ Stars: 9.4k  
 💻 Language: Rust  
 🔗 [github.com/anomalyco/hex](https://github.com/anomalyco/hex)
 
@@ -3469,7 +3501,7 @@ Local voice dictation for mac, windows and linux
 
 Notifications for Wayland that look like they belong on a computer from this decade. Drawn with Rune.
 
-⭐ Stars: 262  
+⭐ Stars: 263  
 💻 Language: Rust  
 🔗 [github.com/anomalyco/hokum](https://github.com/anomalyco/hokum)
 
@@ -3493,7 +3525,7 @@ Install Linux next to Windows without a USB stick
 
 ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
 
-⭐ Stars: 32.7k  
+⭐ Stars: 32.8k  
 💻 Language: Rust  
 🔗 [github.com/atuinsh/atuin](https://github.com/atuinsh/atuin)
 
@@ -3501,7 +3533,7 @@ Install Linux next to Windows without a USB stick
 
 Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in
 
-⭐ Stars: 2k  
+⭐ Stars: 2.1k  
 💻 Language: Rust  
 🔗 [github.com/avaneesh-inamdar/stream-tube-desktop](https://github.com/avaneesh-inamdar/stream-tube-desktop)
 
@@ -3509,11 +3541,19 @@ Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return
 
 A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.
 
-⭐ Stars: 1.2k  
+⭐ Stars: 1.5k  
 💻 Language: Rust  
 🔗 [github.com/beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)
 
-### 9. [burntsushi/ripgrep](https://github.com/burntsushi/ripgrep)
+### 9. [brmmm3/zar-rs](https://github.com/brmmm3/zar-rs)
+
+High-performance archive(r) written in Rust with lanuage bindings for C, C++, C\#, Go, Java, Python, Lua and node.js
+
+⭐ Stars: 62  
+💻 Language: Rust  
+🔗 [github.com/brmmm3/zar-rs](https://github.com/brmmm3/zar-rs)
+
+### 10. [burntsushi/ripgrep](https://github.com/burntsushi/ripgrep)
 
 ripgrep recursively searches directories for a regex pattern while respecting your gitignore
 
@@ -3521,15 +3561,15 @@ ripgrep recursively searches directories for a regex pattern while respecting yo
 💻 Language: Rust  
 🔗 [github.com/burntsushi/ripgrep](https://github.com/burntsushi/ripgrep)
 
-### 10. [chanke17/kurocat](https://github.com/chanke17/kurocat)
+### 11. [chanke17/kurocat](https://github.com/chanke17/kurocat)
 
 KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux…
 
-⭐ Stars: 917  
+⭐ Stars: 946  
 💻 Language: C++  
 🔗 [github.com/chanke17/kurocat](https://github.com/chanke17/kurocat)
 
-### 11. [charmbracelet/gum](https://github.com/charmbracelet/gum)
+### 12. [charmbracelet/gum](https://github.com/charmbracelet/gum)
 
 A tool for glamorous shell scripts 🎀
 
@@ -3537,7 +3577,7 @@ A tool for glamorous shell scripts 🎀
 💻 Language: Go  
 🔗 [github.com/charmbracelet/gum](https://github.com/charmbracelet/gum)
 
-### 12. [clementtsang/bottom](https://github.com/clementtsang/bottom)
+### 13. [clementtsang/bottom](https://github.com/clementtsang/bottom)
 
 Yet another cross-platform graphical process/system monitor.
 
@@ -3545,15 +3585,15 @@ Yet another cross-platform graphical process/system monitor.
 💻 Language: Rust  
 🔗 [github.com/clementtsang/bottom](https://github.com/clementtsang/bottom)
 
-### 13. [devicedaw/device](https://github.com/devicedaw/device)
+### 14. [devicedaw/device](https://github.com/devicedaw/device)
 
 A cross-platform digital audio workstation with a real-time C++ engine and a GPU-drawn Rust interface.
 
-⭐ Stars: 72  
+⭐ Stars: 233  
 💻 Language: Rust  
 🔗 [github.com/devicedaw/device](https://github.com/devicedaw/device)
 
-### 14. [djyde/dalibre](https://github.com/djyde/dalibre)
+### 15. [djyde/dalibre](https://github.com/djyde/dalibre)
 
 A lightweight Calibre alternative
 
@@ -3561,7 +3601,7 @@ A lightweight Calibre alternative
 💻 Language: Go  
 🔗 [github.com/djyde/dalibre](https://github.com/djyde/dalibre)
 
-### 15. [eza-community/eza](https://github.com/eza-community/eza)
+### 16. [eza-community/eza](https://github.com/eza-community/eza)
 
 A modern alternative to ls
 
@@ -3569,23 +3609,23 @@ A modern alternative to ls
 💻 Language: Rust  
 🔗 [github.com/eza-community/eza](https://github.com/eza-community/eza)
 
-### 16. [ffmpeg/ffmpeg](https://github.com/ffmpeg/ffmpeg)
+### 17. [ffmpeg/ffmpeg](https://github.com/ffmpeg/ffmpeg)
 
 Mirror of https://git.ffmpeg.org/ffmpeg.git
 
-⭐ Stars: 68.6k  
+⭐ Stars: 68.7k  
 💻 Language: C  
 🔗 [github.com/ffmpeg/ffmpeg](https://github.com/ffmpeg/ffmpeg)
 
-### 17. [heydeer/slimdeer](https://github.com/heydeer/slimdeer)
+### 18. [heydeer/slimdeer](https://github.com/heydeer/slimdeer)
 
 Smaller images, same picture. Compress PNGs to PNG or WebP with automatic quality. PNG output is 8–12% smaller than TinyPNG at equal qual… *(renamed from heydeer/pngdeer)*
 
-⭐ Stars: 591  
+⭐ Stars: 597  
 💻 Language: Rust  
 🔗 [github.com/heydeer/slimdeer](https://github.com/heydeer/slimdeer)
 
-### 18. [htop-dev/htop](https://github.com/htop-dev/htop)
+### 19. [htop-dev/htop](https://github.com/htop-dev/htop)
 
 htop - an interactive process viewer
 
@@ -3593,23 +3633,23 @@ htop - an interactive process viewer
 💻 Language: C  
 🔗 [github.com/htop-dev/htop](https://github.com/htop-dev/htop)
 
-### 19. [hugo-dz/spritefusion-sprite-normals](https://github.com/hugo-dz/spritefusion-sprite-normals)
+### 20. [hugo-dz/spritefusion-sprite-normals](https://github.com/hugo-dz/spritefusion-sprite-normals)
 
 A tool to generate normal maps from any sprite and animated sprite sheet.
 
-⭐ Stars: 872  
+⭐ Stars: 876  
 💻 Language: Rust  
 🔗 [github.com/hugo-dz/spritefusion-sprite-normals](https://github.com/hugo-dz/spritefusion-sprite-normals)
 
-### 20. [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping)
+### 21. [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping)
 
 Paste a link, get captioned 9:16 clips in \~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).
 
-⭐ Stars: 3.1k  
+⭐ Stars: 3.2k  
 💻 Language: Python  
 🔗 [github.com/iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping)
 
-### 21. [imagemagick/imagemagick](https://github.com/imagemagick/imagemagick)
+### 22. [imagemagick/imagemagick](https://github.com/imagemagick/imagemagick)
 
 ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and…
 
@@ -3617,7 +3657,7 @@ ImageMagick is a free, open-source software suite for creating, editing, convert
 💻 Language: C  
 🔗 [github.com/imagemagick/imagemagick](https://github.com/imagemagick/imagemagick)
 
-### 22. [johncassil/dontallow](https://github.com/johncassil/dontallow)
+### 23. [johncassil/dontallow](https://github.com/johncassil/dontallow)
 
 Auto-dismiss the macOS 'Allow X to find devices on local networks?' prompt. Presses Don't Allow for you, zero CPU idle, survives reboots.
 
@@ -3625,7 +3665,7 @@ Auto-dismiss the macOS 'Allow X to find devices on local networks?' prompt. Pres
 💻 Language: Swift  
 🔗 [github.com/johncassil/dontallow](https://github.com/johncassil/dontallow)
 
-### 23. [jqlang/jq](https://github.com/jqlang/jq)
+### 24. [jqlang/jq](https://github.com/jqlang/jq)
 
 Command-line JSON processor
 
@@ -3633,7 +3673,7 @@ Command-line JSON processor
 💻 Language: C  
 🔗 [github.com/jqlang/jq](https://github.com/jqlang/jq)
 
-### 24. [junegunn/fzf](https://github.com/junegunn/fzf)
+### 25. [junegunn/fzf](https://github.com/junegunn/fzf)
 
 :cherry\_blossom: A command-line fuzzy finder
 
@@ -3641,15 +3681,15 @@ Command-line JSON processor
 💻 Language: Go  
 🔗 [github.com/junegunn/fzf](https://github.com/junegunn/fzf)
 
-### 25. [justrach/nanolight](https://github.com/justrach/nanolight)
+### 26. [justrach/nanolight](https://github.com/justrach/nanolight)
 
 A ⌘Space launcher for the Mac, drawn by nanoui: apps, math, Google suggestions with results in the panel, Grok and X
 
-⭐ Stars: 410  
+⭐ Stars: 409  
 💻 Language: Zig  
 🔗 [github.com/justrach/nanolight](https://github.com/justrach/nanolight)
 
-### 26. [koalaman/shellcheck](https://github.com/koalaman/shellcheck)
+### 27. [koalaman/shellcheck](https://github.com/koalaman/shellcheck)
 
 ShellCheck, a static analysis tool for shell scripts
 
@@ -3657,7 +3697,7 @@ ShellCheck, a static analysis tool for shell scripts
 💻 Language: Haskell  
 🔗 [github.com/koalaman/shellcheck](https://github.com/koalaman/shellcheck)
 
-### 27. [krisgfx9/wireless-device-battery-monitor](https://github.com/krisgfx9/wireless-device-battery-monitor)
+### 28. [krisgfx9/wireless-device-battery-monitor](https://github.com/krisgfx9/wireless-device-battery-monitor)
 
 Windows 10/11 tray app showing battery levels of wireless mice, headsets, keyboards and controllers without vendor software. *(vault note)* *(repository unavailable (deleted, private, or inaccessible))*
 
@@ -3665,23 +3705,23 @@ Windows 10/11 tray app showing battery levels of wireless mice, headsets, keyboa
 💻 Language: Unknown  
 🔗 [github.com/krisgfx9/wireless-device-battery-monitor](https://github.com/krisgfx9/wireless-device-battery-monitor)
 
-### 28. [lemxy/winrust](https://github.com/lemxy/winrust)
+### 29. [lemxy/winrust](https://github.com/lemxy/winrust)
 
 Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.
 
-⭐ Stars: 1.9k  
+⭐ Stars: 2k  
 💻 Language: Rust  
 🔗 [github.com/lemxy/winrust](https://github.com/lemxy/winrust)
 
-### 29. [lishuangqiang/mixbar](https://github.com/lishuangqiang/mixbar)
+### 30. [lishuangqiang/mixbar](https://github.com/lishuangqiang/mixbar)
 
 Per-app volume mixer for macOS — no driver, no account. Built on Core Audio Process Tap.
 
-⭐ Stars: 366  
+⭐ Stars: 367  
 💻 Language: Swift  
 🔗 [github.com/lishuangqiang/mixbar](https://github.com/lishuangqiang/mixbar)
 
-### 30. [lonthq/overtone-captions](https://github.com/lonthq/overtone-captions)
+### 31. [lonthq/overtone-captions](https://github.com/lonthq/overtone-captions)
 
 Reliable transcription, with captions cut for every screen shape from one file. An open caption format, a video.js plugin with style pack…
 
@@ -3689,7 +3729,7 @@ Reliable transcription, with captions cut for every screen shape from one file. 
 💻 Language: TypeScript  
 🔗 [github.com/lonthq/overtone-captions](https://github.com/lonthq/overtone-captions)
 
-### 31. [mikefarah/yq](https://github.com/mikefarah/yq)
+### 32. [mikefarah/yq](https://github.com/mikefarah/yq)
 
 yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor
 
@@ -3697,15 +3737,15 @@ yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties pro
 💻 Language: Go  
 🔗 [github.com/mikefarah/yq](https://github.com/mikefarah/yq)
 
-### 32. [obsproject/obs-studio](https://github.com/obsproject/obs-studio)
+### 33. [obsproject/obs-studio](https://github.com/obsproject/obs-studio)
 
 OBS Studio - Free and open source software for live streaming and screen recording
 
-⭐ Stars: 80.3k  
+⭐ Stars: 80.4k  
 💻 Language: C  
 🔗 [github.com/obsproject/obs-studio](https://github.com/obsproject/obs-studio)
 
-### 33. [os6/nospeaker](https://github.com/os6/nospeaker)
+### 34. [os6/nospeaker](https://github.com/os6/nospeaker)
 
 make your macbook's trackpad talk using its haptic motor
 
@@ -3713,15 +3753,15 @@ make your macbook's trackpad talk using its haptic motor
 💻 Language: Swift  
 🔗 [github.com/os6/nospeaker](https://github.com/os6/nospeaker)
 
-### 34. [sharkdp/bat](https://github.com/sharkdp/bat)
+### 35. [sharkdp/bat](https://github.com/sharkdp/bat)
 
 A cat(1) clone with wings.
 
-⭐ Stars: 61.6k  
+⭐ Stars: 61.7k  
 💻 Language: Rust  
 🔗 [github.com/sharkdp/bat](https://github.com/sharkdp/bat)
 
-### 35. [sharkdp/fd](https://github.com/sharkdp/fd)
+### 36. [sharkdp/fd](https://github.com/sharkdp/fd)
 
 A simple, fast and user-friendly alternative to 'find'
 
@@ -3729,7 +3769,7 @@ A simple, fast and user-friendly alternative to 'find'
 💻 Language: Rust  
 🔗 [github.com/sharkdp/fd](https://github.com/sharkdp/fd)
 
-### 36. [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine)
+### 37. [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine)
 
 A command-line benchmarking tool
 
@@ -3737,7 +3777,7 @@ A command-line benchmarking tool
 💻 Language: Rust  
 🔗 [github.com/sharkdp/hyperfine](https://github.com/sharkdp/hyperfine)
 
-### 37. [simpsoka/zigzag](https://github.com/simpsoka/zigzag)
+### 38. [simpsoka/zigzag](https://github.com/simpsoka/zigzag)
 
 Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create d…
 
@@ -3745,15 +3785,15 @@ Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into
 💻 Language: Rust  
 🔗 [github.com/simpsoka/zigzag](https://github.com/simpsoka/zigzag)
 
-### 38. [starship/starship](https://github.com/starship/starship)
+### 39. [starship/starship](https://github.com/starship/starship)
 
 ☄🌌️ The minimal, blazing-fast, and infinitely customizable prompt for any shell!
 
-⭐ Stars: 61k  
+⭐ Stars: 61.1k  
 💻 Language: Rust  
 🔗 [github.com/starship/starship](https://github.com/starship/starship)
 
-### 39. [tealdeer-rs/tealdeer](https://github.com/tealdeer-rs/tealdeer)
+### 40. [tealdeer-rs/tealdeer](https://github.com/tealdeer-rs/tealdeer)
 
 A very fast implementation of tldr in Rust.
 
@@ -3761,15 +3801,15 @@ A very fast implementation of tldr in Rust.
 💻 Language: Rust  
 🔗 [github.com/tealdeer-rs/tealdeer](https://github.com/tealdeer-rs/tealdeer)
 
-### 40. [th0rgal/satmux](https://github.com/th0rgal/satmux)
+### 41. [th0rgal/satmux](https://github.com/th0rgal/satmux)
 
 Accelerate high-latency GEO inflight Wi-Fi via warm BBR TCP multiplexing + 1-RTT Ground-TLS + zlib (zero dependencies)
 
-⭐ Stars: 1.1k  
+⭐ Stars: 1.3k  
 💻 Language: Python  
 🔗 [github.com/th0rgal/satmux](https://github.com/th0rgal/satmux)
 
-### 41. [tmux/tmux](https://github.com/tmux/tmux)
+### 42. [tmux/tmux](https://github.com/tmux/tmux)
 
 tmux source code
 
@@ -3777,15 +3817,15 @@ tmux source code
 💻 Language: C  
 🔗 [github.com/tmux/tmux](https://github.com/tmux/tmux)
 
-### 42. [wquguru/cicada](https://github.com/wquguru/cicada)
+### 43. [wquguru/cicada](https://github.com/wquguru/cicada)
 
 知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or strea…
 
-⭐ Stars: 3.9k  
+⭐ Stars: 4k  
 💻 Language: Swift  
 🔗 [github.com/wquguru/cicada](https://github.com/wquguru/cicada)
 
-### 43. [xampprocky/tokei](https://github.com/xampprocky/tokei)
+### 44. [xampprocky/tokei](https://github.com/xampprocky/tokei)
 
 Count your code, quickly.
 
@@ -3793,15 +3833,15 @@ Count your code, quickly.
 💻 Language: Rust  
 🔗 [github.com/xampprocky/tokei](https://github.com/xampprocky/tokei)
 
-### 44. [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
+### 45. [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
 
 A feature-rich command-line audio/video downloader
 
-⭐ Stars: 211.9k  
+⭐ Stars: 212.2k  
 💻 Language: Python  
 🔗 [github.com/yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
 
-### 45. [zellij-org/zellij](https://github.com/zellij-org/zellij)
+### 46. [zellij-org/zellij](https://github.com/zellij-org/zellij)
 
 A terminal workspace with batteries included
 
@@ -3809,19 +3849,19 @@ A terminal workspace with batteries included
 💻 Language: Rust  
 🔗 [github.com/zellij-org/zellij](https://github.com/zellij-org/zellij)
 
-### 46. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
+### 47. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
 
 AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈…
 
-⭐ Stars: 19.4k  
+⭐ Stars: 20.2k  
 💻 Language: Python  
 🔗 [github.com/zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
 
-### 47. [zigaowang/zigzag](https://github.com/zigaowang/zigzag)
+### 48. [zigaowang/zigzag](https://github.com/zigaowang/zigzag)
 
 Feels great. Weighs nothing. The lightweight browser for Mac.
 
-⭐ Stars: 398  
+⭐ Stars: 400  
 💻 Language: Swift  
 🔗 [github.com/zigaowang/zigzag](https://github.com/zigaowang/zigzag)
 
@@ -3844,7 +3884,7 @@ Anonymous email forwarding
 
 Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing contr…
 
-⭐ Stars: 79.8k  
+⭐ Stars: 79.9k  
 💻 Language: Dart  
 🔗 [github.com/appflowy-io/appflowy](https://github.com/appflowy-io/appflowy)
 
@@ -3980,7 +4020,7 @@ A private messenger for Android.
 
 A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.
 
-⭐ Stars: 6.8k  
+⭐ Stars: 6.9k  
 💻 Language: Java  
 🔗 [github.com/simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv)
 
@@ -4012,7 +4052,7 @@ Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)
 
 There can be more than Notion and Miro. AFFiNE(pronounced \[ə‘fain\]) is a next-gen knowledge base that brings planning, sorting and creati…
 
-⭐ Stars: 80.8k  
+⭐ Stars: 81.3k  
 💻 Language: TypeScript  
 🔗 [github.com/toeverything/affine](https://github.com/toeverything/affine)
 
@@ -4036,7 +4076,7 @@ Source code for 2FAS Auth Android app
 
 Chrome extension: look back at posts that scrolled past on your X home timeline
 
-⭐ Stars: 452  
+⭐ Stars: 455  
 💻 Language: JavaScript  
 🔗 [github.com/yetone/rewind-for-x](https://github.com/yetone/rewind-for-x)
 
