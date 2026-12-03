@@ -1,0 +1,45 @@
+name: Render README
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "catalog/**"
+      - "README.md"
+      - "scripts/build_readme.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-readme
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Render README from catalog
+        run: python3 scripts/build_readme.py
+
+      - name: Run tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README.md already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Render README from catalog"
+          git push

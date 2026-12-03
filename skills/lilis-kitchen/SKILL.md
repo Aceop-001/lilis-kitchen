@@ -68,8 +68,9 @@ below 1M, nearest 100k above, so 28,997 is stored as 29000 — present it as "~2
 4. **Present 3–5 options**, each with:
    - linked name: `[owner/repo](url)`
    - one-line description (from the catalog; mark `(vault note)` when `description_source` is `vault_note`)
-   - `💻 language` (write "Unknown" if null) and `⭐ stars` (write "unavailable" if null),
-     plus "as of <metadata_refreshed date>"
+   - `Language: <language>` (write "Unknown" if null) and `Stars: <stars>` (write "unavailable"
+     if null), plus "as of <metadata_refreshed date>". Use plain text: no emoji, including the
+     emoji prefix on catalog category titles
    - one sentence on **why it fits this request**, and any caveat (archived, different language, broad scope)
 5. **Setup guidance**: only from reliable sources — the project's own README/docs or official
    package registry page. Link them; do not invent commands. If you have not read the docs, say
