@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-02T05:34:21+05:30",
+ "metadata_refreshed": "2026-12-03T05:33:43+05:30",
  "category": "🔌 APIs, MCP servers, and integrations",
  "category_id": "07-apis-mcp-servers-and-integrations",
- "repo_count": 16,
+ "repo_count": 17,
  "repositories": [
   {
    "name": "4yk5/ghostman",
@@ -63,7 +63,7 @@
    "description": "MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. Asks before it pays.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 454,
+   "stars": 455,
    "archived": false,
    "metadata_status": "live"
   },
@@ -135,7 +135,7 @@
    "description": "Model Context Protocol Reference Servers",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 92400,
+   "stars": 92500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -171,7 +171,7 @@
    "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
    "description_source": "github",
    "language": "Python",
-   "stars": 28800,
+   "stars": 28900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -196,6 +196,18 @@
    "description_source": "github",
    "language": "JavaScript",
    "stars": 48700,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "category": "🔌 APIs, MCP servers, and integrations",
+   "category_id": "07-apis-mcp-servers-and-integrations",
+   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "description_source": "github",
+   "language": "Rust",
+   "stars": 650,
    "archived": false,
    "metadata_status": "live"
   }
