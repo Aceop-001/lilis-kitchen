@@ -26,6 +26,12 @@ SYN = {  # small expansion table so capability words also match common phrasing
     "skill": ["skills"], "skills": ["skill"], "framework": ["frameworks", "library", "sdk"],
 }
 
+EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0E\uFE0F\u200D]")
+
+def plain(text):
+    """Category titles in the catalog carry emoji; drop them from human-readable output."""
+    return re.sub(r"\s{2,}", " ", EMOJI.sub("", text or "")).strip()
+
 def load(src):
     if re.match(r"^https?://", src):
         req = urllib.request.Request(src, headers={"User-Agent": "lilis-kitchen-skill/1"})
@@ -101,7 +107,7 @@ def main():
                 c = load(a.source); seen = {}
                 for e in c["repositories"]: seen[e["category_id"]] = seen.get(e["category_id"], 0) + 1
                 cats = [{"id": k, "count": v, "title": k} for k, v in seen.items()]
-            for c in cats: print(f"{c['id']}\t{c['count']}\t{c['title']}")
+            for c in cats: print(f"{c['id']}\t{c['count']}\t{plain(c['title'])}")
             return
         data, repos = None, None
         if a.category and a.source.endswith("catalog.json"):
@@ -152,7 +158,7 @@ def main():
     if terms and len(terms) > 1 and best < 2:
         print("Note: only weak (single-word) matches found; treat these as loose alternatives.")
     spread = {}
-    for _, _, e in res: spread[e["category"]] = spread.get(e["category"], 0) + 1
+    for _, _, e in res: spread[plain(e["category"])] = spread.get(plain(e["category"]), 0) + 1
     if len(spread) > 1:
         print("Matches span categories: " + "; ".join(f"{k} ({v})" for k, v in spread.items()))
     for i, (s, _, e) in enumerate(res, 1):
@@ -161,6 +167,6 @@ def main():
         if e.get("description_source") == "vault_note": d += " (vault note)"
         tag = " [ARCHIVED]" if e.get("archived") else ""
         print(f"\n{i}. {e['name']}{tag}  (score {s:.1f})\n   {e['url']}\n   {d}\n"
-              f"   Stars: {st} · Language: {e.get('language') or 'Unknown'} · Category: {e['category']}")
+              f"   Stars: {st} · Language: {e.get('language') or 'Unknown'} · Category: {plain(e['category'])}")
 
 if __name__ == "__main__": main()
