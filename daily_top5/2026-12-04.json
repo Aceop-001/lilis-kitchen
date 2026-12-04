@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-04",
+ "source": "Lili daily Top 5 (GitHub search API, HN Show HN via Algolia, GitHub release feeds; Reddit 403)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "welcome-to-the-sunny-side/misa77",
+   "category": "Compression and data infrastructure",
+   "url": "https://github.com/welcome-to-the-sunny-side/misa77",
+   "one_liner": "C++ compression codec tuned for decode throughput, claiming faster decompression than LZ4/zstd at better ratios.",
+   "created_or_released": "2026-07-02",
+   "date_type": "repo creation date",
+   "discovery_case": "older project with exceptional value",
+   "license": "MIT",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-01",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Speed/ratio claims are author benchmarks, not independently verified",
+    "Young format; ecosystem/bindings far behind zstd/LZ4"
+   ],
+   "metrics": {
+    "stars": 394,
+    "forks": 15,
+    "observed": "2026-12-04 05:01 IST"
+   },
+   "unverified": [
+    "benchmark claims",
+    "latest_release"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "paoloanzn/ane-native",
+   "category": "LLM inference, local AI, and model serving",
+   "url": "https://github.com/paoloanzn/ane-native",
+   "one_liner": "Native C++ inference library targeting the Apple Neural Engine directly.",
+   "created_or_released": "2026-12-01",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "BSD-3-Clause",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-12-03",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Apple Silicon only",
+    "3 days old; model coverage and performance unverified"
+   ],
+   "metrics": {
+    "stars": 212,
+    "forks": 18,
+    "observed": "2026-12-04 05:01 IST"
+   },
+   "unverified": [
+    "performance claims",
+    "supported models"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "arktypeio/arktype",
+   "category": "Developer tools and TypeScript libraries",
+   "url": "https://github.com/arktypeio/arktype",
+   "one_liner": "Set-theoretic TypeScript runtime validator; 3.0 adds precompiled validation (Show HN 2026-12-03).",
+   "created_or_released": "2026-12-03",
+   "date_type": "release date (arktype@3.0.2; 3.0.1 also 2026-12-03)",
+   "discovery_case": "significant new release",
+   "license": "MIT",
+   "maintenance_status": "active, established",
+   "last_activity": "2026-12-03",
+   "usefulness": 8,
+   "technical_quality": 9,
+   "originality": "Established project",
+   "limitations": [
+    "Major version: migration from 2.x may break code",
+    "Perf claims from project blog"
+   ],
+   "metrics": {
+    "stars": 7896,
+    "forks": 186,
+    "observed": "2026-12-04 05:01 IST"
+   },
+   "unverified": [
+    "exact 3.0.0 release date"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "seeARMS/keystone",
+   "category": "Self-hosted apps and home automation",
+   "url": "https://github.com/seeARMS/keystone",
+   "one_liner": "Self-hosted virtual 'AI Key' for UniFi Protect: plain-English event search, descriptions and third-party camera detections with local models.",
+   "created_or_released": "2026-12-01",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-12-03",
+   "usefulness": 6,
+   "technical_quality": 6,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Only useful with UniFi Protect",
+    "Days old; reliability unverified"
+   ],
+   "metrics": {
+    "stars": 181,
+    "forks": 30,
+    "observed": "2026-12-04 05:01 IST"
+   },
+   "unverified": [
+    "accuracy claims"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "luka0x12/Lyra",
+   "category": "AI/ML education and model training",
+   "url": "https://github.com/luka0x12/Lyra",
+   "one_liner": "Full pretraining, SFT and inference pipeline for a 326M decoder-only Transformer trained from scratch on 6.4B tokens on one RTX 3060 Ti.",
+   "created_or_released": "2026-12-02",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-12-03",
+   "usefulness": 6,
+   "technical_quality": 6,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Educational-scale model, not production quality",
+    "Training claims not independently reproduced"
+   ],
+   "metrics": {
+    "stars": 505,
+    "forks": 55,
+    "observed": "2026-12-04 05:01 IST"
+   },
+   "unverified": [
+    "training token count",
+    "eval results"
+   ]
+  }
+ ]
+}
