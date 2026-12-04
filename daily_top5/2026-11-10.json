@@ -1,0 +1,148 @@
+{
+ "date": "2026-11-10",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "ShayanAbbas1/dbdelve",
+   "category": "Developer tooling: database clients",
+   "url": "https://github.com/ShayanAbbas1/dbdelve",
+   "one_liner": "Native, cross-platform, multi-engine database client written in Rust with GPUI, no Electron or JVM.",
+   "created_or_released": "2026-11-09 23:31 IST",
+   "date_type": "latest release v0.7.1 (v0.7.0 on 2026-11-06); repo created 2026-08-17",
+   "discovery_case": "significant new release of an existing project",
+   "license": "GPL-3.0",
+   "maintenance_status": "active (14 contributors, two releases in 4 days, Show HN 87 points)",
+   "last_activity": "2026-11-09",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "GPL-3.0 limits embedding in closed tools",
+    "Pre-1.0",
+    "Alternatives: DBeaver, Beekeeper Studio, TablePlus, DataGrip"
+   ],
+   "metrics": {
+    "stars": 845,
+    "forks": 46,
+    "observed": "2026-11-10 05:11 IST"
+   },
+   "unverified": [
+    "Performance claims (million-row scrolling, low RAM) are the author's own"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "egoist/mygo",
+   "category": "Developer tooling: desktop app frameworks",
+   "url": "https://github.com/egoist/mygo",
+   "one_liner": "Go framework for desktop apps whose windows can mix a GPU-drawn native UI and a system-webview web frontend with generated TypeScript bindings.",
+   "created_or_released": "2026-11-07 14:26 IST",
+   "date_type": "latest release v0.8.3; repo created 2026-09-26",
+   "discovery_case": "older project with exceptional value",
+   "license": "MIT",
+   "maintenance_status": "very active (50+ contributors, pushed 2026-11-10, LobeHub launched a UI kit for it on 2026-11-08)",
+   "last_activity": "2026-11-10",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Pre-1.0, API may change",
+    "Alternatives: Wails, Fyne, Gio, Tauri"
+   ],
+   "metrics": {
+    "stars": 5682,
+    "forks": 344,
+    "observed": "2026-11-10 05:11 IST"
+   },
+   "unverified": []
+  },
+  {
+   "rank": 3,
+   "name": "jhaizhou-ops/S2Arm",
+   "category": "Reverse engineering: static recompilation",
+   "url": "https://github.com/jhaizhou-ops/S2Arm",
+   "one_liner": "Statically recompiles your own Nintendo Switch games to native ARM64 with Metal graphics so they run on iPhone, iPad and Apple-silicon Macs.",
+   "created_or_released": "2026-11-08 11:19 IST",
+   "date_type": "repo creation date; latest release v0.1.7 on 2026-11-09 15:07 IST",
+   "discovery_case": "genuinely new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (10+ contributors, 100+ commits, 7 releases, pushed 2026-11-10)",
+   "last_activity": "2026-11-10",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Legal gray area: needs user-supplied game dumps and Nintendo is litigious",
+    "Owner account created 2026-01; project is days old",
+    "Game compatibility unverified",
+    "Alternatives: emulators such as Ryujinx forks"
+   ],
+   "metrics": {
+    "stars": 1738,
+    "forks": 343,
+    "observed": "2026-11-10 05:11 IST"
+   },
+   "unverified": [
+    "Native-speed, heat and battery claims",
+    "Per-game compatibility"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "gokayfem/image-to-sculpt",
+   "category": "AI agents: 3D and creative skills",
+   "url": "https://github.com/gokayfem/image-to-sculpt",
+   "one_liner": "Coding-agent skill that fits a watertight 3D sculpt to one image's normals, outline and depth, checks generated side views against each other, and logs steps for Blender timelapse replay.",
+   "created_or_released": "2026-11-09 03:02 IST",
+   "date_type": "repo creation date (no releases)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "new (single author, 2 commits); author maintains related video-to-* agent skills",
+   "last_activity": "2026-11-09",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Only 2 commits so far",
+    "Relies on external image generation for unseen views",
+    "Alternatives: TripoSR, Hunyuan3D, TRELLIS image-to-3D models"
+   ],
+   "metrics": {
+    "stars": 189,
+    "forks": 13,
+    "observed": "2026-11-10 05:11 IST"
+   },
+   "unverified": [
+    "Output quality claims"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "yetone/rewind-for-x",
+   "category": "Browser extensions: personal data",
+   "url": "https://github.com/yetone/rewind-for-x",
+   "one_liner": "Chrome extension that locally records X home-timeline posts you actually saw so you can search them later, including on-device OCR of images.",
+   "created_or_released": "2026-11-09 14:58 IST",
+   "date_type": "repo creation date (no releases)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "active (single author, 10 commits, pushed 2026-11-10, has Playwright tests)",
+   "last_activity": "2026-11-10",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Load-unpacked install only, not on Chrome Web Store per README",
+    "Breaks when X changes its DOM",
+    "Caps at 3000 posts; README mainly in Chinese"
+   ],
+   "metrics": {
+    "stars": 231,
+    "forks": 8,
+    "observed": "2026-11-10 05:11 IST"
+   },
+   "unverified": []
+  }
+ ]
+}

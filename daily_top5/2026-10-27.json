@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-27",
+  "source": "Lili daily Top 5",
+  "picks": [
+    {
+      "rank": 1,
+      "name": "prototux/AARE",
+      "category": "Mobile, automotive and reverse engineering",
+      "url": "https://github.com/prototux/AARE",
+      "one_liner": "Open-source reimplementation of the phone side of Android Auto that lets F-Droid navigation, media and messaging apps run on the car head unit.",
+      "created_or_released": "2026-10-23",
+      "date_type": "repo creation date (latest release v1.1.1 on 2026-10-25)",
+      "discovery_case": "new repository",
+      "license": "GPL-3.0",
+      "maintenance_status": "newer/promising (days old, 93 commits, tagged releases)",
+      "last_activity": "2026-10-26",
+      "usefulness": 8,
+      "technical_quality": 8,
+      "originality": "Original project",
+      "limitations": [
+        "Self-described proof of concept",
+        "Head-unit compatibility not independently verified",
+        "Protocol reimplementation could break with Google changes"
+      ],
+      "metrics": {
+        "stars": 242,
+        "forks": 11,
+        "observed": "2026-10-27 05:11 IST"
+      },
+      "unverified": [
+        "head_unit_compatibility"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "hevnsnt/CVEngine",
+      "category": "Security and vulnerability management",
+      "url": "https://github.com/hevnsnt/CVEngine",
+      "one_liner": "Self-hosted external attack-surface scanner that maps internet-facing assets, fingerprints services and matches them to actively exploited CVEs with safe read-only checks.",
+      "created_or_released": "2026-10-24",
+      "date_type": "repo creation date (latest release v1.2.1 on 2026-10-26)",
+      "discovery_case": "new repository",
+      "license": "GPL-3.0",
+      "maintenance_status": "newer/promising (days old, 100+ commits, multiple releases)",
+      "last_activity": "2026-10-26",
+      "usefulness": 8,
+      "technical_quality": 7,
+      "originality": "Meaningful variation",
+      "limitations": [
+        "Days old",
+        "Read-only check safety and accuracy not independently verified",
+        "Scan only assets you own"
+      ],
+      "metrics": {
+        "stars": 377,
+        "forks": 57,
+        "observed": "2026-10-27 05:11 IST"
+      },
+      "unverified": [
+        "detection_accuracy"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "JustAResearcher/gpu-unlock-ada",
+      "category": "GPU and hardware research",
+      "url": "https://github.com/JustAResearcher/gpu-unlock-ada",
+      "one_liner": "Linux kernel module that enables an SM speed-select override on RTX 4090 before the NVIDIA driver loads, claiming about 2x FP16/BF16 tensor throughput with FP32 accumulation.",
+      "created_or_released": "2026-10-23",
+      "date_type": "repo creation date",
+      "discovery_case": "new repository",
+      "license": "GPL-2.0",
+      "maintenance_status": "active (100+ commits in 3 days)",
+      "last_activity": "2026-10-26",
+      "usefulness": 7,
+      "technical_quality": 8,
+      "originality": "Original project",
+      "limitations": [
+        "Throughput claims are the author's, not independently verified",
+        "Low-level hardware/driver hack with real risk of instability or warranty issues",
+        "Only RTX 4090 supported; other Ada GPUs experimental"
+      ],
+      "metrics": {
+        "stars": 3807,
+        "forks": 497,
+        "observed": "2026-10-27 05:11 IST"
+      },
+      "unverified": [
+        "benchmark_claims",
+        "safety"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "surendrapandar/minilytics",
+      "category": "Analytics and indie-hacker tools",
+      "url": "https://github.com/surendrapandar/minilytics",
+      "one_liner": "Self-hostable revenue-first web analytics on Cloudflare's free plan that attributes visitors and revenue to specific sources, including AI assistants.",
+      "created_or_released": "2026-10-23",
+      "date_type": "repo creation date",
+      "discovery_case": "new repository",
+      "license": "MIT",
+      "maintenance_status": "newer/promising (days old, 16 commits)",
+      "last_activity": "2026-10-26",
+      "usefulness": 7,
+      "technical_quality": 6,
+      "originality": "Meaningful variation",
+      "limitations": [
+        "Inspired by DataFast; overlaps Plausible/Umami",
+        "Tied to Cloudflare",
+        "Small commit history"
+      ],
+      "metrics": {
+        "stars": 619,
+        "forks": 162,
+        "observed": "2026-10-27 05:11 IST"
+      },
+      "unverified": [
+        "latest_release"
+      ]
+    }
+  ]
+}

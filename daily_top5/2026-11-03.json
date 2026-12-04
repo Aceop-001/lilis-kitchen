@@ -1,0 +1,149 @@
+{
+ "date": "2026-11-03",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "ivankovic/omnidiff",
+   "category": "Developer tools and CLIs",
+   "url": "https://github.com/ivankovic/omnidiff",
+   "one_liner": "Content-aware Git difftool in Rust that diffs code, images, fonts, archives and PDFs with type-specific algorithms.",
+   "created_or_released": "2026-11-01",
+   "date_type": "release date (v0.3.0; repo created 2025-10-17)",
+   "discovery_case": "significant new release",
+   "license": "AGPL-3.0-only (dual commercial license)",
+   "maintenance_status": "active",
+   "last_activity": "2026-11-02",
+   "usefulness": 8,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "AGPL limits embedding in proprietary tools",
+    "Accuracy/speed figures are self-reported benchmarks",
+    "PDF support has few test cases"
+   ],
+   "metrics": {
+    "stars": 844,
+    "forks": 15,
+    "observed": "2026-11-03 05:10 IST"
+   },
+   "unverified": [
+    "independent benchmark verification"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "Balanov/uncut",
+   "category": "AI agents and automation",
+   "url": "https://github.com/Balanov/uncut",
+   "one_liner": "Single 7 MB static Go binary coding-agent harness for pipelines and CI with no TUI, telemetry or context compaction.",
+   "created_or_released": "2026-11-01",
+   "date_type": "repo creation date (v0.1.1 same day)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (2 days old)",
+   "last_activity": "2026-11-02",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Days old, single maintainer",
+    "Sending full context every call raises token cost",
+    "Only 4 forks so far"
+   ],
+   "metrics": {
+    "stars": 571,
+    "forks": 4,
+    "observed": "2026-11-03 05:10 IST"
+   },
+   "unverified": [
+    "lossless-behaviour claims (bench not run)"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "Verlintas/NOIR",
+   "category": "Security and privacy",
+   "url": "https://github.com/Verlintas/NOIR",
+   "one_liner": "Desktop tool that audits a connected Android phone over adb for app permissions, network endpoints and data flows, with reversible fixes.",
+   "created_or_released": "2026-10-31",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (3 days old)",
+   "last_activity": "2026-11-02",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "README mainly Chinese",
+    "Owner account created 2026-07; very fast star growth not explained",
+    "Needs adb/jadx and USB debugging"
+   ],
+   "metrics": {
+    "stars": 1276,
+    "forks": 92,
+    "observed": "2026-11-03 05:10 IST"
+   },
+   "unverified": [
+    "star growth authenticity",
+    "risk-scoring accuracy"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "caru-ini/stack-diagram",
+   "category": "Developer tools and CLIs",
+   "url": "https://github.com/caru-ini/stack-diagram",
+   "one_liner": "Agent skill that turns a one-sentence stack description into an architecture diagram with official logos.",
+   "created_or_released": "2026-11-01",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (2 days old)",
+   "last_activity": "2026-11-02",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Depends on an agent that supports skills",
+    "Narrow scope; quality varies with model"
+   ],
+   "metrics": {
+    "stars": 1161,
+    "forks": 51,
+    "observed": "2026-11-03 05:10 IST"
+   },
+   "unverified": []
+  },
+  {
+   "rank": 5,
+   "name": "Gezine/CivSwitch",
+   "category": "Reverse engineering and security research",
+   "url": "https://github.com/Gezine/CivSwitch",
+   "one_liner": "XSS toolchain that gets userland JavaScript execution on Nintendo Switch 1/2 via the Civilization 7 v1.0.0 cartridge, typed in by a Pico USB-HID device.",
+   "created_or_released": "2026-11-01",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active",
+   "last_activity": "2026-11-02",
+   "usefulness": 5,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Needs the physical v1.0.0 cartridge and a Pico board",
+    "Userland only; may be patched by Nintendo",
+    "Homebrew use may carry account/console-ban risk"
+   ],
+   "metrics": {
+    "stars": 468,
+    "forks": 100,
+    "observed": "2026-11-03 05:10 IST"
+   },
+   "unverified": [
+    "firmware compatibility beyond tested versions"
+   ]
+  }
+ ]
+}

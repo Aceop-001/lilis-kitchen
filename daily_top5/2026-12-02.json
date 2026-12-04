@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-02",
+  "source": "Open Source Daily Top 5 (Grok Bot scan): GitHub search API (repos created since 2026-11-28), GitHub trending (daily), GitHub repo/release API, Hacker News Show HN (Algolia API), project READMEs. Not checked: Reddit, X/Threads.",
+  "picks": [
+    {
+      "rank": 1,
+      "name": "ENTERPILOT/GoModel",
+      "category": "AI gateway / LLM infrastructure",
+      "url": "https://github.com/ENTERPILOT/GoModel",
+      "one_liner": "Go-based AI gateway exposing one OpenAI- and Anthropic-compatible API across OpenAI, Anthropic, Gemini, Groq, xAI and other providers; positioned as a LiteLLM alternative.",
+      "created_or_released": "2026-12-01",
+      "date_type": "release date (v0.2.8; repo created 2025-12-05)",
+      "discovery_case": "significant new release of an existing project",
+      "license": "MIT",
+      "maintenance_status": "active (pushed 2026-12-02 IST)",
+      "last_activity": "2026-12-02",
+      "usefulness": 8,
+      "technical_quality": 8,
+      "originality": "Meaningful variation",
+      "limitations": [
+        "Pre-1.0 (v0.2.x)",
+        "Performance claims vs LiteLLM not independently verified",
+        "Crowded gateway space (LiteLLM, Portkey, Bifrost)"
+      ],
+      "metrics": {
+        "stars": 1390,
+        "forks": 141,
+        "observed": "2026-12-02 05:08 IST"
+      },
+      "unverified": [
+        "benchmark claims"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "antfu/img-auto-parallax",
+      "category": "Web components / frontend",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "one_liner": "Drop-in <img> WebComponent that adds on-device depth estimation and parallax to any photo via WebGPU.",
+      "created_or_released": "2026-11-30",
+      "date_type": "repo creation date (latest release v0.2.1 on 2026-12-01)",
+      "discovery_case": "genuinely new repository",
+      "license": "MIT",
+      "maintenance_status": "newer/promising (2 days old, active)",
+      "last_activity": "2026-12-02",
+      "usefulness": 7,
+      "technical_quality": 8,
+      "originality": "Original project",
+      "limitations": [
+        "Needs WebGPU + HTTPS; falls back to a plain image otherwise",
+        "Depends on Vercel's vgpu",
+        "iOS needs gyro permission prompt"
+      ],
+      "metrics": {
+        "stars": 568,
+        "forks": 17,
+        "observed": "2026-12-02 05:08 IST"
+      },
+      "unverified": []
+    },
+    {
+      "rank": 3,
+      "name": "finiteloop/truss",
+      "category": "Programming languages / AI agents",
+      "url": "https://github.com/finiteloop/truss",
+      "one_liner": "A programming language designed for agent-written code that trades authoring effort for formally verified correctness and performance.",
+      "created_or_released": "2026-11-30",
+      "date_type": "repo creation date",
+      "discovery_case": "genuinely new repository",
+      "license": "Apache-2.0",
+      "maintenance_status": "newer/experimental (2 days old, active)",
+      "last_activity": "2026-12-01",
+      "usefulness": 6,
+      "technical_quality": 7,
+      "originality": "Original project",
+      "limitations": [
+        "Very early, no releases",
+        "Verification claims not tested",
+        "Ecosystem/tooling unproven"
+      ],
+      "metrics": {
+        "stars": 433,
+        "forks": 30,
+        "observed": "2026-12-02 05:08 IST"
+      },
+      "unverified": [
+        "latest_release",
+        "verification capabilities"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "raine/draftmux",
+      "category": "Developer tools / AI agents",
+      "url": "https://github.com/raine/draftmux",
+      "one_liner": "Desktop/web GUI to draft and polish GitHub, Slack, rich-text and plain-text messages with a coding agent beside a live preview.",
+      "created_or_released": "2026-11-10",
+      "date_type": "repo creation date (latest release v0.8.0 on 2026-11-27; Show HN 2026-12-01)",
+      "discovery_case": "genuinely new repository",
+      "license": "MIT",
+      "maintenance_status": "active (frequent releases)",
+      "last_activity": "2026-12-02",
+      "usefulness": 7,
+      "technical_quality": 7,
+      "originality": "Meaningful variation",
+      "limitations": [
+        "Niche workflow",
+        "Small project (134 stars)",
+        "Relies on an external coding agent"
+      ],
+      "metrics": {
+        "stars": 134,
+        "forks": 7,
+        "observed": "2026-12-02 05:08 IST"
+      },
+      "unverified": []
+    },
+    {
+      "rank": 5,
+      "name": "brmmm3/zar-rs",
+      "category": "Compression / archiving (Rust)",
+      "url": "https://github.com/brmmm3/zar-rs",
+      "one_liner": "Rust archiver and new ZAR format with history, deduplication and encryption, plus bindings for C, C++, C#, Go, Java, Python, Lua and Node.js.",
+      "created_or_released": "2026-11-30",
+      "date_type": "release date (0.18.0; repo created 2026-10-26)",
+      "discovery_case": "significant new release of an existing project",
+      "license": "Apache-2.0",
+      "maintenance_status": "active (pushed 2026-12-02 IST)",
+      "last_activity": "2026-12-02",
+      "usefulness": 6,
+      "technical_quality": 7,
+      "originality": "Original project",
+      "limitations": [
+        "Small community (62 stars)",
+        "New format: no ecosystem support, long-term stability unknown",
+        "Performance and security claims unaudited"
+      ],
+      "metrics": {
+        "stars": 62,
+        "forks": 7,
+        "observed": "2026-12-02 05:08 IST"
+      },
+      "unverified": [
+        "performance claims",
+        "encryption audit"
+      ]
+    }
+  ]
+}

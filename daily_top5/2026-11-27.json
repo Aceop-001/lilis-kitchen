@@ -1,0 +1,127 @@
+{
+ "date": "2026-11-27",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "alesha-pro/llm.asm",
+   "category": "AI/ML infrastructure",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "one_liner": "Three LLM projects in 100% x86-64 NASM assembly: a ~14.7 KB static binary running Qwen3-0.6B (Q8_0) inference, a bare-metal bootable SMP OS, and a from-scratch Mini-GPT trainer, with zero runtime dependencies.",
+   "created_or_released": "2026-11-25",
+   "date_type": "repo creation date (2026-11-25 12:58 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "new (3 commits, last push 2026-11-25 21:12 IST, 15 open issues)",
+   "last_activity": "2026-11-25",
+   "usefulness": 6,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "Mainly educational/demo; not a production inference engine",
+    "x86-64 with AVX2/FMA/F16C, Linux ELF only",
+    "Only 3 commits; one-shot drop, maintenance unknown"
+   ],
+   "metrics": {
+    "stars": 1485,
+    "forks": 212,
+    "observed": "2026-11-27 05:03 IST"
+   },
+   "unverified": [
+    "README size/speed claims (code not run)"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "michidk/sidebyside",
+   "category": "Web dev and testing tools",
+   "url": "https://github.com/michidk/sidebyside",
+   "one_liner": "Opens one URL in several real desktop browsers (Firefox, Chromium, Epiphany/WebKit, NetSurf), each in its own Linux VM inside a browser tab, with no install and no server.",
+   "created_or_released": "2026-11-25",
+   "date_type": "repo creation date (2026-11-25 22:29 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "new/active (7 commits, pushed 2026-11-27 02:38 IST)",
+   "last_activity": "2026-11-27",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation (in-browser VMs for free cross-engine testing vs hosted BrowserStack-type services)",
+   "limitations": [
+    "Needs desktop with 8 GiB+ RAM",
+    "First load 1-3 minutes while browser images download",
+    "Linux browser builds only; no Safari/macOS or Edge/Windows"
+   ],
+   "metrics": {
+    "stars": 47,
+    "forks": 2,
+    "observed": "2026-11-27 05:03 IST"
+   },
+   "unverified": [
+    "Rendering fidelity vs native browsers"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "gary23w/f-ck_data_brokers",
+   "category": "Privacy and security tools",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "one_liner": "Free Python script that sends opt-out and deletion requests to data brokers on your behalf, by someone who does data-broker removal as a part-time job.",
+   "created_or_released": "2026-11-26",
+   "date_type": "repo creation date (2026-11-26 23:23 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "new/active (10 commits, pushed 2026-11-27 03:31 IST)",
+   "last_activity": "2026-11-27",
+   "usefulness": 8,
+   "technical_quality": 6,
+   "originality": "Meaningful variation (free self-run alternative to DeleteMe/Incogni)",
+   "limitations": [
+    "Under 1 day old",
+    "Mostly US-centric broker/privacy-law coverage likely",
+    "Sends requests with your personal data; check what it sends before running",
+    "Broker compliance not guaranteed"
+   ],
+   "metrics": {
+    "stars": 337,
+    "forks": 9,
+    "observed": "2026-11-27 05:03 IST"
+   },
+   "unverified": [
+    "Number of brokers covered",
+    "Success rate of requests",
+    "Non-US applicability"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "Tracer-Cloud/opensre",
+   "category": "DevOps and CI/CD",
+   "url": "https://github.com/Tracer-Cloud/opensre",
+   "one_liner": "Self-hosted CLI agent that reads a failed CI run, traces the root cause and pushes a proposed fix for review, using your own models.",
+   "created_or_released": "2026-11-26",
+   "date_type": "latest release v0.1.2026.11.26 (2026-11-26 06:25 IST); repo created 2026-01-13",
+   "discovery_case": "older project with exceptional value",
+   "license": "Apache-2.0",
+   "maintenance_status": "very active (~4,468 commits, near-daily releases, public alpha)",
+   "last_activity": "2026-11-26",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Established project",
+   "limitations": [
+    "Public alpha",
+    "Pushes code fixes; needs careful repo permissions",
+    "Quality depends on the LLM you plug in",
+    "Releases are dated builds, not major milestones"
+   ],
+   "metrics": {
+    "stars": 15806,
+    "forks": 2062,
+    "observed": "2026-11-27 05:03 IST"
+   },
+   "unverified": [
+    "Supported CI providers list",
+    "Fix accuracy"
+   ]
+  }
+ ]
+}

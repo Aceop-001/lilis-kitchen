@@ -1,0 +1,128 @@
+{
+  "date": "2026-10-29",
+  "source": "Lili daily Top 5",
+  "picks": [
+    {
+      "rank": 1,
+      "name": "OpenBMB/MiniCPM-OCR",
+      "category": "AI models and document processing",
+      "url": "https://github.com/OpenBMB/MiniCPM-OCR",
+      "one_liner": "Open 1.3B OCR/document-parsing model family (text, tables, formulas, charts) with vLLM/SGLang/llama.cpp/Ollama support and an SDK.",
+      "created_or_released": "2026-10-27",
+      "date_type": "repo creation date (latest release sdk-v1.0.2 on 2026-10-28 IST)",
+      "discovery_case": "new repository",
+      "license": "Apache-2.0",
+      "maintenance_status": "active (backed by OpenBMB, ~45 commits, tagged SDK releases)",
+      "last_activity": "2026-10-28",
+      "usefulness": 9,
+      "technical_quality": 8,
+      "originality": "Meaningful variation",
+      "limitations": [
+        "Crowded field (PaddleOCR, olmOCR, MinerU, dots.ocr)",
+        "Focused on Chinese and English documents",
+        "SOTA benchmark claims are self-reported",
+        "Model weights hosted separately on Hugging Face; weight license not checked"
+      ],
+      "metrics": {
+        "stars": 228,
+        "forks": 16,
+        "observed": "2026-10-29 05:08 IST"
+      },
+      "unverified": [
+        "benchmark_scores",
+        "model_weights_license"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "AxiomMath/CFSG",
+      "category": "Formal verification and math",
+      "url": "https://github.com/AxiomMath/CFSG",
+      "one_liner": "Claimed sorry-free Lean 4 formal proof of the Classification of Finite Simple Groups, built on Mathlib and TauCeti.",
+      "created_or_released": "2026-10-27",
+      "date_type": "repo creation date",
+      "discovery_case": "new repository",
+      "license": "Apache-2.0",
+      "maintenance_status": "newer/promising (published as a code dump, very few commits, project website)",
+      "last_activity": "2026-10-27",
+      "usefulness": 6,
+      "technical_quality": 8,
+      "originality": "Original project",
+      "limitations": [
+        "Correctness/completeness not independently verified by the community yet",
+        "Full build takes nearly 24 hours and relies on unmerged Lake changes",
+        "Niche audience (formal mathematics)"
+      ],
+      "metrics": {
+        "stars": 130,
+        "forks": 15,
+        "observed": "2026-10-29 05:08 IST"
+      },
+      "unverified": [
+        "proof_completeness",
+        "build_reproducibility"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Shagg88/COGBox",
+      "category": "Gaming and reverse engineering",
+      "url": "https://github.com/Shagg88/COGBox",
+      "one_liner": "Launcher for native Windows ports of Gears of War 2, 3 and Judgment made by statically recompiling the Xbox 360 code to C++, with its own D3D12 renderer.",
+      "created_or_released": "2026-10-27",
+      "date_type": "repo creation date (latest release 0.2.2 on 2026-10-28 IST)",
+      "discovery_case": "new repository",
+      "license": "MIT",
+      "maintenance_status": "active (~53 commits, frequent releases)",
+      "last_activity": "2026-10-28",
+      "usefulness": 6,
+      "technical_quality": 7,
+      "originality": "Original project",
+      "limitations": [
+        "Requires the user's own game copies",
+        "Unofficial fan project; legal/IP risk of a takedown",
+        "Self-described 'few hiccups'; Vulkan and frame generation experimental",
+        "Windows only"
+      ],
+      "metrics": {
+        "stars": 194,
+        "forks": 3,
+        "observed": "2026-10-29 05:08 IST"
+      },
+      "unverified": [
+        "playability_claims",
+        "license_coverage_of_recompiled_output"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "rudderlabs/devbox",
+      "category": "AI coding agents and developer tools",
+      "url": "https://github.com/rudderlabs/devbox",
+      "one_liner": "Self-hosted autonomous engineering harness that takes Linear tickets, runs one sandbox per task with no real secrets, and opens draft PRs.",
+      "created_or_released": "2026-10-27",
+      "date_type": "repo creation date (release v0.1.0 on 2026-10-27 IST)",
+      "discovery_case": "new repository",
+      "license": "MIT",
+      "maintenance_status": "newer/promising (company-backed by RudderStack; public history only 2 commits)",
+      "last_activity": "2026-10-27",
+      "usefulness": 7,
+      "technical_quality": 7,
+      "originality": "Meaningful variation",
+      "limitations": [
+        "Competes with OpenHands, Sweep and hosted Codex/Devin-style agents",
+        "Needs your own model API keys and cloud infra",
+        "Code was published as a snapshot; ongoing public maintenance not yet shown",
+        "35% internal PR and 80% merge-rate figures are self-reported"
+      ],
+      "metrics": {
+        "stars": 156,
+        "forks": 9,
+        "observed": "2026-10-29 05:08 IST"
+      },
+      "unverified": [
+        "internal_merge_rate_claims"
+      ]
+    }
+  ]
+}

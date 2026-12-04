@@ -1,0 +1,148 @@
+{
+ "date": "2026-11-17",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "withcoral/coral",
+   "category": "AI agents / security gateway",
+   "url": "https://github.com/withcoral/coral",
+   "one_liner": "Self-hosted gateway between agents and systems: agents call tools by writing short TypeScript programs, save working ones as reusable tools, and every call is policy-checked before credentials are injected.",
+   "created_or_released": "2026-11-13",
+   "date_type": "release date of v1.8.0 (2026-11-13 16:24 IST); repo created 2026-04-03; Show HN 51 pts on 2026-11-16",
+   "discovery_case": "significant new release of an existing project",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (pushed 2026-11-17 02:25 IST; v1.7.0 and v1.8.0 within two days)",
+   "last_activity": "2026-11-17",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Company-backed (withcoral.com); hosted/commercial direction possible",
+    "Young category; alternatives: MCP gateways such as Docker MCP Gateway, Composio"
+   ],
+   "metrics": {
+    "stars": 4997,
+    "forks": 224,
+    "observed": "2026-11-17 05:10 IST",
+    "hn_points": 51
+   },
+   "unverified": [
+    "token-savings / speed claims"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "rauchg/xeet",
+   "category": "Developer tools / rendering (Rust + WASM)",
+   "url": "https://github.com/rauchg/xeet",
+   "one_liner": "Renders X posts to pixel-matching Retina PNGs without a browser, reimplementing Blink/HarfBuzz text layout in safe Rust, as a native binary and WASM core.",
+   "created_or_released": "2026-11-15",
+   "date_type": "repo creation date (2026-11-15 23:37 IST)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (pushed 2026-11-16 22:45 IST)",
+   "last_activity": "2026-11-16",
+   "usefulness": 6,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "Only 5 commits, ~1 day old",
+    "Narrow use case (social card / preview rendering)",
+    "Fidelity tied to X's current UI; may drift"
+   ],
+   "metrics": {
+    "stars": 88,
+    "forks": 9,
+    "observed": "2026-11-17 05:10 IST"
+   },
+   "unverified": [
+    "2.8 ms p50 render benchmark",
+    "byte-identical native/WASM output claim"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "manuelgscom/inside-llm",
+   "category": "AI / LLM interpretability tooling",
+   "url": "https://github.com/manuelgscom/inside-llm",
+   "one_liner": "Loads one or two GGUF models via llama.cpp and shows live in the browser per-token probabilities, discarded alternatives, sampler-chain cuts and where two quantizations diverge.",
+   "created_or_released": "2026-11-16",
+   "date_type": "repo creation date (2026-11-16 00:16 IST)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (pushed 2026-11-16 23:12 IST)",
+   "last_activity": "2026-11-16",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "6 commits, single author",
+    "Needs CUDA or Vulkan GPU; Linux/Windows only",
+    "Alternatives: llama.cpp logprobs, LM Studio token view"
+   ],
+   "metrics": {
+    "stars": 84,
+    "forks": 5,
+    "observed": "2026-11-17 05:10 IST"
+   },
+   "unverified": []
+  },
+  {
+   "rank": 4,
+   "name": "OpenTodoApp/OpenTodo",
+   "category": "Self-hosted / productivity",
+   "url": "https://github.com/OpenTodoApp/OpenTodo",
+   "one_liner": "Self-hosted, local-first, offline-capable task manager in a single Go binary with shared lists and a PWA client.",
+   "created_or_released": "2026-11-15",
+   "date_type": "release date of v1.5.0 (2026-11-15 06:17 IST); repo created 2026-10-10; Show HN 20 pts",
+   "discovery_case": "significant new release of an existing project",
+   "license": "AGPL-3.0",
+   "maintenance_status": "active (pushed 2026-11-17 05:01 IST; frequent releases)",
+   "last_activity": "2026-11-17",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Crowded space: Vikunja, Super Productivity, Tasks.org",
+    "~5 weeks old; long-term maintenance unproven"
+   ],
+   "metrics": {
+    "stars": 489,
+    "forks": 47,
+    "observed": "2026-11-17 05:10 IST",
+    "hn_points": 20
+   },
+   "unverified": []
+  },
+  {
+   "rank": 5,
+   "name": "lishuangqiang/mixbar",
+   "category": "macOS utility / audio",
+   "url": "https://github.com/lishuangqiang/mixbar",
+   "one_liner": "Native macOS menu-bar per-app volume mixer (0-200% with limiter) built on Core Audio Process Tap, no virtual driver or kext.",
+   "created_or_released": "2026-11-15",
+   "date_type": "repo creation date (2026-11-15 12:02 IST)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer (last push 2026-11-15 12:24 IST)",
+   "last_activity": "2026-11-15",
+   "usefulness": 7,
+   "technical_quality": 6,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Only 4 commits; maintenance unproven",
+    "macOS 14.2+ and Apple Silicon only",
+    "Alternatives: BackgroundMusic, eqMac, SoundSource (paid)"
+   ],
+   "metrics": {
+    "stars": 114,
+    "forks": 1,
+    "observed": "2026-11-17 05:10 IST"
+   },
+   "unverified": [
+    "organic origin of star count (114 stars / 1 fork)"
+   ]
+  }
+ ]
+}

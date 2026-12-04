@@ -1,0 +1,125 @@
+{
+ "date": "2026-10-26",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "winnin/farol",
+   "category": "Developer tools / code review",
+   "url": "https://github.com/winnin/farol",
+   "one_liner": "CLI and GitHub Action that scores a pull request's merge risk with static analysis, showing the riskiest files, what they reach, diff coverage and contract breaks for TypeScript/React, Go and Python.",
+   "created_or_released": "2026-10-22",
+   "date_type": "repo creation date (2026-10-22 03:22 IST); release v0.1.2 2026-10-24; Show HN 2026-10-25, 58 points",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (3 releases in 3 days)",
+   "last_activity": "2026-10-25",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation (deterministic risk map after AI review, not another AI reviewer)",
+   "limitations": [
+    "Only TypeScript/React, Go and Python",
+    "Needs Node.js 22+",
+    "Very new, 0 forks, single company maintainer",
+    "Alternatives: Codecov patch coverage, CodeScene, AI review bots"
+   ],
+   "metrics": {
+    "stars": 113,
+    "forks": 0,
+    "observed": "2026-10-26 05:11 IST"
+   },
+   "unverified": [
+    "accuracy of risk scores on real repos"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "tractordev/webframe",
+   "category": "Developer tools / runtimes",
+   "url": "https://github.com/tractordev/webframe",
+   "one_liner": "Small single binary that runs a web page headlessly in the OS's own webview and wires console to stdout, exceptions to stderr and stdin to a JS REPL.",
+   "created_or_released": "2026-10-24",
+   "date_type": "repo creation date (2026-10-24 19:48 IST); release v0.1 2026-10-25 00:42 IST",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (by tractordev/progrium, built on glaze)",
+   "last_activity": "2026-10-25",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project (lightweight alternative to Puppeteer/Playwright for running browser-only code)",
+   "limitations": [
+    "v0.1, API may change",
+    "Linux needs WebKitGTK and Xvfb",
+    "Behaviour differs per OS webview engine",
+    "Builds from source need Go 1.27+"
+   ],
+   "metrics": {
+    "stars": 120,
+    "forks": 1,
+    "observed": "2026-10-26 05:11 IST"
+   },
+   "unverified": [
+    "WebGPU/WASM support across all platforms"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "JetBrains/thinkrail",
+   "category": "AI agents and coding IDEs",
+   "url": "https://github.com/JetBrains/thinkrail",
+   "one_liner": "JetBrains incubator IDE built around the pi coding agent, with git-worktree workspaces per task, living project specs and reusable skills.",
+   "created_or_released": "2026-07-08",
+   "date_type": "repo creation date; latest release v0.3.0-nightly.6 2026-10-25 12:19 IST; HN front page 2026-10-25, 155 points",
+   "discovery_case": "older project with exceptional value (newly relevant)",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (nightly releases, JetBrains incubator)",
+   "last_activity": "2026-10-26",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation (agent-first IDE with durable specs)",
+   "limitations": [
+    "Nightly/pre-1.0 incubator project",
+    "Tied to the pi agent",
+    "Crowded space: Cursor, Zed, VS Code agents, corgi"
+   ],
+   "metrics": {
+    "stars": 1670,
+    "forks": 101,
+    "observed": "2026-10-26 05:11 IST"
+   },
+   "unverified": [
+    "long-term JetBrains commitment",
+    "extension system (announced as upcoming)"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "pollen-robotics/microduck",
+   "category": "Robotics / hardware",
+   "url": "https://github.com/pollen-robotics/microduck",
+   "one_liner": "Open software brain for a 25 cm biped duck robot: a 50 Hz control loop driving 15 servos from RL policies on an RK3566, plus radios, camera and safe updates.",
+   "created_or_released": "2026-07-29",
+   "date_type": "repo creation date (trending on GitHub 2026-10-26)",
+   "discovery_case": "older project with exceptional value",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (Pollen Robotics, CI, policies trained in microduck_rl)",
+   "last_activity": "2026-10-25",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Established project (original open robot platform)",
+   "limitations": [
+    "Practical use needs the Microduck hardware",
+    "Policy training lives in a separate repo",
+    "Commercial kit funnel"
+   ],
+   "metrics": {
+    "stars": 11607,
+    "forks": 1480,
+    "observed": "2026-10-26 05:11 IST"
+   },
+   "unverified": [
+    "hardware price and availability"
+   ]
+  }
+ ]
+}

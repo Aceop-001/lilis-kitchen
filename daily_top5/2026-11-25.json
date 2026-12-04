@@ -1,0 +1,128 @@
+{
+ "date": "2026-11-25",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "os6/nospeaker",
+   "category": "Desktop, mobile, and hardware hacks",
+   "url": "https://github.com/os6/nospeaker",
+   "one_liner": "Single-file Swift tool that drives a MacBook's Force Touch trackpad haptic motor up to ~4,000 times/s to synthesize audible speech/sound with the speakers muted.",
+   "created_or_released": "2026-11-22",
+   "date_type": "repo creation date (v1.0 2026-11-22 UTC; v1.1 2026-11-24 08:13 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (3 days old, 2 releases, 9 commits)",
+   "last_activity": "2026-11-24",
+   "usefulness": 5,
+   "technical_quality": 8,
+   "originality": "Highly original",
+   "limitations": [
+    "Novelty/hack more than a daily tool",
+    "macOS + Force Touch trackpad only",
+    "Audio quality claims not independently verified",
+    "Very small codebase (one Swift file)"
+   ],
+   "metrics": {
+    "stars": 1750,
+    "forks": 88,
+    "observed": "2026-11-25 05:09 IST"
+   },
+   "unverified": [
+    "audio quality",
+    "supported MacBook models"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "deterministic-machines/deslop-please",
+   "category": "Developer tools and CLIs",
+   "url": "https://github.com/deterministic-machines/deslop-please",
+   "one_liner": "Opinionated Rust linter that flags 'sloppy' code (e.g. field leaks, shallow modules, wide interfaces) following A Philosophy of Software Design, aimed at cleaning AI-generated code.",
+   "created_or_released": "2026-11-22",
+   "date_type": "repo creation date (v0.1.4 released 2026-11-24 12:14 IST; on crates.io)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (3 days old, 50 commits, CI, 4+ releases)",
+   "last_activity": "2026-11-24",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "v0.1.x, opinionated rules may be noisy",
+    "Language coverage not verified",
+    "Overlaps clippy/semgrep-style custom lints"
+   ],
+   "metrics": {
+    "stars": 727,
+    "forks": 32,
+    "observed": "2026-11-25 05:09 IST"
+   },
+   "unverified": [
+    "supported languages",
+    "false-positive rate"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+   "category": "Media, video, and creator tools",
+   "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+   "one_liner": "Native Rust YouTube client for Windows and Linux with no browser/ads/tracking and SponsorBlock, DeArrow and Return YouTube Dislike built in.",
+   "created_or_released": "2026-11-22",
+   "date_type": "repo creation date (v0.7.2-alpha released 2026-11-24 00:53 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (alpha, 51 commits, frequent releases, CONTRIBUTING + packaging)",
+   "last_activity": "2026-11-24",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Alpha quality",
+    "Unofficial YouTube client: may break on YouTube changes / ToS risk",
+    "No macOS",
+    "Alternatives: FreeTube, Grayjay, Invidious"
+   ],
+   "metrics": {
+    "stars": 863,
+    "forks": 62,
+    "observed": "2026-11-25 05:09 IST"
+   },
+   "unverified": [
+    "extraction backend robustness",
+    "download counts"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "R44VC0RP/dashsplat",
+   "category": "AI, computer vision, and 3D",
+   "url": "https://github.com/R44VC0RP/dashsplat",
+   "one_liner": "Pipeline that reconstructs a Tesla's six-camera dashcam footage into an orbitable 3D Gaussian-splat scene with a 1 cm road texture, tracked vehicles and a generated chase view in a web viewer.",
+   "created_or_released": "2026-11-22",
+   "date_type": "repo creation date (single commit, 2026-11-23 02:43 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "Apache-2.0 (LICENSE + NOTICE + THIRD_PARTY.md)",
+   "maintenance_status": "experimental (1 commit, no activity since creation)",
+   "last_activity": "2026-11-22",
+   "usefulness": 5,
+   "technical_quality": 7,
+   "originality": "Highly original",
+   "limitations": [
+    "README says slow, rough and tuned to one Model 3 (HW4) drive",
+    "Built by AI agents in ~1 day; single commit",
+    "Needs GPU/heavy pipeline; generalization unverified"
+   ],
+   "metrics": {
+    "stars": 260,
+    "forks": 45,
+    "observed": "2026-11-25 05:09 IST"
+   },
+   "unverified": [
+    "works on other cars/drives",
+    "hardware requirements"
+   ]
+  }
+ ]
+}

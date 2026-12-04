@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-03",
+  "source": "Open Source Daily Top 5 (Grok Bot scan): GitHub search API (repos created since 2026-11-29), GitHub trending (daily), GitHub repo/release/commit API, Hacker News Show HN (Algolia API), project READMEs/sites. Not checked: Reddit, X/Threads.",
+  "picks": [
+    {
+      "rank": 1,
+      "name": "wrong-nebula/forma",
+      "category": "3D modeling / AI agent tooling (MCP)",
+      "url": "https://github.com/wrong-nebula/forma",
+      "one_liner": "Pure-Rust 1.2 MB headless 3D polyhedral modeling engine (CLI, WASM, MCP server) meant to replace headless Blender/bpy scripting for AI agents.",
+      "created_or_released": "2026-12-02",
+      "date_type": "repo creation date (UTC)",
+      "discovery_case": "new repository",
+      "license": "MIT",
+      "maintenance_status": "newer/promising (hours old, 23 commits)",
+      "last_activity": "2026-12-02",
+      "usefulness": 7,
+      "technical_quality": 7,
+      "originality": "Original project",
+      "limitations": [
+        "Hours old",
+        "Benchmark claims (77-89x faster, 3.49x fewer tokens) are self-reported",
+        "Fast star growth in first hours; not independently explained",
+        "Polyhedral/mesh scope, not a full Blender replacement"
+      ],
+      "metrics": {
+        "stars": 574,
+        "forks": 43,
+        "observed": "2026-12-03 05:07 IST"
+      },
+      "unverified": [
+        "benchmark claims",
+        "latest_release"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "LumineResearch/Lumine2",
+      "category": "AI agents / game-playing research",
+      "url": "https://github.com/LumineResearch/Lumine2",
+      "one_liner": "Open-source generalist game agent claimed to complete full-length AAA games in real time, with model weights, dataset and technical report.",
+      "created_or_released": "2026-11-30",
+      "date_type": "repo creation date (UTC)",
+      "discovery_case": "new repository",
+      "license": "Apache-2.0",
+      "maintenance_status": "newer/promising (research code drop, 3 commits)",
+      "last_activity": "2026-12-02",
+      "usefulness": 6,
+      "technical_quality": 8,
+      "originality": "Original project",
+      "limitations": [
+        "Research release; few commits",
+        "Likely heavy GPU needs",
+        "Headline claim from authors' own report"
+      ],
+      "metrics": {
+        "stars": 324,
+        "forks": 33,
+        "observed": "2026-12-03 05:07 IST"
+      },
+      "unverified": [
+        "hardware requirements",
+        "results reproducibility",
+        "weights/dataset license"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "praveenperera/warpspec",
+      "category": "Formal verification / GPU computing",
+      "url": "https://github.com/praveenperera/warpspec",
+      "one_liner": "Early-alpha explicit-state TLA+ model checker that compiles specs to Rust and PTX to run on GPU and multi-core CPU.",
+      "created_or_released": "2026-11-20",
+      "date_type": "repo creation date (UTC); Show HN 2026-12-02",
+      "discovery_case": "new repository",
+      "license": "Apache-2.0",
+      "maintenance_status": "early alpha, actively developed",
+      "last_activity": "2026-12-02",
+      "usefulness": 6,
+      "technical_quality": 8,
+      "originality": "Original project",
+      "limitations": [
+        "Early alpha",
+        "4,600x speedup over TLC is author benchmark",
+        "Needs NVIDIA GPU for headline speed",
+        "Small community (22 stars)"
+      ],
+      "metrics": {
+        "stars": 22,
+        "forks": 1,
+        "observed": "2026-12-03 05:07 IST"
+      },
+      "unverified": [
+        "benchmark claims",
+        "TLA+ feature coverage"
+      ]
+    }
+  ]
+}

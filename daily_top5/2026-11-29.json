@@ -1,0 +1,121 @@
+{
+ "date": "2026-11-29",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "Developing-Gamer/agent-sim",
+   "category": "AI agents / Mobile testing",
+   "url": "https://github.com/Developing-Gamer/agent-sim",
+   "one_liner": "Agent layer (CLI + MCP server) over x86Sim that lets AI agents install .ipa apps, read, tap, type and watch an iOS simulator on ordinary x86-64 Linux, no Mac or GPU.",
+   "created_or_released": "2026-11-21",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (multiple contributors, commits through 2026-11-28)",
+   "last_activity": "2026-11-28",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Depends on x86Sim running Apple's iOS runtime on Linux; Apple licensing terms for that are a grey area",
+    "8 days old, no verified tagged release"
+   ],
+   "metrics": {
+    "stars": 636,
+    "forks": 65,
+    "observed": "2026-11-29 05:05 IST"
+   },
+   "unverified": [
+    "real-world app compatibility",
+    "x86Sim's own license/legal standing"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "beautifulrem/tdl-next",
+   "category": "CLI tools / Telegram",
+   "url": "https://github.com/beautifulrem/tdl-next",
+   "one_liner": "Ground-up Rust rewrite of iyear/tdl: resumable multi-connection Telegram downloader, uploader, forwarder and chat exporter with CLI and TUI.",
+   "created_or_released": "2026-11-26",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "AGPL-3.0",
+   "maintenance_status": "active (very high commit volume, last push 2026-11-28)",
+   "last_activity": "2026-11-28",
+   "usefulness": 8,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Rewrite of an existing tool (iyear/tdl); 3 days old",
+    "AGPL-3.0; uses your Telegram account session, so ToS/ban risk applies to heavy use"
+   ],
+   "metrics": {
+    "stars": 533,
+    "forks": 20,
+    "observed": "2026-11-29 05:05 IST"
+   },
+   "unverified": [
+    "speed claims vs original tdl",
+    "feature parity"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "koorchik/swarmy",
+   "category": "Developer tools / AI agent observability",
+   "url": "https://github.com/koorchik/swarmy",
+   "one_liner": "Terminal dashboard showing live sessions, subagents and usage stats for Claude Code, Codex and Antigravity together.",
+   "created_or_released": "2026-11-22",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0 (README states MIT OR Apache-2.0)",
+   "maintenance_status": "active (CI + releases, last push 2026-11-27)",
+   "last_activity": "2026-11-27",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Niche: useful only if you run several coding agents",
+    "Small community (99 stars)"
+   ],
+   "metrics": {
+    "stars": 99,
+    "forks": 8,
+    "observed": "2026-11-29 05:05 IST"
+   },
+   "unverified": [
+    "accuracy of token/cost numbers"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "CodeGeek04/agent-desktop-fleet",
+   "category": "AI agents / Sandboxing",
+   "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+   "one_liner": "Runs many sandboxed smolvm microVM Linux desktops locally (~1s start via template copy) and exposes computer-use tools over MCP with a live console.",
+   "created_or_released": "2026-11-27",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active, self-declared early development",
+   "last_activity": "2026-11-28",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "2 days old, single main author",
+    "Tested only on macOS Apple silicon and Linux KVM; not Windows",
+    "Installs via curl | sh"
+   ],
+   "metrics": {
+    "stars": 136,
+    "forks": 9,
+    "observed": "2026-11-29 05:05 IST"
+   },
+   "unverified": [
+    "1-second start / memory-sharing claims"
+   ]
+  }
+ ]
+}

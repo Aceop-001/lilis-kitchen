@@ -1,0 +1,121 @@
+{
+ "date": "2026-11-09",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "DIYgod/pinky",
+   "category": "AI agents: device automation",
+   "url": "https://github.com/DIYgod/pinky",
+   "one_liner": "Desktop app (macOS/Windows/Linux) that lets any MCP agent operate a real iPhone or Android phone while you watch, approve risky steps and take over.",
+   "created_or_released": "2026-11-06 22:23 IST",
+   "date_type": "repo creation date; latest release v2026.1109.7 on 2026-11-09 00:17 IST",
+   "discovery_case": "genuinely new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (5 contributors, 100+ commits, release published hours ago)",
+   "last_activity": "2026-11-09",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Days old; approval gateway security not independently audited",
+    "iOS 17.4 to 26 needs a helper installed via Xcode",
+    "Alternatives: mobile-mcp, Appium-based agents, scrcpy + adb scripts"
+   ],
+   "metrics": {
+    "stars": 772,
+    "forks": 63,
+    "observed": "2026-11-09 05:04 IST"
+   },
+   "unverified": [
+    "Claim that approvals are enforced by the gateway rather than the agent"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "devvmhq/devvm",
+   "category": "Developer tooling: sandboxes and VMs",
+   "url": "https://github.com/devvmhq/devvm",
+   "one_liner": "Gives each project its own isolated Lima VM with its toolchain ready, so you or a coding agent can work without touching the host.",
+   "created_or_released": "2026-11-06 12:32 IST",
+   "date_type": "repo creation date; latest release v0.1.1-rc.1 on 2026-11-07 23:38 IST",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "active (3 contributors, 100+ commits, signed releases, docs site devvm.dev)",
+   "last_activity": "2026-11-09",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Release candidate stage",
+    "macOS 13+/Linux only, depends on Lima",
+    "Alternatives: Lima directly, devcontainers, OrbStack, Vagrant"
+   ],
+   "metrics": {
+    "stars": 410,
+    "forks": 18,
+    "observed": "2026-11-09 05:04 IST"
+   },
+   "unverified": []
+  },
+  {
+   "rank": 3,
+   "name": "lxe/phoneuse",
+   "category": "Reverse engineering and hardware hacking",
+   "url": "https://github.com/lxe/phoneuse",
+   "one_liner": "Lets a Linux PC see and drive an unmodified iPhone via AirPlay mirroring in and Bluetooth HID mouse/keyboard out, with a CLI and MCP for agents.",
+   "created_or_released": "2026-11-07 06:58 IST",
+   "date_type": "repo creation date (no releases yet)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "active (single author, 100+ commits, pushed today)",
+   "last_activity": "2026-11-09",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Self-described tech demo tested on one setup (iPhone 17 Pro, Arch, Hyprland, NVIDIA)",
+    "Heavy dependency stack (UxPlay, GStreamer, BlueZ)",
+    "Single maintainer"
+   ],
+   "metrics": {
+    "stars": 432,
+    "forks": 45,
+    "observed": "2026-11-09 05:04 IST"
+   },
+   "unverified": [
+    "Works on setups other than the author's"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "Video-Rebirth/hyperflow-h3-flash",
+   "category": "AI models: video and audio generation",
+   "url": "https://github.com/Video-Rebirth/hyperflow-h3-flash",
+   "one_liner": "Compressed 13.7B, 4-8 step INT8/GGUF version of MiniMax-H3 that generates video with synchronized stereo audio.",
+   "created_or_released": "2026-11-06 14:01 IST",
+   "date_type": "repo creation date (weights on Hugging Face)",
+   "discovery_case": "genuinely new repository",
+   "license": "Apache-2.0 (repository code)",
+   "maintenance_status": "new; last push 2026-11-06, ComfyUI nodes and GGUF guide published",
+   "last_activity": "2026-11-06",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Weights license may differ from repo code license and follows MiniMax-H3 terms",
+    "Needs high-end GPU (92 s per 5 s clip on an RTX 5090)",
+    "Corporate release; no activity since launch day"
+   ],
+   "metrics": {
+    "stars": 138,
+    "forks": 7,
+    "observed": "2026-11-09 05:04 IST"
+   },
+   "unverified": [
+    "Model weights license",
+    "Speed figures (vendor-reported)"
+   ]
+  }
+ ]
+}

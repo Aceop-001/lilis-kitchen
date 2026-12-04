@@ -1,0 +1,124 @@
+{
+ "date": "2026-11-16",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "FURSOY/fursoy-cpu",
+   "category": "Hardware / RISC-V CPU design",
+   "url": "https://github.com/FURSOY/fursoy-cpu",
+   "one_liner": "Clean-slate 2-wide out-of-order RV64IMAFDV RISC-V core in SystemVerilog that boots Linux 6.6 + BusyBox under Sv39 and closes 500 MHz timing in Nangate 45nm.",
+   "created_or_released": "2026-09-06",
+   "date_type": "repo creation date (2026-09-06 15:33 IST); surfaced via Show HN 85 pts on 2026-11-15",
+   "discovery_case": "older project with exceptional value",
+   "license": "Apache-2.0 (LICENSE file; GitHub API reports NOASSERTION)",
+   "maintenance_status": "active (last commit 2026-11-15 12:21 IST)",
+   "last_activity": "2026-11-15",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Single contributor",
+    "Niche: useful mainly for CPU/RTL learners and researchers",
+    "Alternatives: BOOM, XiangShan, CVA6"
+   ],
+   "metrics": {
+    "stars": 43,
+    "forks": 4,
+    "observed": "2026-11-16 05:08 IST",
+    "hn_points": 85
+   },
+   "unverified": [
+    "Linux boot and 500 MHz timing claims (not reproduced)"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "hikaku-io/hikaku-extension",
+   "category": "Privacy / browser extension / AI detection",
+   "url": "https://github.com/hikaku-io/hikaku-extension",
+   "one_liner": "Chrome/Edge/Firefox extension that flags likely AI-generated images and video on pages you browse, running entirely on-device and showing why.",
+   "created_or_released": "2026-11-14",
+   "date_type": "repo creation date (2026-11-14 19:36 IST); v0.1.0 released 2026-11-14 20:47 IST",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (pushed 2026-11-15 02:06 IST)",
+   "last_activity": "2026-11-15",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "~2 days old, 1 contributor, 10 commits",
+    "AI-image detection accuracy is inherently unreliable",
+    "Star/fork ratio unusual (396/1)"
+   ],
+   "metrics": {
+    "stars": 396,
+    "forks": 1,
+    "observed": "2026-11-16 05:08 IST"
+   },
+   "unverified": [
+    "detection accuracy / benchmark results",
+    "organic origin of star count"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "matheuzgomes/gawain",
+   "category": "Developer tools / Python linting",
+   "url": "https://github.com/matheuzgomes/gawain",
+   "one_liner": "Python checker that requires type annotations on variables, parameters, returns and class attributes, then runs ty or pyrefly to verify them.",
+   "created_or_released": "2026-11-12",
+   "date_type": "repo creation date (2026-11-12 06:19 IST); Show HN 67 pts",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (pushed 2026-11-16 05:06 IST)",
+   "last_activity": "2026-11-16",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Single maintainer, ~4 days old",
+    "Depends on beta ty/pyrefly",
+    "Overlaps ruff ANN rules and mypy strict modes"
+   ],
+   "metrics": {
+    "stars": 41,
+    "forks": 1,
+    "observed": "2026-11-16 05:08 IST",
+    "hn_points": 67
+   },
+   "unverified": [
+    "no GitHub releases; PyPI version not checked"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "snipedbywifi/terminactory",
+   "category": "Terminal apps / games",
+   "url": "https://gitlab.com/snipedbywifi/terminactory",
+   "one_liner": "Rust/ratatui idle factory game for the terminal, built to play alongside coding agents, with a Claude Code hook and a tfac msg command for agent notifications.",
+   "created_or_released": "2026-11-12",
+   "date_type": "GitLab project creation date (2026-11-12 22:18 IST); Show HN 164 pts",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (last activity 2026-11-15 22:36 IST)",
+   "last_activity": "2026-11-15",
+   "usefulness": 5,
+   "technical_quality": 6,
+   "originality": "Original project",
+   "limitations": [
+    "Entertainment, not a productivity tool",
+    "Author says implementation is mostly AI-written",
+    "Requires Rust 1.88+ to build"
+   ],
+   "metrics": {
+    "stars": 11,
+    "forks": 1,
+    "observed": "2026-11-16 05:08 IST",
+    "hn_points": 164
+   },
+   "unverified": []
+  }
+ ]
+}

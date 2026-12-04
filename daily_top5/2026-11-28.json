@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-28",
+  "source": "Lili daily Top 5",
+  "picks": [
+    {
+      "rank": 1,
+      "name": "jakobhviid/verso",
+      "category": "Self-hosted apps and personal data",
+      "url": "https://github.com/jakobhviid/verso",
+      "one_liner": "Unofficial native Immich client for iPhone, iPad, Apple TV, Mac and Linux desktop: browse/search/organise/share, phone backup, and library-as-a-drive in Files/Finder.",
+      "created_or_released": "2026-11-24",
+      "date_type": "repo creation date (latest release v0.77.0 on 2026-11-27 IST)",
+      "discovery_case": "new repository",
+      "license": "MIT",
+      "maintenance_status": "very active (rapid releases v0.76.0/v0.77.0 within a day; single maintainer)",
+      "last_activity": "2026-11-28",
+      "usefulness": 8,
+      "technical_quality": 8,
+      "originality": "Meaningful variation",
+      "limitations": [
+        "Single maintainer (bus factor 1)",
+        "Unofficial; not affiliated with Immich, may break on Immich API changes",
+        "Very new public repo, low stars so far"
+      ],
+      "metrics": {
+        "stars": 81,
+        "forks": 2,
+        "observed": "2026-11-28 05:06 IST"
+      },
+      "unverified": [
+        "cross-platform feature parity claims",
+        "Apple TV/Linux build quality"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "linjiejim/ohmwork",
+      "category": "Education and interactive learning",
+      "url": "https://github.com/linjiejim/ohmwork",
+      "one_liner": "Interactive electronics course where every concept has a draggable live simulation (Ohm's law to sensors, RF and PCB design), with SVG schematics and KaTeX formulas.",
+      "created_or_released": "2026-11-24",
+      "date_type": "repo creation date",
+      "discovery_case": "new repository",
+      "license": "MIT",
+      "maintenance_status": "newer/promising (days old, active)",
+      "last_activity": "2026-11-27",
+      "usefulness": 7,
+      "technical_quality": 8,
+      "originality": "Original project",
+      "limitations": [
+        "Content in Chinese (no English version verified)",
+        "Single maintainer",
+        "Simulations are formula-based teaching models, not a SPICE replacement"
+      ],
+      "metrics": {
+        "stars": 518,
+        "forks": 36,
+        "observed": "2026-11-28 05:06 IST"
+      },
+      "unverified": [
+        "full lesson coverage of RF/PCB chapters"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "CybeDefend/cybedefend",
+      "category": "Security and AppSec tooling",
+      "url": "https://github.com/CybeDefend/cybedefend",
+      "one_liner": "Self-hosted agentic application-security platform positioned as an open-source Snyk alternative; your coding agent runs a scan and findings are backed by exploit proofs.",
+      "created_or_released": "2026-11-26",
+      "date_type": "release date (v1.0.2; repo created 2026-11-23)",
+      "discovery_case": "new repository",
+      "license": "AGPL-3.0",
+      "maintenance_status": "active, company-backed (v1.0.1 and v1.0.2 within days)",
+      "last_activity": "2026-11-27",
+      "usefulness": 7,
+      "technical_quality": 7,
+      "originality": "Meaningful variation",
+      "limitations": [
+        "Open-core from a commercial vendor; feature split vs paid product unclear",
+        "Exploit-proof and Snyk-parity claims unverified",
+        "Requires LLM provider for agentic scanning"
+      ],
+      "metrics": {
+        "stars": 124,
+        "forks": 14,
+        "observed": "2026-11-28 05:06 IST"
+      },
+      "unverified": [
+        "detection accuracy",
+        "'every flaw proven with an exploit' claim"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Reukix/Reloc",
+      "category": "Mobile developer tools / reverse engineering",
+      "url": "https://github.com/Reukix/Reloc",
+      "one_liner": "On-device iOS/iPadOS location simulator that creates a virtual accessory via CoreAccessories and streams NMEA GPS over iAP2 — no computer, cable or VPN needed.",
+      "created_or_released": "2026-11-27",
+      "date_type": "release date (v1.0.4; repo created 2026-11-25)",
+      "discovery_case": "new repository",
+      "license": "AGPL-3.0",
+      "maintenance_status": "newer/promising (days old, frequent releases)",
+      "last_activity": "2026-11-27",
+      "usefulness": 6,
+      "technical_quality": 8,
+      "originality": "Original project",
+      "limitations": [
+        "Location spoofing can violate app ToS (games, ride-hailing); legal/ethical gray area",
+        "Relies on private-ish iOS accessory interfaces; Apple may break it",
+        "README mainly Chinese; single maintainer",
+        "Install/sideload method not verified"
+      ],
+      "metrics": {
+        "stars": 1567,
+        "forks": 322,
+        "observed": "2026-11-28 05:06 IST"
+      },
+      "unverified": [
+        "iOS version compatibility claims",
+        "MFi-v3 auth mechanism details"
+      ]
+    }
+  ]
+}

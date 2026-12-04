@@ -1,0 +1,154 @@
+{
+  "date": "2026-11-23",
+  "source": "Lili daily Top 5",
+  "picks": [
+    {
+      "rank": 1,
+      "name": "pithings/unkernel",
+      "category": "Systems / WebAssembly / Linux",
+      "url": "https://github.com/pithings/unkernel",
+      "one_liner": "Real Linux kernel compiled to a single WebAssembly module with an MMU; runs unmodified arm64 Alpine/Debian binaries in the browser or via CLI/JS SDK.",
+      "created_or_released": "2026-11-22",
+      "date_type": "latest release v0.2.0-261121-e69adda (repo created 2026-11-13 IST)",
+      "discovery_case": "genuinely new repository",
+      "license": "GPL-2.0",
+      "maintenance_status": "very active (pushed 2026-11-23 04:58 IST, releases 2026-11-21 18:11 IST and 2026-11-22 00:27 IST, 14 open issues; org-maintained)",
+      "last_activity": "2026-11-23",
+      "usefulness": 8,
+      "technical_quality": 9,
+      "originality": "Original project",
+      "limitations": [
+        "User programs are emulated (aarch64), so heavy workloads slower than native",
+        "Alternatives: v86, WebVM/CheerpX, container2wasm",
+        "GPL-2.0 copyleft",
+        "Very new, pre-1.0"
+      ],
+      "metrics": {
+        "stars": 1117,
+        "forks": 58,
+        "observed": "2026-11-23 05:09 IST"
+      },
+      "unverified": [
+        "Sub-second boot and performance/benchmark claims are the project's own"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "EL4CTEO/fast-anything",
+      "category": "Developer tools / Performance (Rust)",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "one_liner": "Profiles Python/Node/Ruby (and other) apps, finds the hot 5% and ports only those functions to Rust; ships as CLI, Claude Code plugin and MCP server.",
+      "created_or_released": "2026-11-22",
+      "date_type": "latest release v0.7.0 (repo created 2026-11-21)",
+      "discovery_case": "genuinely new repository",
+      "license": "MIT",
+      "maintenance_status": "very active (v0.6.2 and v0.7.0 on 2026-11-22; published on npm and crates.io)",
+      "last_activity": "2026-11-22",
+      "usefulness": 8,
+      "technical_quality": 7,
+      "originality": "Meaningful variation",
+      "limitations": [
+        "Only 2 days old; fast star growth, API unstable",
+        "Relies on AI agents for porting, correctness needs tests",
+        "Alternatives: PyO3/maturin, napi-rs, Cython by hand",
+        "Solo maintainer"
+      ],
+      "metrics": {
+        "stars": 1851,
+        "forks": 108,
+        "observed": "2026-11-23 05:09 IST"
+      },
+      "unverified": [
+        "Speedup claims and breadth of 11 supported languages not tested"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "ThreatDefence/agentic-attack-detections",
+      "category": "Security / Detection engineering",
+      "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+      "one_liner": "Detection rules, hunting queries and 516 sourced IOCs for AI-agent attack frameworks (PentAGI, HexStrike, Strix, ARTEX etc.) in KQL, Sigma, Suricata, Zeek, YARA, STIX and WAF formats.",
+      "created_or_released": "2026-11-22",
+      "date_type": "latest release v2.9.2 (repo created 2026-11-20 IST)",
+      "discovery_case": "genuinely new repository",
+      "license": "MIT",
+      "maintenance_status": "very active (v2.9.1 and v2.9.2 on 2026-11-23 IST; CI validation; vendor-maintained)",
+      "last_activity": "2026-11-23",
+      "usefulness": 8,
+      "technical_quality": 8,
+      "originality": "Original project",
+      "limitations": [
+        "Vendor-published (ThreatDefence), some marketing tie-in",
+        "Rules need tuning per environment; false positives likely",
+        "Fast-moving threat space, IOCs age quickly"
+      ],
+      "metrics": {
+        "stars": 381,
+        "forks": 84,
+        "observed": "2026-11-23 05:09 IST"
+      },
+      "unverified": [
+        "Detection efficacy and IOC accuracy not independently verified"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "ybblab/Jiumi",
+      "category": "Privacy / Android app",
+      "url": "https://github.com/ybblab/Jiumi",
+      "one_liner": "No-root Android app that logs which apps access permissions and network in foreground/background, stored locally, to decide whether to restrict or uninstall them.",
+      "created_or_released": "2026-11-22",
+      "date_type": "latest release v0.4.0 (repo created 2026-11-13 IST)",
+      "discovery_case": "genuinely new repository",
+      "license": "Apache-2.0",
+      "maintenance_status": "active (v0.3.2 2026-11-20, v0.4.0 2026-11-22; 7 open issues)",
+      "last_activity": "2026-11-22",
+      "usefulness": 7,
+      "technical_quality": 7,
+      "originality": "Meaningful variation",
+      "limitations": [
+        "Android 11+ only",
+        "Overlaps Android Privacy Dashboard, TrackerControl, Exodus",
+        "Primary docs Chinese (English README available)",
+        "Solo maintainer"
+      ],
+      "metrics": {
+        "stars": 1044,
+        "forks": 51,
+        "observed": "2026-11-23 05:09 IST"
+      },
+      "unverified": [
+        "Completeness of background-activity detection without root"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "JimLiu/open-artifact",
+      "category": "AI agents / Developer tools",
+      "url": "https://github.com/JimLiu/open-artifact",
+      "one_liner": "Agent- and model-agnostic local Artifacts: coding agents write plain-file slides, UIs, dashboards, docs or whiteboards that open in a local editor for editing, comments and export, with feedback sent back to the agent.",
+      "created_or_released": "2026-11-23",
+      "date_type": "latest release v0.13.0 (repo created 2026-11-17 IST; successor of baoyu-design)",
+      "discovery_case": "genuinely new repository",
+      "license": "Apache-2.0",
+      "maintenance_status": "very active (v0.12.5 and v0.13.0 within 24h; 1 open issue)",
+      "last_activity": "2026-11-23",
+      "usefulness": 7,
+      "technical_quality": 7,
+      "originality": "Meaningful variation",
+      "limitations": [
+        "Concept overlaps claude.ai Artifacts and other agent canvas tools",
+        "Rebrand from baoyu-design, format still changing",
+        "Solo maintainer"
+      ],
+      "metrics": {
+        "stars": 352,
+        "forks": 47,
+        "observed": "2026-11-23 05:09 IST"
+      },
+      "unverified": [
+        "Plugin compatibility across all listed agents not tested"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+ "date": "2026-10-24",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "theorem-labs/oss-verify-proofs",
+   "category": "Security and formal verification",
+   "url": "https://github.com/theorem-labs/oss-verify-proofs",
+   "one_liner": "Machine-checked Rocq proofs that specific OSS-Fuzz fuzz targets, as compiled RISC-V binaries, never trigger ASan/UBSan within stated input limits.",
+   "created_or_released": "2026-10-22",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (backed by Theorem's OSS Verify program, release-check CI)",
+   "last_activity": "2026-10-23",
+   "usefulness": 7,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "Proofs rely on LPS, a partial Linux/RISC-V process model with unchecked assumptions",
+    "Bounded input limits, not full correctness",
+    "Covers 60 entry points in 25 libraries only",
+    "Niche audience (security/formal methods)"
+   ],
+   "metrics": {
+    "stars": 98,
+    "forks": 6,
+    "observed": "2026-10-24 05:05 IST"
+   },
+   "unverified": [
+    "independent review of proof soundness",
+    "alternatives comparison"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "openssl/openssl 4.1.0",
+   "category": "Security and cryptography",
+   "url": "https://github.com/openssl/openssl/releases/tag/openssl-4.1.0",
+   "one_liner": "OpenSSL feature release adding DTLS 1.3 (RFC 9147), GREASE (RFC 8701), DTLS in the listener API, IKEv2 KDF and optimized ML-DSA/ML-KEM post-quantum code paths.",
+   "created_or_released": "2026-10-23",
+   "date_type": "release date (published 2026-10-23 17:53 IST)",
+   "discovery_case": "significant new release of an existing project",
+   "license": "Apache-2.0",
+   "maintenance_status": "mature/actively maintained",
+   "last_activity": "2026-10-24",
+   "usefulness": 9,
+   "technical_quality": 9,
+   "originality": "Established standard (incremental release)",
+   "limitations": [
+    "Drops some legacy targets and no-ecdsa/no-ecdh options",
+    "tsget now needs Net::Curl::Easy",
+    "Distro packaging will lag"
+   ],
+   "metrics": {
+    "stars": 31037,
+    "forks": 11542,
+    "observed": "2026-10-24 05:05 IST"
+   },
+   "unverified": [
+    "performance gains of new optimizations"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "rolottr/bambu-bar",
+   "category": "Self-hosted and home tools",
+   "url": "https://github.com/rolottr/bambu-bar",
+   "one_liner": "Native SwiftUI macOS menu bar app and widgets for Bambu Lab 3D printers over the local network: progress, temps, AMS spools, errors, print controls; no account or cloud.",
+   "created_or_released": "2026-10-23",
+   "date_type": "release date (v1.3.0; repo created 2026-10-22)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (3 releases in one day)",
+   "last_activity": "2026-10-24",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "macOS only",
+    "Developed on a P2S; X1/P1/A1/H2 support claimed but untested",
+    "Unofficial; depends on Bambu LAN protocol which may change",
+    "Alternatives: Bambu Handy, Bambu Studio, Home Assistant integration"
+   ],
+   "metrics": {
+    "stars": 106,
+    "forks": 6,
+    "observed": "2026-10-24 05:05 IST"
+   },
+   "unverified": [
+    "compatibility with non-P2S printers"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "openmathmodel/open-math-harness",
+   "category": "AI agents and ML",
+   "url": "https://github.com/openmathmodel/open-math-harness",
+   "one_liner": "Rust capability-based microkernel runtime for math research agents on open models, with parallel exploration and Lean-checked proof search.",
+   "created_or_released": "2026-10-23",
+   "date_type": "release date (v0.41.0; repo created 2026-10-22)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (very active)",
+   "last_activity": "2026-10-24",
+   "usefulness": 5,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Full runtime depends on the hosted Open Math OS deployment; no standalone local agent/proof-search setup yet",
+    "Source-published primarily for inspection",
+    "Ties to a commercial platform"
+   ],
+   "metrics": {
+    "stars": 126,
+    "forks": 12,
+    "observed": "2026-10-24 05:05 IST"
+   },
+   "unverified": [
+    "proof search effectiveness",
+    "alternatives comparison"
+   ]
+  }
+ ]
+}

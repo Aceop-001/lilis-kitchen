@@ -1,0 +1,125 @@
+{
+ "date": "2026-11-12",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "FrigadeHQ/yogurt",
+   "category": "AI tools and agents",
+   "url": "https://github.com/FrigadeHQ/yogurt",
+   "one_liner": "Local, bot-free AI meeting notes desktop app (Electron + whisper/llama.cpp) for macOS, Windows and Linux; open-source Granola alternative.",
+   "created_or_released": "2026-11-11",
+   "date_type": "repo creation date (2026-11-10T20:01Z = 2026-11-11 01:31 IST); latest release v0.3.5 2026-11-11 22:40 IST",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (multiple releases on day 1, company-backed by Frigade)",
+   "last_activity": "2026-11-12",
+   "usefulness": 8,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "~1 day old",
+    "Needs 8 GB RAM; local model quality vs cloud tools unverified",
+    "Built by a company; long-term commitment unproven"
+   ],
+   "metrics": {
+    "stars": 365,
+    "forks": 9,
+    "observed": "2026-11-12 05:08 IST"
+   },
+   "unverified": [
+    "transcription/summary quality",
+    "fully-offline claim"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "egoist/tinytraffic",
+   "category": "Self-hosted apps and homelab",
+   "url": "https://github.com/egoist/tinytraffic",
+   "one_liner": "Cookieless, privacy-friendly web analytics in one Go binary with a DuckDB file and a ~1 KB tracker that accepts Plausible's event format.",
+   "created_or_released": "2026-11-10",
+   "date_type": "repo creation date (2026-11-10T09:39Z = 15:09 IST)",
+   "discovery_case": "new repository",
+   "license": "AGPL-3.0",
+   "maintenance_status": "newer/promising (active pushes; established author)",
+   "last_activity": "2026-11-12",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "No tagged releases yet (Docker :main tag only)",
+    "Personal-use scope; alternatives Plausible, Umami, GoatCounter are mature",
+    "2 days old"
+   ],
+   "metrics": {
+    "stars": 180,
+    "forks": 10,
+    "observed": "2026-11-12 05:08 IST"
+   },
+   "unverified": [
+    "latest_release",
+    "Plausible-compat completeness"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "skild-ai/steel",
+   "category": "Robotics and simulation",
+   "url": "https://github.com/skild-ai/steel",
+   "one_liner": "Skild AI's GPU rigid-body physics solver for scalable manipulation simulation, open-sourced inside NVIDIA's Newton engine plus a WebGPU port.",
+   "created_or_released": "2026-11-09",
+   "date_type": "open-source launch date per README; repo created 2026-11-09",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (launch week; pushes 2026-11-12)",
+   "last_activity": "2026-11-12",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "This repo is a landing page; solver code lives in newton-physics/newton",
+    "3.8x/13x vs PhysX are vendor benchmarks",
+    "Niche: robot-learning simulation"
+   ],
+   "metrics": {
+    "stars": 180,
+    "forks": 11,
+    "observed": "2026-11-12 05:08 IST"
+   },
+   "unverified": [
+    "benchmark claims"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "HybridRobotics/supermimic",
+   "category": "Robotics and AI research",
+   "url": "https://github.com/HybridRobotics/supermimic",
+   "one_liner": "Research code that trains humanoid whole-body motion tracking (Unitree G1) with a single differentiable world model, built on mjlab.",
+   "created_or_released": "2026-11-10",
+   "date_type": "repo creation date (2026-11-10T10:46Z = 16:16 IST)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer (research release; 23 open issues)",
+   "last_activity": "2026-11-11",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Research code; needs GPU and a sibling mjlab_research repo",
+    "Narrow audience",
+    "Paper results not reproduced here"
+   ],
+   "metrics": {
+    "stars": 1020,
+    "forks": 67,
+    "observed": "2026-11-12 05:08 IST"
+   },
+   "unverified": [
+    "paper results",
+    "latest_release"
+   ]
+  }
+ ]
+}

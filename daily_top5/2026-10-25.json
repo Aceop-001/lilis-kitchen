@@ -1,0 +1,124 @@
+{
+ "date": "2026-10-25",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "obsproject/obs-studio 33.0",
+   "category": "Media and streaming",
+   "url": "https://github.com/obsproject/obs-studio/releases/tag/33.0.0",
+   "one_liner": "OBS Studio feature release: CEF browser engine jumps from 127 to 150, overhauled plugin loading, better source snapping, NVENC on Arm64, newer NVIDIA Broadcast SDK support.",
+   "created_or_released": "2026-10-24",
+   "date_type": "release date (published 2026-10-24 03:50 IST)",
+   "discovery_case": "significant new release of an existing project",
+   "license": "GPL-2.0",
+   "maintenance_status": "mature/actively maintained",
+   "last_activity": "2026-10-24",
+   "usefulness": 9,
+   "technical_quality": 9,
+   "originality": "Established project (major release)",
+   "limitations": [
+    "Third-party plugins move to a new folder; legacy locations dropped in 34.0",
+    "Big CEF jump may cause browser-source regressions (maintainers ask for reports)",
+    "Distro/Flatpak packaging may lag"
+   ],
+   "metrics": {
+    "stars": 78148,
+    "forks": 10834,
+    "observed": "2026-10-25 05:01 IST"
+   },
+   "unverified": [
+    "real-world stability of the CEF update"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "mirkobrombin/raven",
+   "category": "Systems and compatibility",
+   "url": "https://github.com/mirkobrombin/raven",
+   "one_liner": "Runs Windows apps on Linux by executing their code natively in a sandbox while Raven itself answers system calls as the Windows kernel and services, with Wayland/Vulkan graphics via DXVK and vkd3d-proton.",
+   "created_or_released": "2026-10-24",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (built from source only, by the Vanilla OS creator per author handle)",
+   "last_activity": "2026-10-24",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project (new approach alongside Wine)",
+   "limitations": [
+    "Published one day ago; history is essentially an initial import",
+    "Build from source only, x86_64 Linux and Wayland required",
+    "App compatibility vs Wine/Proton not independently tested"
+   ],
+   "metrics": {
+    "stars": 183,
+    "forks": 4,
+    "observed": "2026-10-25 05:01 IST"
+   },
+   "unverified": [
+    "app compatibility claims",
+    "author affiliation with Vanilla OS",
+    "alternatives benchmark vs Wine"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "ivarvong/lantern",
+   "category": "Developer tools",
+   "url": "https://github.com/ivarvong/lantern",
+   "one_liner": "Zero-dependency TypeScript port of manim's core model that renders animated, steppable SVG explainers for code changes, with addressable steps and text/trace output for agents.",
+   "created_or_released": "2026-10-24",
+   "date_type": "repo creation date (2026-10-24 03:42 IST)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (active pushes, tests included)",
+   "last_activity": "2026-10-25",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation (manim ideas, web/Workers-native)",
+   "limitations": [
+    "Not on npm yet; clone-only",
+    "Scenes are written in code, so not a no-code tool",
+    "Very new, API may change"
+   ],
+   "metrics": {
+    "stars": 201,
+    "forks": 6,
+    "observed": "2026-10-25 05:01 IST"
+   },
+   "unverified": [
+    "long-term maintenance"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "tals/corgi",
+   "category": "AI agents and terminal tools",
+   "url": "https://github.com/tals/corgi",
+   "one_liner": "Ghostty-powered terminal multiplexer that tracks Claude Code, Codex, Pi and OpenCode agents in panes with status, activity summaries, token/rate-limit info and crash-safe resume.",
+   "created_or_released": "2026-09-20",
+   "date_type": "repo creation date (Show HN 2026-10-24, 125 points)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (active)",
+   "last_activity": "2026-10-25",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation (inspired by herdr)",
+   "limitations": [
+    "macOS Apple Silicon and Linux amd64 only",
+    "Install is curl-to-bash; it edits agent settings to add hooks",
+    "Close alternatives: herdr, tmux-based agent managers"
+   ],
+   "metrics": {
+    "stars": 119,
+    "forks": 8,
+    "observed": "2026-10-25 05:01 IST"
+   },
+   "unverified": [
+    "feature table claims beyond README"
+   ]
+  }
+ ]
+}

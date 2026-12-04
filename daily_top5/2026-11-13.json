@@ -1,0 +1,96 @@
+{
+ "date": "2026-11-13",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "rivet-dev/open-orange",
+   "category": "Developer tools and infrastructure",
+   "url": "https://github.com/rivet-dev/open-orange",
+   "one_liner": "Runs Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.",
+   "created_or_released": "2026-11-12",
+   "date_type": "repo creation date (2026-11-12T00:44Z = 06:14 IST); release v1.0.0 2026-11-12 17:46 IST, v1.0.1 2026-11-12 22:36 IST",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (two releases day 1; backed by Rivet)",
+   "last_activity": "2026-11-13",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "~1 day old",
+    "Compatibility with full Workers/DO API surface unverified",
+    "Company-backed; long-term commitment unproven"
+   ],
+   "metrics": {
+    "stars": 208,
+    "forks": 7,
+    "observed": "2026-11-13 05:10 IST"
+   },
+   "unverified": [
+    "'unchanged' compatibility claim",
+    "cost-savings claim"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "makepad/relax",
+   "category": "Developer tools and infrastructure",
+   "url": "https://github.com/makepad/relax",
+   "one_liner": "Experimental live compiler + JIT runtime for Rust that runs a Cargo package from source without rustc/LLVM/linker and hot-patches edits.",
+   "created_or_released": "2026-11-12",
+   "date_type": "repo creation date (2026-11-11T19:12Z = 2026-11-12 00:42 IST); no releases",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (Makepad team; active pushes)",
+   "last_activity": "2026-11-13",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Highly original",
+   "limitations": [
+    "Explicitly experimental; dev-iteration only, not for release builds",
+    "No tagged releases",
+    "Rust language coverage unverified"
+   ],
+   "metrics": {
+    "stars": 265,
+    "forks": 16,
+    "observed": "2026-11-13 05:10 IST"
+   },
+   "unverified": [
+    "README benchmark (11 s to first frame vs ~3 min)",
+    "crate compatibility"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "simpsoka/zigzag",
+   "category": "Desktop apps and maker tools",
+   "url": "https://github.com/simpsoka/zigzag",
+   "one_liner": "Free Rust embroidery editor (Mac/Windows) turning SVG into stitches, exporting PES/DST/EXP/JEF/VP3, with MCP support and Bluetooth send to Brother Skitch.",
+   "created_or_released": "2026-11-11",
+   "date_type": "first releases v0.1.0/v0.1.1 2026-11-11 ~06:47-07:25 IST; repo created 2026-10-30 07:23 IST; Show HN launch 2026-11-12 22:32 IST (263 pts)",
+   "discovery_case": "significant new release",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (single maintainer, active)",
+   "last_activity": "2026-11-13",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Highly original",
+   "limitations": [
+    "Niche (machine embroidery)",
+    "Direct send only for Brother Skitch PP1",
+    "Single maintainer, v0.1"
+   ],
+   "metrics": {
+    "stars": 214,
+    "forks": 10,
+    "observed": "2026-11-13 05:10 IST"
+   },
+   "unverified": [
+    "stitch quality vs commercial software",
+    "machine compatibility of exports"
+   ]
+  }
+ ]
+}

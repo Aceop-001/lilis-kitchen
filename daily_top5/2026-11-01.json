@@ -1,0 +1,154 @@
+{
+ "date": "2026-11-01",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "Arjun-Ingole/hop",
+   "category": "Desktop utilities / Linux install",
+   "url": "https://github.com/Arjun-Ingole/hop",
+   "one_liner": "Windows app that installs Linux next to Windows without a USB stick: downloads and checksums the official ISO, shrinks a drive, and walks you through the installer.",
+   "created_or_released": "2026-10-31",
+   "date_type": "repo creation date (latest release v0.2.0 on 2026-10-31 IST)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active (100+ commits, two releases in a day)",
+   "last_activity": "2026-11-01",
+   "usefulness": 8,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Repartitions your disk, so back up first",
+    "Windows-only, very early v0.x",
+    "Alternatives: Wubi (dead), Rufus/Ventoy (need USB)",
+    "Real-world hardware coverage not verified"
+   ],
+   "metrics": {
+    "stars": 700,
+    "forks": 23,
+    "observed": "2026-11-01 05:04 IST"
+   },
+   "unverified": [
+    "hardware_compatibility"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "deepseek-ai/dsh-superagent-prototype",
+   "category": "AI agents (coding)",
+   "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+   "one_liner": "DeepSeek's research prototype of a proactive coding agent for one GitHub repo that takes requests from GitHub or Feishu, works in its own session and answers with PRs, with a web panel for items needing a human.",
+   "created_or_released": "2026-10-31",
+   "date_type": "repo creation date (no release)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "research code dump (single commit), maintenance unclear",
+   "last_activity": "2026-10-31",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Explicitly 'research prototype, not an official product'",
+    "Packaged for DeepSeek Harness",
+    "Single commit, no issues opened, future maintenance unknown",
+    "Alternatives: OpenHands, SWE-agent, Copilot coding agent"
+   ],
+   "metrics": {
+    "stars": 2175,
+    "forks": 184,
+    "observed": "2026-11-01 05:04 IST"
+   },
+   "unverified": [
+    "maintenance_plan"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "Djihads80/Eglantine",
+   "category": "Gaming / emulation",
+   "url": "https://github.com/Djihads80/Eglantine",
+   "one_liner": "Very experimental Nintendo Switch 2 emulator for Windows, Linux and macOS, derived from Eden, Yuzu and Sudachi.",
+   "created_or_released": "2026-10-29",
+   "date_type": "repo creation date (latest build-89 on 2026-11-01 IST)",
+   "discovery_case": "new repository",
+   "license": "GPL-3.0",
+   "maintenance_status": "very active (100+ commits, frequent builds)",
+   "last_activity": "2026-11-01",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Self-described VERY experimental",
+    "Fork lineage of Yuzu; legal risk area",
+    "Game compatibility claims (Mario Kart World) unverified",
+    "Needs your own dumped games/keys"
+   ],
+   "metrics": {
+    "stars": 1220,
+    "forks": 157,
+    "observed": "2026-11-01 05:04 IST"
+   },
+   "unverified": [
+    "game_compatibility_claims"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "dbreunig/nesformer",
+   "category": "AI research / reverse engineering",
+   "url": "https://github.com/dbreunig/nesformer",
+   "one_liner": "An NES 6502 CPU compiled directly into the weights of a stock Qwen3.5 model, so the transformer executes NES code.",
+   "created_or_released": "2026-10-30",
+   "date_type": "repo creation date (no release)",
+   "discovery_case": "new repository",
+   "license": "MIT (LICENSE file; GitHub API shows NOASSERTION)",
+   "maintenance_status": "single commit, no further activity",
+   "last_activity": "2026-10-30",
+   "usefulness": 4,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Research curiosity, not a practical tool",
+    "Single commit, maintenance unclear",
+    "~1 GB weights"
+   ],
+   "metrics": {
+    "stars": 241,
+    "forks": 8,
+    "observed": "2026-11-01 05:04 IST"
+   },
+   "unverified": [
+    "performance_claims"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "4yk5/Ghostman",
+   "category": "Developer tools (CLI/TUI)",
+   "url": "https://github.com/4yk5/Ghostman",
+   "one_liner": "Fast, keyboard-driven terminal API client and local webhook inspector with no cloud or Electron.",
+   "created_or_released": "2026-10-30",
+   "date_type": "repo creation date (release v0.1.0 on 2026-11-01 IST)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (8 commits, first release)",
+   "last_activity": "2026-11-01",
+   "usefulness": 6,
+   "technical_quality": 6,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Very small and new, single maintainer",
+    "Alternatives: Posting, ATAC, Slumber, HTTPie",
+    "Feature depth not verified"
+   ],
+   "metrics": {
+    "stars": 60,
+    "forks": 1,
+    "observed": "2026-11-01 05:04 IST"
+   },
+   "unverified": [
+    "feature_completeness"
+   ]
+  }
+ ]
+}

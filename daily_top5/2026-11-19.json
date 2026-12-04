@@ -1,0 +1,147 @@
+{
+ "date": "2026-11-19",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "Apakottur/unref",
+   "category": "Developer tools and CLIs",
+   "url": "https://github.com/Apakottur/unref",
+   "one_liner": "Fast Python dead-code finder written in Rust on top of Ruff's parser.",
+   "created_or_released": "2026-11-11",
+   "date_type": "repo creation date (v0.3.0 released 2026-11-18)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active (100+ commits, release 2026-11-18)",
+   "last_activity": "2026-11-18",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Young (8 days); false-positive rate vs vulture not independently verified",
+    "Single maintainer"
+   ],
+   "metrics": {
+    "stars": 81,
+    "forks": 1,
+    "observed": "2026-11-19 05:10 IST"
+   },
+   "unverified": [
+    "benchmark/speed claims"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "springcraft-ai/springrep",
+   "category": "CAD, geometry and robotics",
+   "url": "https://github.com/springcraft-ai/springrep",
+   "one_liner": "Exact B-rep geometry kernel in Rust aimed at robotics CAD.",
+   "created_or_released": "2026-11-14",
+   "date_type": "repo creation date (1.0.0 released 2026-11-18)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising",
+   "last_activity": "2026-11-18",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Very early adoption (3 stars)",
+    "Feature coverage vs OpenCascade/Truck not verified",
+    "Single small team"
+   ],
+   "metrics": {
+    "stars": 3,
+    "forks": 0,
+    "observed": "2026-11-19 05:10 IST"
+   },
+   "unverified": [
+    "claimed test count (3,487) from Show HN title, not counted"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "scarletkc/colab-playground",
+   "category": "Developer tools and CLIs",
+   "url": "https://github.com/scarletkc/colab-playground",
+   "one_liner": "Rust desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins.",
+   "created_or_released": "2026-11-16",
+   "date_type": "repo creation date (v0.2.0 released 2026-11-18)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active (71 commits in 3 days)",
+   "last_activity": "2026-11-18",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Depends on Google Colab CLI and Google accounts",
+    "Unofficial; 3 days old"
+   ],
+   "metrics": {
+    "stars": 273,
+    "forks": 20,
+    "observed": "2026-11-19 05:10 IST"
+   },
+   "unverified": [
+    "cost-guard behavior"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "prusa3d/prusa-connect",
+   "category": "Self-hosted apps",
+   "url": "https://github.com/prusa3d/prusa-connect",
+   "one_liner": "Official local server version of Prusa Connect for managing Prusa 3D printers on your own network.",
+   "created_or_released": "2026-11-17",
+   "date_type": "repo creation date (v0.1.0-beta.1 released 2026-11-17)",
+   "discovery_case": "new repository",
+   "license": "OCL v1.1 + Micro v1 + NoSaaS v1 + SWAtt v1 (source-available, not OSI)",
+   "maintenance_status": "active (official vendor org)",
+   "last_activity": "2026-11-18",
+   "usefulness": 8,
+   "technical_quality": 7,
+   "originality": "Established project",
+   "limitations": [
+    "Not OSI open source: NoSaaS and micro-business conditions",
+    "Beta release",
+    "Prusa printers only"
+   ],
+   "metrics": {
+    "stars": 215,
+    "forks": 16,
+    "observed": "2026-11-19 05:10 IST"
+   },
+   "unverified": []
+  },
+  {
+   "rank": 5,
+   "name": "krisgfx9/Wireless-Device-Battery-Monitor",
+   "category": "Desktop utilities",
+   "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+   "one_liner": "Windows 10/11 tray app showing battery levels of wireless mice, headsets, keyboards and controllers without vendor software.",
+   "created_or_released": "2026-11-16",
+   "date_type": "repo creation date (v1.0.8 released 2026-11-18)",
+   "discovery_case": "new repository",
+   "license": "GPL-3.0",
+   "maintenance_status": "very active (427 commits, many contributors)",
+   "last_activity": "2026-11-18",
+   "usefulness": 7,
+   "technical_quality": 6,
+   "originality": "Original project",
+   "limitations": [
+    "Repo history anomalous: created 16 Nov yet PR numbers above #1800 and 2,370 open issues; origin/predecessor not verified",
+    "Windows only; per-vendor drivers"
+   ],
+   "metrics": {
+    "stars": 3928,
+    "forks": 344,
+    "observed": "2026-11-19 05:10 IST"
+   },
+   "unverified": [
+    "project origin/history",
+    "star growth authenticity"
+   ]
+  }
+ ]
+}

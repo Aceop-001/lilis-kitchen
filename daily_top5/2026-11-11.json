@@ -1,0 +1,96 @@
+{
+ "date": "2026-11-11",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "HolyArrs/HolyArrs",
+   "category": "Self-hosted apps and homelab",
+   "url": "https://github.com/HolyArrs/HolyArrs",
+   "one_liner": "Single Go self-hosted app that replaces the Sonarr/Radarr/Lidarr/Bazarr/Prowlarr/Seerr stack for requesting, fetching and browsing shows, movies and music.",
+   "created_or_released": "2026-11-10",
+   "date_type": "repo creation date (2026-11-09T23:53Z = 2026-11-10 05:23 IST)",
+   "discovery_case": "new repository",
+   "license": "AGPL-3.0",
+   "maintenance_status": "newer/promising (1 day old, 15 releases; v1.0.15 on 2026-11-11 03:15 IST)",
+   "last_activity": "2026-11-11",
+   "usefulness": 8,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "~1 day old; 76 open issues",
+    "Size/RAM figures (15 MB, ~140 MiB idle) are author claims, not independently verified",
+    "Very rapid release cadence; stability unproven vs mature *arr apps"
+   ],
+   "metrics": {
+    "stars": 564,
+    "forks": 26,
+    "observed": "2026-11-11 05:02 IST"
+   },
+   "unverified": [
+    "size_and_ram_claims",
+    "feature parity with *arr stack"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "GoogleChrome/modern-web-guidance",
+   "category": "Developer tools and AI coding agents",
+   "url": "https://github.com/GoogleChrome/modern-web-guidance",
+   "one_liner": "Agent skills plus CLI (search/retrieve/legacy-scan) that feed coding agents current web-platform best practices and browser-compat data, stewarded by Chrome, Edge, Firefox and MDN teams.",
+   "created_or_released": "2026-11-10",
+   "date_type": "release date (v1.0.0, 2026-11-10 08:54 IST); repo created 2026-03-23",
+   "discovery_case": "significant new release of existing project",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (frequent releases, v0.0.197 on 2026-11-02 to v1.0.0)",
+   "last_activity": "2026-11-10",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Value depends on agent actually loading skills",
+    "This repo is the distribution; source lives in modern-web-guidance-src",
+    "Install via npx (not run/verified here)"
+   ],
+   "metrics": {
+    "stars": 3131,
+    "forks": 111,
+    "observed": "2026-11-11 05:02 IST"
+   },
+   "unverified": [
+    "eval dashboard results"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "Th0rgal/satmux",
+   "category": "Networking and CLI tools",
+   "url": "https://github.com/Th0rgal/satmux",
+   "one_liner": "Pure-stdlib Python TCP multiplexer and 1-RTT TLS relay (warm BBR connections + zlib) that makes high-latency GEO inflight Wi-Fi usable via your own ground server.",
+   "created_or_released": "2026-11-07",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/unproven (single push day, 2026-11-07)",
+   "last_activity": "2026-11-07",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Niche: GEO satellite inflight Wi-Fi",
+    "Requires your own relay server",
+    "No pushes since creation day",
+    "Speedup figures are author's single-flight measurements"
+   ],
+   "metrics": {
+    "stars": 1032,
+    "forks": 49,
+    "observed": "2026-11-11 05:02 IST"
+   },
+   "unverified": [
+    "benchmark speedups",
+    "latest_release"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "date": "2026-10-31",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "wangzan101/Mika",
+   "category": "AI agents (mobile)",
+   "url": "https://github.com/wangzan101/Mika",
+   "one_liner": "Android app that carries out one-sentence requests by driving apps on a hidden background screen, browsing the web and running scripts in a local Linux sandbox, with your own model key.",
+   "created_or_released": "2026-10-29",
+   "date_type": "repo creation date (latest release v0.1.13 on 2026-10-31 IST)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (84 commits, 13 tagged releases in two days)",
+   "last_activity": "2026-10-31",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Needs a tool-calling model API key or local Ollama/LM Studio endpoint",
+    "Docs mostly Chinese",
+    "Broad accessibility permissions on phone; very early v0.1.x",
+    "Alternatives: AutoGLM, Droidrun, mobile-use"
+   ],
+   "metrics": {
+    "stars": 1206,
+    "forks": 198,
+    "observed": "2026-10-31 05:09 IST"
+   },
+   "unverified": [
+    "task_success_claims"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "VortexSo4/Weft",
+   "category": "Game engines",
+   "url": "https://github.com/VortexSo4/Weft",
+   "one_liner": "Voxel sandbox engine in Rust and Vulkan where the base game is itself a mod built only on the public SDK.",
+   "created_or_released": "2026-10-30",
+   "date_type": "repo creation date (latest release v26.10.2 on 2026-10-31 IST)",
+   "discovery_case": "new repository",
+   "license": "MPL-2.0",
+   "maintenance_status": "newer/promising (100+ commits, two releases, modding docs)",
+   "last_activity": "2026-10-31",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Very new, single maintainer",
+    "Plays like Minecraft; competes with Luanti/Minetest and Veloren-style engines",
+    "Feature completeness not verified"
+   ],
+   "metrics": {
+    "stars": 122,
+    "forks": 6,
+    "observed": "2026-10-31 05:09 IST"
+   },
+   "unverified": [
+    "feature_completeness"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "gothamor/gta-vcs-recomp",
+   "category": "Gaming and reverse engineering",
+   "url": "https://github.com/gothamor/gta-vcs-recomp",
+   "one_liner": "Native Windows and Linux port of GTA: Vice City Stories made by statically recompiling the PS2 executable into C++.",
+   "created_or_released": "2026-10-30",
+   "date_type": "repo creation date (latest release v0.0.2 on 2026-10-31 IST)",
+   "discovery_case": "new repository",
+   "license": "GPL-3.0",
+   "maintenance_status": "active (100+ commits, two releases)",
+   "last_activity": "2026-10-31",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Requires your own copy of the PS2 USA disc",
+    "Very early v0.0.x",
+    "Similar recomp approach to totk-pc-recomp picked 2026-10-30",
+    "Possible publisher takedown risk"
+   ],
+   "metrics": {
+    "stars": 109,
+    "forks": 6,
+    "observed": "2026-10-31 05:09 IST"
+   },
+   "unverified": [
+    "playability_claims"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "lonthq/overtone-captions",
+   "category": "Media tools",
+   "url": "https://github.com/lonthq/overtone-captions",
+   "one_liner": "Caption format, video.js plugin and CLI that turns audio into word-timed captions recut for any screen shape from one file.",
+   "created_or_released": "2026-10-29",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (Show HN 2026-10-29, no releases)",
+   "last_activity": "2026-10-29",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Small adoption (45 stars)",
+    "New format competes with WebVTT/SRT ecosystem",
+    "No tagged release"
+   ],
+   "metrics": {
+    "stars": 45,
+    "forks": 1,
+    "observed": "2026-10-31 05:09 IST"
+   },
+   "unverified": []
+  },
+  {
+   "rank": 5,
+   "name": "johncassil/dontallow",
+   "category": "macOS utilities",
+   "url": "https://github.com/johncassil/dontallow",
+   "one_liner": "Auto-dismisses the macOS 'Allow X to find devices on local networks?' prompt by pressing Don't Allow, with zero idle CPU.",
+   "created_or_released": "2026-10-29",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (Show HN 148 points)",
+   "last_activity": "2026-10-29",
+   "usefulness": 6,
+   "technical_quality": 6,
+   "originality": "Original project",
+   "limitations": [
+    "Narrow scope; macOS only",
+    "Blanket denial may break apps that legitimately need local network",
+    "Uses accessibility automation"
+   ],
+   "metrics": {
+    "stars": 89,
+    "forks": 1,
+    "observed": "2026-10-31 05:09 IST"
+   },
+   "unverified": [
+    "zero_cpu_claim"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "date": "2026-11-08",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "libracoder/kiri",
+   "category": "Developer tooling: containers and local VMs",
+   "url": "https://github.com/libracoder/kiri",
+   "one_liner": "Lightweight Rust container runtime for macOS, Windows (WSL2) and Linux that speaks the Docker Engine API so docker CLI, Compose and buildx work unchanged.",
+   "created_or_released": "2026-11-02 21:41 IST",
+   "date_type": "repo creation date; latest release v0.1.18 on 2026-11-06 21:56 IST",
+   "discovery_case": "genuinely new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (18 tagged releases in under a week, 3 contributors, pushed today)",
+   "last_activity": "2026-11-08",
+   "usefulness": 9,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Very young (v0.1.x); stability on real workloads unproven",
+    "Direct alternatives exist: OrbStack, Colima, Podman Desktop, Rancher Desktop",
+    "Signed installers distributed via runkiri.com; build-from-source path documented"
+   ],
+   "metrics": {
+    "stars": 819,
+    "forks": 56,
+    "observed": "2026-11-08 05:06 IST"
+   },
+   "unverified": [
+    "~2.5 ms container start / '80x faster than Docker Desktop' claim",
+    "~15 MB daemon footprint claim"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "shanselman/gputaskman",
+   "category": "Observability and local AI tooling",
+   "url": "https://github.com/shanselman/gputaskman",
+   "one_liner": "Terminal 'htop for inside your GPU' that maps per-process VRAM and engine activity to loaded runtimes, model files and LLM weight/KV-cache breakdowns.",
+   "created_or_released": "2026-11-03 06:19 IST",
+   "date_type": "repo creation date; latest release v0.3.3 on 2026-11-07 12:54 IST",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "active (multiple releases on 2026-11-07, on PyPI, portable Windows builds)",
+   "last_activity": "2026-11-07",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Self-described early/experimental",
+    "Model and KV-cache breakdowns are estimates (GGUF-derived), not measurements",
+    "AMD support limited to Windows/native Linux; NPU/cloud out of scope"
+   ],
+   "metrics": {
+    "stars": 509,
+    "forks": 23,
+    "observed": "2026-11-08 05:06 IST"
+   },
+   "unverified": [
+    "Accuracy of model identification and buffer breakdowns"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "birkskyum/manby",
+   "category": "Data engineering and geospatial",
+   "url": "https://github.com/birkskyum/manby",
+   "one_liner": "Rust vector-tileset builder that takes tippecanoe's options and inputs (GeoJSON, FlatGeobuf, GeoParquet, Arrow, DuckDB queries) and writes the same tiles faster, with Python and R bindings.",
+   "created_or_released": "2026-11-06 03:24 IST",
+   "date_type": "repo creation date; latest release v0.1.6 on 2026-11-08 04:42 IST",
+   "discovery_case": "genuinely new repository",
+   "license": "BSD-2-Clause",
+   "maintenance_status": "newer-promising (6 releases, pip/brew/mise/R-universe packaging, pushed today)",
+   "last_activity": "2026-11-08",
+   "usefulness": 7,
+   "technical_quality": 9,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Niche (map-tile pipelines)",
+    "Days old; tippecanoe parity across all flags not independently confirmed",
+    "Established alternative: felt/tippecanoe, planetiler"
+   ],
+   "metrics": {
+    "stars": 41,
+    "forks": 3,
+    "observed": "2026-11-08 05:06 IST"
+   },
+   "unverified": [
+    "10-39x speedup benchmarks vs tippecanoe 2.82.0 (author-run)"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "hedgerow-dev/coldframe",
+   "category": "Security, privacy, and reverse engineering",
+   "url": "https://github.com/hedgerow-dev/coldframe",
+   "one_liner": "Single-file, stdlib-only Python honeypot impersonating Danfoss AK-SM 800A and Dixell XWEB refrigeration supervisors, tagging requests that match known CVE exploits.",
+   "created_or_released": "2026-11-05 16:53 IST",
+   "date_type": "repo creation date",
+   "discovery_case": "genuinely new repository (Show HN, 172 points)",
+   "license": "MIT",
+   "maintenance_status": "newer-promising (pushed 2026-11-08, includes self-attacking test suite and cloud-init deploy)",
+   "last_activity": "2026-11-08",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Narrow ICS/OT niche",
+    "Low-interaction only; vendor favicon/index assets must be supplied by operator for full fingerprint fidelity",
+    "Small star count (30) despite HN traction"
+   ],
+   "metrics": {
+    "stars": 30,
+    "forks": 0,
+    "observed": "2026-11-08 05:06 IST"
+   },
+   "unverified": [
+    "Fingerprint fidelity vs real units as seen by scanners"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "reason-machines/aspen",
+   "category": "Self-hosted applications and infrastructure",
+   "url": "https://github.com/reason-machines/aspen",
+   "one_liner": "Self-hostable Git server for agent-scale traffic that speaks plain Git over HTTP/SSH while storing packs in object storage and branch history in PostgreSQL.",
+   "created_or_released": "2026-11-05 12:05 IST",
+   "date_type": "repo creation date (no published releases)",
+   "discovery_case": "genuinely new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer-promising (pre-alpha per README, active commits, live demo)",
+   "last_activity": "2026-11-07",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Pre-alpha: no releases, storage formats may change, not for data you can't lose",
+    "Organization and team behind it unverified",
+    "Alternatives: Gitea/Forgejo (general), Gitaly; design inspired by OpenAI Pando / Cursor Origin writeups"
+   ],
+   "metrics": {
+    "stars": 79,
+    "forks": 6,
+    "observed": "2026-11-08 05:06 IST"
+   },
+   "unverified": [
+    "Scaling claims for hundreds of concurrent agents"
+   ]
+  }
+ ],
+ "sources_checked": [
+  "GitHub search via gh (created>2026-11-01/11-04/11-06; Rust, Go, Zig; topics self-hosted, mcp, cli)",
+  "GitHub API repo/release/README verification",
+  "GitHub trending daily (curl)",
+  "Hacker News Show HN via Algolia (created after 2026-11-05 00:00 IST, points>15)"
+ ],
+ "sources_failed": [
+  "Reddit JSON (HTTP 403); mirrors not attempted due to deadline",
+  "X MCP search skipped (time)",
+  "WebSearch / bestofshowhn skipped (time)"
+ ]
+}

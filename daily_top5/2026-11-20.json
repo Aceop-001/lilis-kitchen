@@ -1,0 +1,92 @@
+{
+ "date": "2026-11-20",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "replit/datacat",
+   "category": "Self-hosted apps / Observability",
+   "url": "https://github.com/replit/datacat",
+   "one_liner": "Self-hosted Datadog-style observability (metrics, logs, traces, dashboards, alerts) on PostgreSQL or ClickHouse, accepting OpenTelemetry and Datadog-agent traffic.",
+   "created_or_released": "2026-11-17",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (org-owned by Replit, commits through 2026-11-18)",
+   "last_activity": "2026-11-18",
+   "usefulness": 9,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "3 days old; no tagged release yet",
+    "Competes with mature SigNoz/Grafana stack; long-term Replit commitment unknown"
+   ],
+   "metrics": {
+    "stars": 396,
+    "forks": 47,
+    "observed": "2026-11-20 05:10 IST"
+   },
+   "unverified": [
+    "production scale/performance",
+    "Datadog-agent compatibility depth"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "ZigaoWang/zigzag",
+   "category": "Desktop apps / Browsers",
+   "url": "https://github.com/ZigaoWang/zigzag",
+   "one_liner": "Lightweight native Swift/WebKit Mac browser with Arc-style sidebar spaces, Chrome Web Store extensions, no account or telemetry.",
+   "created_or_released": "2026-11-19",
+   "date_type": "latest release v0.9.3-beta.4 (repo created 2026-10-25)",
+   "discovery_case": "significant new release",
+   "license": "Apache-2.0",
+   "maintenance_status": "very active (multiple beta releases 2026-11-18/19)",
+   "last_activity": "2026-11-19",
+   "usefulness": 8,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Beta; macOS 15.4+ only",
+    "Single student maintainer; Chrome extension compatibility via WebKit may be partial"
+   ],
+   "metrics": {
+    "stars": 330,
+    "forks": 39,
+    "observed": "2026-11-20 05:10 IST"
+   },
+   "unverified": [
+    "extension compatibility",
+    "35 MB / battery claims"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "staryone/motlab",
+   "category": "Developer tools / Video-as-code",
+   "url": "https://github.com/staryone/motlab",
+   "one_liner": "Video engine where each scene is a canvas renderAt(t) function rendered with WebCodecs in headless Chrome, with a frame-review viewer and agent skills that write scenes.",
+   "created_or_released": "2026-11-16",
+   "date_type": "repo creation date (npm @motlab/cli 0.3.0)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active (CI, commits through 2026-11-19, 3 contributors)",
+   "last_activity": "2026-11-19",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Overlaps Remotion/Motion Canvas",
+    "Requires Node 24+; very young"
+   ],
+   "metrics": {
+    "stars": 224,
+    "forks": 30,
+    "observed": "2026-11-20 05:10 IST"
+   },
+   "unverified": [
+    "render speed claims"
+   ]
+  }
+ ]
+}

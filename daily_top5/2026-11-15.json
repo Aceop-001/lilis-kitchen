@@ -1,0 +1,122 @@
+{
+ "date": "2026-11-15",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "ggml-org/ggml",
+   "category": "AI infrastructure / ML tensor library",
+   "url": "https://github.com/ggml-org/ggml",
+   "one_liner": "C tensor library behind llama.cpp and whisper.cpp; v1.0.0 is its first stable major release.",
+   "created_or_released": "2026-11-13",
+   "date_type": "release v1.0.0 published 2026-11-13T08:34Z = 14:04 IST (repo created 2022-09-18)",
+   "discovery_case": "significant new release",
+   "license": "MIT",
+   "maintenance_status": "very active (pushed 2026-11-13)",
+   "last_activity": "2026-11-13",
+   "usefulness": 9,
+   "technical_quality": 9,
+   "originality": "Established project",
+   "limitations": [
+    "Breaking API changes (deprecated API and DIAG_MASK ops removed, RPC protocol bump)",
+    "Low-level library; most users consume it via llama.cpp/whisper.cpp"
+   ],
+   "metrics": {
+    "stars": 15787,
+    "forks": 1947,
+    "observed": "2026-11-15 05:10 IST",
+    "hn_points": 398
+   },
+   "unverified": [
+    "backend performance gains claimed in release notes"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "paul-nameless/agweb",
+   "category": "AI agents / developer tools",
+   "url": "https://github.com/paul-nameless/agweb",
+   "one_liner": "WebKit-based macOS browser for coding agents, driven from a playwright-cli-style shell command, that never steals focus and shows all agents' tabs in one dashboard.",
+   "created_or_released": "2026-11-11",
+   "date_type": "repo creation date (2026-11-11T17:08Z = 22:38 IST); Show HN 85 pts",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (pushed 2026-11-14)",
+   "last_activity": "2026-11-15",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "macOS only",
+    "~4 days old, single maintainer",
+    "Alternatives: Playwright, browser-use, agent-browser"
+   ],
+   "metrics": {
+    "stars": 165,
+    "forks": 3,
+    "observed": "2026-11-15 05:10 IST",
+    "hn_points": 85
+   },
+   "unverified": [
+    "memory/CPU benchmark table (author's own Mac)"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "Vaibhaav-Tiwari/deepseek-v3-jax",
+   "category": "AI / educational ML implementation",
+   "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
+   "one_liner": "DeepSeek V3 architecture (MLA, DeepSeekMoE, aux-loss-free balancing, MTP) in ~190 lines of pure JAX, trainable on a MacBook Air.",
+   "created_or_released": "2026-11-13",
+   "date_type": "repo creation date (2026-11-13T14:59Z = 20:29 IST); Show HN 139 pts",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer (pushed 2026-11-14)",
+   "last_activity": "2026-11-14",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Educational toy scale, not a production model",
+    "Single author, 2 days old"
+   ],
+   "metrics": {
+    "stars": 86,
+    "forks": 10,
+    "observed": "2026-11-15 05:10 IST",
+    "hn_points": 139
+   },
+   "unverified": [
+    "architectural fidelity to the paper"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "opencoredev/islandcn",
+   "category": "Frontend / UI components",
+   "url": "https://github.com/opencoredev/islandcn",
+   "one_liner": "Dynamic Island-style activity component for React, installed through the shadcn registry, with presets for uploads, timers, calls and ETAs.",
+   "created_or_released": "2026-11-13",
+   "date_type": "repo creation date (2026-11-13T11:50Z = 17:20 IST)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer (pushed 2026-11-13)",
+   "last_activity": "2026-11-13",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "React only",
+    "Niche UI pattern; 2 days old"
+   ],
+   "metrics": {
+    "stars": 666,
+    "forks": 56,
+    "observed": "2026-11-15 05:10 IST"
+   },
+   "unverified": [
+    "accessibility/reduced-motion quality"
+   ]
+  }
+ ]
+}

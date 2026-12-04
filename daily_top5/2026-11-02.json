@@ -1,0 +1,125 @@
+{
+ "date": "2026-11-02",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "storytold/craft-anything",
+   "category": "Reverse engineering / AI dev tools",
+   "url": "https://github.com/storytold/craft-anything",
+   "one_liner": "Pure-Rust app that inspects any website, app or game with real inspection tools, then has a coding agent build a clean-room version and checks it against the original.",
+   "created_or_released": "2026-10-31",
+   "date_type": "repo creation date (latest release v0.2.0 on 2026-11-01 IST)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "very active (release v0.2.0, 59 open issues)",
+   "last_activity": "2026-11-02",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Needs a coding agent/LLM backend to do the building",
+    "Very early v0.x; clean-room and legal claims are the user's responsibility",
+    "Alternatives: manual teardown plus Claude Code/Codex"
+   ],
+   "metrics": {
+    "stars": 955,
+    "forks": 149,
+    "observed": "2026-11-02 05:10 IST"
+   },
+   "unverified": [
+    "output_quality",
+    "llm_cost_requirements"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "lexifina/global-law",
+   "category": "Open data / legal",
+   "url": "https://github.com/lexifina/global-law",
+   "one_liner": "The law of many jurisdictions as one git history: each country a submodule, every commit one law taking effect on its in-force date.",
+   "created_or_released": "2026-10-28",
+   "date_type": "repo creation date (no release)",
+   "discovery_case": "new repository",
+   "license": "CC0 per LICENSE.md (GitHub reports NOASSERTION; each country's law text sits under its own repo's terms)",
+   "maintenance_status": "active",
+   "last_activity": "2026-11-02",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Coverage per country varies and is not verified",
+    "Per-country repos carry their own terms",
+    "Expands an earlier US Code version that hit #1 on Hacker News (per README)"
+   ],
+   "metrics": {
+    "stars": 1589,
+    "forks": 143,
+    "observed": "2026-11-02 05:10 IST"
+   },
+   "unverified": [
+    "per_country_coverage",
+    "license_of_submodules"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "jackwener/DSH-Android",
+   "category": "AI agents (mobile)",
+   "url": "https://github.com/jackwener/DSH-Android",
+   "one_liner": "One APK that runs DeepSeek Harness on Android 10+ without root or Termux, letting the agent operate apps, files, system settings and scheduled automations.",
+   "created_or_released": "2026-10-27",
+   "date_type": "repo creation date (latest release v0.3.6 on 2026-11-01 IST)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "very active (frequent releases)",
+   "last_activity": "2026-11-01",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "README in Chinese only",
+    "arm64 only; broad phone control is a security risk",
+    "Depends on DeepSeek Harness and an LLM API",
+    "Alternatives: AutoGLM, Droidrun, Mobile-Agent"
+   ],
+   "metrics": {
+    "stars": 695,
+    "forks": 73,
+    "observed": "2026-11-02 05:10 IST"
+   },
+   "unverified": [
+    "device_compatibility"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "haydenschmitty/floorplan",
+   "category": "Developer tools / code understanding",
+   "url": "https://github.com/haydenschmitty/floorplan",
+   "one_liner": "Claude Code and Codex plugin that reads a codebase and draws an interactive map naming every part, file and web request in plain English.",
+   "created_or_released": "2026-10-27",
+   "date_type": "repo creation date (latest release v0.6.1 on 2026-11-01 IST)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "very active (v0.6.1, 21 open issues)",
+   "last_activity": "2026-11-01",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Needs Claude Code or Codex (paid LLM usage)",
+    "Map accuracy depends on the model",
+    "Alternatives: Sourcegraph, CodeSee (defunct), repo-diagram tools"
+   ],
+   "metrics": {
+    "stars": 1731,
+    "forks": 119,
+    "observed": "2026-11-02 05:10 IST"
+   },
+   "unverified": [
+    "accuracy_on_large_repos"
+   ]
+  }
+ ]
+}

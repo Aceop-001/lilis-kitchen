@@ -1,0 +1,130 @@
+{
+ "date": "2026-11-14",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "higurashi-ai/Haru",
+   "category": "AI models and voice",
+   "url": "https://github.com/higurashi-ai/Haru",
+   "one_liner": "Inference code and web demo for Haru-4B, a low-latency multilingual full-duplex spoken dialogue model that listens and speaks at once.",
+   "created_or_released": "2026-11-12",
+   "date_type": "repo creation date (2026-11-12T11:15Z = 16:45 IST); HF model Haru-4B published 2026-11-12",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0 (code; HF model card also apache-2.0)",
+   "maintenance_status": "newer/promising (pushes 2026-11-13; technical blog)",
+   "last_activity": "2026-11-13",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "~2 days old",
+    "4B pretrained base model, not instruction-tuned assistant",
+    "Hardware/latency requirements unverified"
+   ],
+   "metrics": {
+    "stars": 209,
+    "forks": 11,
+    "observed": "2026-11-14 05:07 IST",
+    "hf_likes": 141,
+    "hf_downloads": 165
+   },
+   "unverified": [
+    "latency claims",
+    "multilingual quality"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "hyperionaidev/smolmaxxing",
+   "category": "AI / edge inference",
+   "url": "https://github.com/hyperionaidev/smolmaxxing",
+   "one_liner": "Finds and pushes the biggest LLM that can really run on TV boxes, old phones/tablets and SBCs using custom kernels and flash-streamed weights.",
+   "created_or_released": "2026-11-04",
+   "date_type": "repo creation date (2026-11-04T07:09Z = 12:39 IST); HN front page 463 pts ~2026-11-13",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (pushed 2026-11-13)",
+   "last_activity": "2026-11-13",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Only three devices documented",
+    "Research/benchmark style, not a packaged runtime",
+    "Single maintainer"
+   ],
+   "metrics": {
+    "stars": 633,
+    "forks": 21,
+    "observed": "2026-11-14 05:07 IST",
+    "hn_points": 463
+   },
+   "unverified": [
+    "on-device benchmark numbers"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "lonewolf-im/lonewolf",
+   "category": "Self-hosted / communication",
+   "url": "https://github.com/lonewolf-im/lonewolf",
+   "one_liner": "Standalone XMPP server written in Rust.",
+   "created_or_released": "2026-11-13",
+   "date_type": "release v0.3.0 published 2026-11-13T14:22Z = 19:52 IST (repo created 2026-09-17)",
+   "discovery_case": "significant new release",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (v0.1.0 Oct 19, v0.2.0 Oct 27, v0.3.0 Nov 13)",
+   "last_activity": "2026-11-13",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Small community (68 stars)",
+    "Pre-1.0; XEP coverage and production readiness unverified",
+    "Mature alternatives: Prosody, ejabberd"
+   ],
+   "metrics": {
+    "stars": 68,
+    "forks": 1,
+    "observed": "2026-11-14 05:07 IST",
+    "hn_points": 122
+   },
+   "unverified": [
+    "XEP compliance",
+    "security hardening"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "Parcha-ai/agentrun",
+   "category": "AI agents / infrastructure",
+   "url": "https://github.com/Parcha-ai/agentrun",
+   "one_liner": "Open-source control plane adding self-improvement, durable execution and token savings on top of existing agent harnesses.",
+   "created_or_released": "2026-11-13",
+   "date_type": "latest release v0.1.0-beta.36 2026-11-13T07:13Z = 12:43 IST (repo created 2026-09-23); Show HN 134 pts",
+   "discovery_case": "significant new release",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (frequent beta releases; company-backed)",
+   "last_activity": "2026-11-14",
+   "usefulness": 6,
+   "technical_quality": 6,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Beta",
+    "Company-backed; possible open-core",
+    "Crowded agent-platform space (Temporal-based stacks, LangGraph Platform)"
+   ],
+   "metrics": {
+    "stars": 855,
+    "forks": 61,
+    "observed": "2026-11-14 05:07 IST",
+    "hn_points": 134
+   },
+   "unverified": [
+    "'fewer tokens with every run' claim",
+    "self-improvement effectiveness"
+   ]
+  }
+ ]
+}

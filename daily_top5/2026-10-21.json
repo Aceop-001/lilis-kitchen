@@ -1,0 +1,147 @@
+{
+ "date": "2026-10-21",
+ "source": "Lili daily Top 5 (test scan)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "NVIDIA/flare-local-inference",
+   "category": "LLM inference, local AI, and model serving",
+   "url": "https://github.com/NVIDIA/flare-local-inference",
+   "one_liner": "Local LLM inference server for NVIDIA SM120/SM121 GPUs (incl. DGX Spark) that compiles models with PyTorch at build time and serves them from a Rust runtime without Python.",
+   "created_or_released": "2026-10-20",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-10-21",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Only SM120/SM121 GPUs",
+    "Days old; performance claims not independently verified"
+   ],
+   "metrics": {
+    "stars": 356,
+    "forks": 29,
+    "observed": "2026-10-21 18:25 IST"
+   },
+   "unverified": [
+    "latest_release"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "wevm/ondine",
+   "category": "Web development and application frameworks",
+   "url": "https://github.com/wevm/ondine",
+   "one_liner": "Compiles Mermaid diagram syntax with a Rust compiler into SVG, with Vite integration and an agent prompt.",
+   "created_or_released": "2026-10-18",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-10-20",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "New; Mermaid feature coverage not verified"
+   ],
+   "metrics": {
+    "stars": 333,
+    "forks": 12,
+    "observed": "2026-10-21 18:25 IST"
+   },
+   "unverified": [
+    "latest_release"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "ELY-Open-Source/ElyOffice",
+   "category": "Digital independence and long-term personal infrastructure",
+   "url": "https://github.com/ELY-Open-Source/ElyOffice",
+   "one_liner": "Offline-first desktop office suite (docs, sheets, slides, PDF, git, markdown) in Rust/GPUI on top of patched LibreOfficeKit and MuPDF.",
+   "created_or_released": "2026-10-19",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-10-21",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Build docs are macOS-first; LibreOffice build ~1h",
+    "Mail/agent apps not yet released",
+    "Engines carry their own licenses (MPL/AGPL for MuPDF) \u2014 check combined licensing"
+   ],
+   "metrics": {
+    "stars": 686,
+    "forks": 43,
+    "observed": "2026-10-21 18:25 IST"
+   },
+   "unverified": [
+    "latest_release"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "kividbio/kividb",
+   "category": "Databases, storage, backups, and synchronization",
+   "url": "https://github.com/kividbio/kividb",
+   "one_liner": "Multi-threaded Redis/Valkey-protocol-compatible in-memory database in Rust with built-in full-text and vector search.",
+   "created_or_released": "2026-10-16",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository (Show HN, 68 pts)",
+   "license": "AGPL-3.0",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-10-21",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Benchmarks (9x Redis 8) are the author's own",
+    "AGPL",
+    "Very new datastore \u2014 durability unproven"
+   ],
+   "metrics": {
+    "stars": 359,
+    "forks": 14,
+    "observed": "2026-10-21 18:25 IST"
+   },
+   "unverified": [
+    "latest_release"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "opentrap/opentrap",
+   "category": "Security, privacy, and reverse engineering",
+   "url": "https://github.com/opentrap/opentrap",
+   "one_liner": "Intercepting proxy with a Burp Suite-style workflow built on the OWASP ZAP detection engine.",
+   "created_or_released": "2026-10-19",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "AGPL-3.0",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-10-20",
+   "usefulness": 7,
+   "technical_quality": 6,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Linux only; Java 17+",
+    "2 forks, single small team; early"
+   ],
+   "metrics": {
+    "stars": 262,
+    "forks": 2,
+    "observed": "2026-10-21 18:25 IST"
+   },
+   "unverified": [
+    "latest_release"
+   ]
+  }
+ ]
+}

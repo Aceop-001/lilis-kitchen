@@ -1,0 +1,149 @@
+{
+ "date": "2026-11-30",
+ "source": "Open Source Daily Top 5 (Grok Bot scan)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "Root0ne/gguf-radar",
+   "category": "AI security and model supply chain",
+   "url": "https://github.com/Root0ne/gguf-radar",
+   "one_liner": "Static scanner that checks GGUF/Safetensors/PyTorch model files (local or on Hugging Face) for appended payloads and poisoned chat templates without running them, and can rebuild a clean GGUF.",
+   "created_or_released": "2026-11-27",
+   "date_type": "repo creation date (latest release v0.1.4 on 2026-11-29)",
+   "discovery_case": "new_repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (days old, 33 commits, CI, PyPI package, 2 releases in 2 days)",
+   "last_activity": "2026-11-30",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Days old; detection coverage and false-positive rate not independently verified",
+    "Single maintainer"
+   ],
+   "metrics": {
+    "stars": 400,
+    "forks": 41,
+    "observed": "2026-11-30 05:03 IST"
+   },
+   "unverified": [
+    "detection accuracy claims"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "Zabaca/peat",
+   "category": "Databases and data infrastructure",
+   "url": "https://github.com/Zabaca/peat",
+   "one_liner": "Fork of Neon serverless Postgres kept current on PostgreSQL 18/19, adding a control plane and Kubernetes operator for scale-to-zero, instant branches and PITR.",
+   "created_or_released": "2026-11-18",
+   "date_type": "repo creation date (latest release release-2026-11-29.1 on 2026-11-30 IST)",
+   "discovery_case": "new_repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (daily releases; inherits full Neon history)",
+   "last_activity": "2026-11-30",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Fork of Neon; long-term upkeep depends on a small company (Zabaca)",
+    "Branch/restore benchmark numbers are the project's own"
+   ],
+   "metrics": {
+    "stars": 128,
+    "forks": 4,
+    "observed": "2026-11-30 05:03 IST"
+   },
+   "unverified": [
+    "benchmark claims"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "fzakaria/tabernetes",
+   "category": "DevOps, cloud and Kubernetes",
+   "url": "https://github.com/fzakaria/tabernetes",
+   "one_liner": "A kubelet for browser tabs: each open tab (e.g. a phone) becomes a Kubernetes node that runs pods on a Linux kernel booted in the tab.",
+   "created_or_released": "2026-11-27",
+   "date_type": "repo creation date",
+   "discovery_case": "new_repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (81 commits in 3 days, CI, design docs)",
+   "last_activity": "2026-11-29",
+   "usefulness": 6,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "Mostly experimental/educational; no releases",
+    "Practical production use unclear"
+   ],
+   "metrics": {
+    "stars": 270,
+    "forks": 11,
+    "observed": "2026-11-30 05:03 IST"
+   },
+   "unverified": [
+    "latest_release"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "adventists-ai/sophon-realtime",
+   "category": "Speech and voice AI",
+   "url": "https://github.com/adventists-ai/sophon-realtime",
+   "one_liner": "Open full-duplex voice model family (4B runs on one 24 GB GPU or 16 GB Mac) that listens while you talk, models tone, and includes fine-tuning code.",
+   "created_or_released": "2026-11-26",
+   "date_type": "release date (v1.6.3; repo created 2026-11-04)",
+   "discovery_case": "significant_release",
+   "license": "Apache-2.0 (code repo)",
+   "maintenance_status": "active (127 commits, frequent releases)",
+   "last_activity": "2026-11-29",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Model weight license on Hugging Face not verified",
+    "Turn-taking leadership claims are self-reported",
+    "Young org (account created 2026-09)"
+   ],
+   "metrics": {
+    "stars": 592,
+    "forks": 55,
+    "observed": "2026-11-30 05:03 IST"
+   },
+   "unverified": [
+    "model weights license",
+    "benchmark claims"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "sol1560/Captae",
+   "category": "Self-hosted media tools",
+   "url": "https://github.com/sol1560/Captae",
+   "one_liner": "Local cross-platform media downloader and searchable library (yt-dlp based) with browser extension, transcription/subtitles and an MCP server for AI assistants.",
+   "created_or_released": "2026-11-26",
+   "date_type": "repo creation date (latest release v0.3.0 on 2026-11-28)",
+   "discovery_case": "new_repository",
+   "license": "AGPL-3.0",
+   "maintenance_status": "newer/promising (61 commits, 2 releases)",
+   "last_activity": "2026-11-29",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Builds on yt-dlp; overlaps with existing GUI downloaders",
+    "README primarily Chinese (English README exists)",
+    "Very fast star growth from a small account; treat popularity cautiously"
+   ],
+   "metrics": {
+    "stars": 1167,
+    "forks": 146,
+    "observed": "2026-11-30 05:03 IST"
+   },
+   "unverified": [
+    "star organicity"
+   ]
+  }
+ ]
+}

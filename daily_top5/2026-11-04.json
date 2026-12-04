@@ -1,0 +1,154 @@
+{
+ "date": "2026-11-04",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "JustVugg/colibri",
+   "category": "Local AI and inference",
+   "url": "https://github.com/JustVugg/colibri",
+   "one_liner": "Pure-C inference engine that runs huge MoE models on ordinary machines by tiering experts across GPU (CUDA/Vulkan), RAM and disk.",
+   "created_or_released": "2026-10-31",
+   "date_type": "release date (v2.1.0, 18:20 IST; repo created 2026-07-01)",
+   "discovery_case": "significant new release",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (387 PRs, 35 contributors since v2.0.0)",
+   "last_activity": "2026-11-04",
+   "usefulness": 9,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "Disk-streamed experts mean low tokens/sec on modest hardware",
+    "One-file-per-model-family design needs new code per architecture",
+    "Release falls just before the 2026-11-03 scan window"
+   ],
+   "metrics": {
+    "stars": 47228,
+    "forks": 5462,
+    "observed": "2026-11-04 05:10 IST"
+   },
+   "unverified": [
+    "tokens/sec and quality claims",
+    "per-model engine correctness"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "anomalyco/hex",
+   "category": "Productivity and desktop apps",
+   "url": "https://github.com/anomalyco/hex",
+   "one_liner": "Hold-to-talk local voice dictation for macOS, Windows and Linux that transcribes on-device and pastes into any app.",
+   "created_or_released": "2026-11-02",
+   "date_type": "release date (v3.3.0, 22:13 IST; repo created 2026-07-18 IST)",
+   "discovery_case": "significant new release",
+   "license": "MIT",
+   "maintenance_status": "active (3 releases in 2 days)",
+   "last_activity": "2026-11-04",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Crowded space (Superwhisper, Handy, VoiceInk)",
+    "First run downloads a speech model",
+    "Fast release cadence may mean churn"
+   ],
+   "metrics": {
+    "stars": 4558,
+    "forks": 255,
+    "observed": "2026-11-04 05:10 IST"
+   },
+   "unverified": [
+    "accuracy vs alternatives"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "vercel-labs/agent-desktop",
+   "category": "AI agents and automation",
+   "url": "https://github.com/vercel-labs/agent-desktop",
+   "one_liner": "Rust CLI + C library giving AI agents computer use on macOS/Windows/Linux via the OS accessibility tree, not screenshots.",
+   "created_or_released": "2026-11-03",
+   "date_type": "release date (v1.1.0, 09:43 IST; repo created 2026-02-20 IST)",
+   "discovery_case": "older project with exceptional value",
+   "license": "Apache-2.0",
+   "maintenance_status": "active",
+   "last_activity": "2026-11-04",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "v1.1.0 is mostly Windows fixes",
+    "Apps with poor accessibility trees won't work well",
+    "Snapshots can expose private desktop content"
+   ],
+   "metrics": {
+    "stars": 12641,
+    "forks": 871,
+    "observed": "2026-11-04 05:10 IST"
+   },
+   "unverified": [
+    "cross-platform coverage breadth"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "wquguru/cicada",
+   "category": "Productivity and desktop apps",
+   "url": "https://github.com/wquguru/cicada",
+   "one_liner": "macOS app for live bilingual subtitles, meeting notes and push-to-talk interpretation from system audio, no meeting bot.",
+   "created_or_released": "2026-11-01",
+   "date_type": "repo creation date (11:11 IST; v1.0.0 2026-11-03 13:19 IST)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (3 days old)",
+   "last_activity": "2026-11-03",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "macOS 26+ and Apple silicon only",
+    "Text goes to Google Translate; live notes/voice cloning need a paid Ling (Ant Group) API key",
+    "README Chinese-first (English available)"
+   ],
+   "metrics": {
+    "stars": 478,
+    "forks": 102,
+    "observed": "2026-11-04 05:10 IST"
+   },
+   "unverified": [
+    "translation/notes quality",
+    "privacy claims (code not audited)"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "justrach/nanolight",
+   "category": "Developer tools and CLIs",
+   "url": "https://github.com/justrach/nanolight",
+   "one_liner": "~2 MB native Zig app launcher (Spotlight/Raycast-style) with fuzzy app search, math, web suggestions and Raycast extension support.",
+   "created_or_released": "2026-11-02",
+   "date_type": "repo creation date (08:22 IST; v0.2.5 2026-11-03 22:49 IST)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (2 days old)",
+   "last_activity": "2026-11-03",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Days old, single maintainer",
+    "Sends queries to Google for suggestions",
+    "GitHub description says Mac; README claims Windows/Linux too"
+   ],
+   "metrics": {
+    "stars": 325,
+    "forks": 24,
+    "observed": "2026-11-04 05:10 IST"
+   },
+   "unverified": [
+    "Windows/Linux support maturity",
+    "Raycast extension compatibility"
+   ]
+  }
+ ]
+}

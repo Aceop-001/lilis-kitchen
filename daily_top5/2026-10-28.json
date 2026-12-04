@@ -1,0 +1,122 @@
+{
+  "date": "2026-10-28",
+  "source": "Lili daily Top 5",
+  "picks": [
+    {
+      "rank": 1,
+      "name": "interplains/Zero-Breach-Toolkit",
+      "category": "Security and privacy",
+      "url": "https://github.com/interplains/Zero-Breach-Toolkit",
+      "one_liner": "Offline, read-only checker for traces of known mercenary spyware (Pegasus, Predator, Graphite, Candiru) on Windows/Mac computers, Android phones and iPhone backups.",
+      "created_or_released": "2026-10-25",
+      "date_type": "repo creation date (latest release v0.1.4 on 2026-10-28 IST)",
+      "discovery_case": "new repository",
+      "license": "Apache-2.0",
+      "maintenance_status": "newer/promising (3 days old, 36 commits, tagged releases)",
+      "last_activity": "2026-10-28",
+      "usefulness": 8,
+      "technical_quality": 7,
+      "originality": "Meaningful variation",
+      "limitations": [
+        "Builds on the author's own zero-breach project; overlaps with Amnesty's MVT",
+        "Detection coverage and accuracy not independently verified",
+        "A clean result is not proof of safety (stated by the project)"
+      ],
+      "metrics": {
+        "stars": 502,
+        "forks": 48,
+        "observed": "2026-10-28 05:03 IST"
+      },
+      "unverified": [
+        "detection_accuracy"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "ngxson/esp32-usb-to-airprint",
+      "category": "Hardware and self-hosting",
+      "url": "https://github.com/ngxson/esp32-usb-to-airprint",
+      "one_liner": "ESP32-S3 firmware that turns an old USB-only printer into a wireless AirPrint/Mopria printer and AirScan scanner with a browser web app.",
+      "created_or_released": "2026-10-26",
+      "date_type": "repo creation date",
+      "discovery_case": "new repository",
+      "license": "MIT",
+      "maintenance_status": "newer/promising (2 days old, 14 commits)",
+      "last_activity": "2026-10-27",
+      "usefulness": 8,
+      "technical_quality": 7,
+      "originality": "Original project",
+      "limitations": [
+        "Only some Canon PIXMA series supported; most marked as less-tested",
+        "Each new printer needs a hardware-tested driver",
+        "Very young codebase"
+      ],
+      "metrics": {
+        "stars": 157,
+        "forks": 8,
+        "observed": "2026-10-28 05:03 IST"
+      },
+      "unverified": [
+        "printer_compatibility_beyond_MG2550S"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "heydeer/pngdeer",
+      "category": "Image and media tools",
+      "url": "https://github.com/heydeer/pngdeer",
+      "one_liner": "Rust lossy PNG compressor with no quality slider that searches palettes and dithering and keeps the smallest file that stays perceptually indistinguishable (SSIMULACRA2), on CLI and in-browser WASM.",
+      "created_or_released": "2026-10-25",
+      "date_type": "repo creation date",
+      "discovery_case": "new repository",
+      "license": "MIT",
+      "maintenance_status": "newer/promising (3 days old, 18 commits)",
+      "last_activity": "2026-10-27",
+      "usefulness": 7,
+      "technical_quality": 8,
+      "originality": "Meaningful variation",
+      "limitations": [
+        "'8-12% smaller than TinyPNG' is the author's own 180-image benchmark",
+        "Company-backed (heydeer.ai); long-term commitment unknown",
+        "Exhaustive search may be slower than pngquant"
+      ],
+      "metrics": {
+        "stars": 257,
+        "forks": 22,
+        "observed": "2026-10-28 05:03 IST"
+      },
+      "unverified": [
+        "benchmark_claims"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "hugues31/duckpad",
+      "category": "Data engineering",
+      "url": "https://github.com/hugues31/duckpad",
+      "one_liner": "Self-hostable visual SQL pipeline workspace on DuckDB with cell-level lineage tracing and Git-based branching and merge review.",
+      "created_or_released": "2026-10-25",
+      "date_type": "repo creation date (latest release v0.3.0 on 2026-10-27)",
+      "discovery_case": "new repository",
+      "license": "MIT",
+      "maintenance_status": "active (100+ commits in 3 days, CI, PyPI package, docs site)",
+      "last_activity": "2026-10-28",
+      "usefulness": 7,
+      "technical_quality": 7,
+      "originality": "Meaningful variation",
+      "limitations": [
+        "Days old, single maintainer",
+        "Lineage coverage is partial by design (documented)",
+        "Competes with established dbt/notebook-style tools"
+      ],
+      "metrics": {
+        "stars": 267,
+        "forks": 2,
+        "observed": "2026-10-28 05:03 IST"
+      },
+      "unverified": [
+        "DuckDB_2.0_requirement"
+      ]
+    }
+  ]
+}

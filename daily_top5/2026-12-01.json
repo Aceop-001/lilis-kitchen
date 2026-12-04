@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-01",
+  "source": "Open Source Daily Top 5 (Grok Bot scan): GitHub search API (new/recently pushed repos), Hacker News Show HN (Algolia API), project sites",
+  "picks": [
+    {
+      "rank": 1,
+      "name": "devicedaw/device",
+      "category": "Audio / Creative Tools",
+      "url": "https://github.com/devicedaw/device",
+      "one_liner": "Free cross-platform DAW (Mac/Windows/Linux) with a real-time C++ audio engine and GPU-drawn Rust UI, 44 built-in instruments/effects.",
+      "created_or_released": "2026-11-11",
+      "date_type": "repository created (Show HN launch 2026-11-30, site lists v0.5)",
+      "discovery_case": "genuinely new repository",
+      "license": "AGPL-3.0",
+      "maintenance_status": "active (very young project)",
+      "last_activity": "2026-11-27",
+      "usefulness": 8,
+      "technical_quality": 8,
+      "originality": "original project",
+      "limitations": "Early v0.5; small community (68 stars, 0 forks); no plugin-format (VST/CLAP) support verified; AGPL may deter commercial embedding.",
+      "metrics": {
+        "stars": 68,
+        "forks": 0,
+        "observed": "2026-12-01 05:15 IST"
+      },
+      "unverified": [
+        "audio engine stability/latency",
+        "plugin support"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "oxydizer/rediwm",
+      "category": "Linux Desktop / Wayland",
+      "url": "https://github.com/oxydizer/rediwm",
+      "one_liner": "Single-process Wayland compositor and desktop environment in Zig (OpenGL ES) with its own GUI toolkit and apps.",
+      "created_or_released": "2026-10-03",
+      "date_type": "repository created (Show HN 2026-11-30)",
+      "discovery_case": "genuinely new repository",
+      "license": "Apache-2.0",
+      "maintenance_status": "active",
+      "last_activity": "2026-11-30",
+      "usefulness": 6,
+      "technical_quality": 8,
+      "originality": "original project",
+      "limitations": "Solo-developer project; everything-in-one-process design means one crash takes down the session; app/hardware compatibility unverified; ~300k LOC claim from author post.",
+      "metrics": {
+        "stars": 231,
+        "forks": 13,
+        "observed": "2026-12-01 05:15 IST"
+      },
+      "unverified": [
+        "300k-line count",
+        "daily-driver readiness"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "infino-ai/infino",
+      "category": "Databases / Search",
+      "url": "https://github.com/infino-ai/infino",
+      "one_liner": "Rust search library storing BM25 full-text, vector and SQL indexes inside a single Parquet file.",
+      "created_or_released": "2026-05-19",
+      "date_type": "repository created (Show HN 2026-11-30)",
+      "discovery_case": "older project with exceptional value",
+      "license": "Apache-2.0",
+      "maintenance_status": "active",
+      "last_activity": "2026-11-30",
+      "usefulness": 7,
+      "technical_quality": 7,
+      "originality": "meaningful variation",
+      "limitations": "'~2x faster than Lucene' is the project's own claim; company-backed with small community; alternatives: Tantivy, LanceDB, DuckDB FTS/VSS.",
+      "metrics": {
+        "stars": 172,
+        "forks": 34,
+        "observed": "2026-12-01 05:15 IST"
+      },
+      "unverified": [
+        "performance vs Lucene"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "skorokithakis/symphony",
+      "category": "AI Agents / Developer Tools (self-hosted)",
+      "url": "https://github.com/skorokithakis/symphony",
+      "one_liner": "Self-hosted web UI that runs your coding agent (OpenCode, OMP, pi) on tickets inside a bubblewrap sandbox and replies on the ticket.",
+      "created_or_released": "2026-05-12",
+      "date_type": "repository created (public launch / Show HN 2026-11-30)",
+      "discovery_case": "older project with exceptional value",
+      "license": "AGPL-3.0",
+      "maintenance_status": "active",
+      "last_activity": "2026-11-30",
+      "usefulness": 7,
+      "technical_quality": 7,
+      "originality": "meaningful variation",
+      "limitations": "Needs a separately logged-in coding agent and bubblewrap (Linux); small user base; alternatives: OpenHands, Vibe Kanban-style agent boards.",
+      "metrics": {
+        "stars": 53,
+        "forks": 5,
+        "observed": "2026-12-01 05:15 IST"
+      },
+      "unverified": [
+        "macOS/Windows support"
+      ]
+    }
+  ]
+}

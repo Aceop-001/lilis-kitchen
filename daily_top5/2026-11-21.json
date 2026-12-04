@@ -1,0 +1,124 @@
+{
+ "date": "2026-11-21",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "diggerhq/opencomputer",
+   "category": "AI agents / Dev tools (self-hosted)",
+   "url": "https://github.com/diggerhq/opencomputer",
+   "one_liner": "Self-hostable Devin-style coding agent you task from Slack; it works on its own VM and delivers a pull request.",
+   "created_or_released": "2026-11-09",
+   "date_type": "latest release v0.6.0.50 (repo created 2025-12-09; Show HN 2026-11-20)",
+   "discovery_case": "older project with exceptional value",
+   "license": "Apache-2.0",
+   "maintenance_status": "very active (100+ commits since 2026-11-19, org-maintained)",
+   "last_activity": "2026-11-20",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Slack-centric workflow",
+    "Company also sells a hosted cloud; '3.3x faster than Devin' is a vendor benchmark",
+    "Overlaps OpenHands and similar agents"
+   ],
+   "metrics": {
+    "stars": 720,
+    "forks": 78,
+    "observed": "2026-11-21 05:07 IST"
+   },
+   "unverified": [
+    "3.3x-faster-than-Devin benchmark",
+    "self-host ease at scale"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "Lemxy/WinRust",
+   "category": "Desktop / System utilities",
+   "url": "https://github.com/Lemxy/WinRust",
+   "one_liner": "Native Rust replacements for Windows shell parts: taskbar, file manager, NTFS search, task manager, disk cleaner/map, photo viewer, in one installer with one-click removal.",
+   "created_or_released": "2026-11-17",
+   "date_type": "repo creation date (latest release v0.5.1 on 2026-11-20)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "very active (single maintainer, 5 releases in 4 days)",
+   "last_activity": "2026-11-20",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Exe not code-signed; turns off Windows Search and can replace Explorer, so the author advises trying it in a VM first",
+    "Single maintainer, 4 days old"
+   ],
+   "metrics": {
+    "stars": 733,
+    "forks": 39,
+    "observed": "2026-11-21 05:07 IST"
+   },
+   "unverified": [
+    "performance claims vs stock shell",
+    "stability"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "sybil-solutions/inference-optimisation-skill",
+   "category": "AI / Local LLM tooling (agent skill)",
+   "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+   "one_liner": "Agent skill (SKILL.md + PROMPT.md) that walks an agent through measured, step-by-step tuning of local LLM serving speed: decode, speculative decoding, prefill, KV cache and TTFT.",
+   "created_or_released": "2026-11-16",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "unclear (single commit on 2026-11-16)",
+   "last_activity": "2026-11-16",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "A methodology document, not software",
+    "One commit, no follow-up activity yet",
+    "Speedup results are self-reported"
+   ],
+   "metrics": {
+    "stars": 1326,
+    "forks": 118,
+    "observed": "2026-11-21 05:07 IST"
+   },
+   "unverified": [
+    "reported speedup results"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "iamajmeena/neonclipping",
+   "category": "Media / Video tools (local AI)",
+   "url": "https://github.com/iamajmeena/neonclipping",
+   "one_liner": "Local, account-free engine that turns YouTube/Twitch/Kick videos or MP4s into captioned 9:16 clips with titles and hooks, using a local LLM.",
+   "created_or_released": "2026-11-19",
+   "date_type": "repo creation date (release v1.0.0 same day)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active (35 commits in 2 days)",
+   "last_activity": "2026-11-20",
+   "usefulness": 6,
+   "technical_quality": 6,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Crowded space (OpusClip-style tools; PeakCut appeared the same week)",
+    "2 days old; heavy self-promotion in README",
+    "Downloading third-party videos may breach platform terms"
+   ],
+   "metrics": {
+    "stars": 1239,
+    "forks": 57,
+    "observed": "2026-11-21 05:07 IST"
+   },
+   "unverified": [
+    "~2-minute processing claim",
+    "clip quality"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "date": "2026-11-07",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "firenook-dev/firenook",
+   "category": "Developer tools and local emulators",
+   "url": "https://github.com/firenook-dev/firenook",
+   "one_liner": "Rust drop-in for the Firebase Local Emulator Suite: same firebase.json/SDKs/ports, ~40× faster writes, ~10× less RAM, no Java, data survives restarts.",
+   "created_or_released": "2026-11-05",
+   "date_type": "release date npm-v0.2.1 (03:22 IST); repo created 2026-09-09 11:58 IST; Show HN 2026-11-05",
+   "discovery_case": "older project with exceptional value (newly relevant via Show HN + 0.2.1)",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (pushed 2026-11-07; docs site; conformance benchmarks; MCP for agents)",
+   "last_activity": "2026-11-07",
+   "usefulness": 9,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "Does not emulate Realtime Database, Hosting, App Hosting, or Data Connect",
+    "Still young public release line (0.2.x); commit lockfile and upgrade deliberately",
+    "Needs Node 22/24/26; not Alpine/musl"
+   ],
+   "metrics": {
+    "stars": 75,
+    "forks": 4,
+    "observed": "2026-11-07 05:11 IST"
+   },
+   "unverified": [
+    "exact 40× write / 10× memory claims vs official emulator on arbitrary workloads (project publishes its own two-hour benchmark)"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "Sandflow-ai/sand3d",
+   "category": "3D / CAD tooling for LLMs",
+   "url": "https://github.com/Sandflow-ai/sand3d",
+   "one_liner": "Python 3D modeling library over Blender bpy, designed so LLMs write short named programs (2–6× fewer tokens than raw bpy/CadQuery).",
+   "created_or_released": "2026-11-03",
+   "date_type": "creation date (13:53 IST); latest release v1.6.3 on 2026-11-06 16:34 IST",
+   "discovery_case": "genuinely new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (CI tests badge; rapid 1.6.x releases through 2026-11-06)",
+   "last_activity": "2026-11-06",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Requires Blender bpy 4.5 or 5.2 and Python 3.11/3.13",
+    "Company-backed Sandflow; cloud/explorer extras are separate from the core library",
+    "Token-savings figures come from the project's own published measurements"
+   ],
+   "metrics": {
+    "stars": 778,
+    "forks": 91,
+    "observed": "2026-11-07 05:11 IST"
+   },
+   "unverified": [
+    "claimed 2–6× token reduction vs Blender Python/CadQuery/FeatureScript on all part classes"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "JosssphZhou/poki",
+   "category": "AI agents and mobile automation",
+   "url": "https://github.com/JosssphZhou/poki",
+   "one_liner": "Local MCP server so AI agents can operate a real iPhone — no jailbreak, no extra hardware.",
+   "created_or_released": "2026-11-05",
+   "date_type": "creation date (20:34 IST); latest release v0.1.1 on 2026-11-06 12:42 IST",
+   "discovery_case": "genuinely new repository",
+   "license": "AGPL-3.0",
+   "maintenance_status": "active early (v0.1.0→v0.1.1; commits through 2026-11-07)",
+   "last_activity": "2026-11-07",
+   "usefulness": 8,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "macOS + iOS only; requires pairing a physical iPhone",
+    "Very new (days old); agent reliability depends on host LLM/MCP client",
+    "AGPL-3.0 may constrain proprietary redistribution"
+   ],
+   "metrics": {
+    "stars": 408,
+    "forks": 83,
+    "observed": "2026-11-07 05:11 IST"
+   },
+   "unverified": [
+    "breadth of apps/actions the agent can drive reliably without jailbreak",
+    "stability of the local MCP bridge under long sessions"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "livliv-dev/player",
+   "category": "Web graphics and avatars",
+   "url": "https://github.com/livliv-dev/player",
+   "one_liner": "Lightweight WebGL2 2.5D character player (~30 KB core) with lip sync and webcam face tracking; LivLiv, VRM, and PNGTuber via one API.",
+   "created_or_released": "2026-11-04",
+   "date_type": "creation date (08:58 IST); latest release v0.3.0 on 2026-11-06 13:09 IST",
+   "discovery_case": "genuinely new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (v0.2→v0.3 releases on 2026-11-06; demo site)",
+   "last_activity": "2026-11-06",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Face tracking pulls MediaPipe only when needed; still a browser/webcam dependency",
+    "Character ecosystem partly tied to livliv.ai featured set",
+    "Not a full 3D game engine — focused on overlay/avatar playback"
+   ],
+   "metrics": {
+    "stars": 950,
+    "forks": 100,
+    "observed": "2026-11-07 05:11 IST"
+   },
+   "unverified": [
+    "claimed ~30 KB gzipped core size across all builds"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "sqlpxc/airhand",
+   "category": "Remote desktop and networking",
+   "url": "https://github.com/sqlpxc/airhand",
+   "one_liner": "Single Rust+Tauri remote-desktop app (host + controller) over QUIC with hardware AV1/HEVC/H.264, web console via Docker, TLS pinning.",
+   "created_or_released": "2026-10-31",
+   "date_type": "creation date (19:03 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "active development stated; last push 2026-11-02 (protocol still changing across versions)",
+   "last_activity": "2026-11-02",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "No tagged GitHub releases observed at scan time — build from matching client/server versions",
+    "Linux host limited to X11; protocol churn between versions",
+    "Crowded remote-desktop space (RustDesk/Parsec/etc.); needs relay UDP 4433"
+   ],
+   "metrics": {
+    "stars": 626,
+    "forks": 103,
+    "observed": "2026-11-07 05:11 IST"
+   },
+   "unverified": [
+    "latency/bandwidth claims vs peers on the same network",
+    "security audit status of certificate pinning and relay path"
+   ]
+  }
+ ],
+ "sources_checked": [
+  "GitHub gh search (created:>2026-10-30 / >2026-11-03/04/05, language Rust/Go, topic filters)",
+  "GitHub gh api verification for finalists (canonical URL, created_at, pushed_at, license, stars/forks, README/releases)",
+  "Hacker News Algolia Show HN API (created_at_i>2026-11-04, points>15)",
+  "WebSearch (Show HN / open-source Nov 2026; Firenook; CloneGuard/TubeHaus/Codemap)",
+  "bestofshowhn.com/2026/11 (GitHub URLs extracted)",
+  "Reddit r/opensource JSON attempted",
+  "X MCP availability inspected (search tools present; not queried — time budget)"
+ ],
+ "sources_failed": [
+  "Reddit www.reddit.com JSON — HTTP 403 Blocked",
+  "pullpush.io Reddit mirror — HTTP 526",
+  "X/Twitter creator posts — skipped (time budget; free x MCP not exercised)"
+ ]
+}

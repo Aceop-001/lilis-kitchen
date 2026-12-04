@@ -1,0 +1,99 @@
+{
+ "date": "2026-11-26",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "erkamyaman/rea-games",
+   "category": "Reverse engineering and game dev tools",
+   "url": "https://github.com/erkamyaman/rea-games",
+   "one_liner": "Toolkit/agent workflow to reverse-engineer a game, rebuild it in another engine (web, Rust, Godot) and prove the rebuild matches the original frame-by-frame via deterministic state/draw-call comparison.",
+   "created_or_released": "2026-11-25",
+   "date_type": "repo creation date (v1.0.0 2026-11-25 13:23 IST; v1.1.0 2026-11-25 21:23 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (1 day old, 75 commits, 9 commit authors, 2 releases, Renovate, project site)",
+   "last_activity": "2026-11-25",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Demos are small games (2048, Chrome Dino, Canvas Bird); scaling to large games unproven",
+    "1 day old, API may churn",
+    "33 open issues already",
+    "Same author's rust-anything uses similar pattern"
+   ],
+   "metrics": {
+    "stars": 187,
+    "forks": 31,
+    "observed": "2026-11-26 05:03 IST"
+   },
+   "unverified": [
+    "engines beyond web/Rust/Godot",
+    "performance on non-trivial games"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "EL4CTEO/shrink-anything",
+   "category": "Developer tools and CLIs",
+   "url": "https://github.com/EL4CTEO/shrink-anything",
+   "one_liner": "Rust CLI (also npm, Claude Code plugin and MCP server) that deletes dead functions, files, dependencies and assets across 19 languages, re-running your own tests after every cut and reverting anything that breaks.",
+   "created_or_released": "2026-11-23",
+   "date_type": "repo creation date (v0.1.0 2026-11-24 01:44 IST; v0.1.1 2026-11-25 21:38 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (3 days old, CI, 2 releases, published on crates.io/npm)",
+   "last_activity": "2026-11-25",
+   "usefulness": 8,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Only 4 commits visible (history likely squashed), single author",
+    "Safety depends entirely on test-suite coverage",
+    "Overlaps knip/vulture/cargo-udeps style tools",
+    "'46% fewer tokens' is the author's own demo claim"
+   ],
+   "metrics": {
+    "stars": 278,
+    "forks": 17,
+    "observed": "2026-11-26 05:03 IST"
+   },
+   "unverified": [
+    "19-language support quality",
+    "token-reduction claim"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "chanke17/KuroCat",
+   "category": "Desktop, mobile, and hardware hacks",
+   "url": "https://github.com/chanke17/KuroCat",
+   "one_liner": "Native (Swift / C++17, ~800 KB binary) cross-platform desktop cat pet and OBS overlay that reacts to keyboard and mouse input, with a skin workshop and an MCP server; Bongo Cat alternative.",
+   "created_or_released": "2026-11-23",
+   "date_type": "repo creation date (v1.4.7 released 2026-11-25 22:17 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "active (100+ commits, 10 contributors, many releases in 3 days, signed builds via SignPath)",
+   "last_activity": "2026-11-25",
+   "usefulness": 5,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Fun/streamer utility rather than productivity tool",
+    "Primary README in Chinese (English README available)",
+    "Skin workshop is a hosted service",
+    "Global keyboard/mouse hooks need trust review"
+   ],
+   "metrics": {
+    "stars": 531,
+    "forks": 53,
+    "observed": "2026-11-26 05:03 IST"
+   },
+   "unverified": [
+    "resource usage claims",
+    "Linux/UOS build quality"
+   ]
+  }
+ ]
+}

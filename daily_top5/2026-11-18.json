@@ -1,0 +1,125 @@
+{
+ "date": "2026-11-18",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "erkamyaman/rust-anything",
+   "category": "Developer tools / code migration",
+   "url": "https://github.com/erkamyaman/rust-anything",
+   "one_liner": "Agent-driven incremental rewrite of CLIs, servers and libraries into Rust, piece by piece, checked against the original's recorded behavior at every step.",
+   "created_or_released": "2026-11-16",
+   "date_type": "repo creation date (2026-11-16 17:40 IST); latest release v1.3.0 on 2026-11-18 03:39 IST",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active (pushed 2026-11-18 03:48 IST; 100+ commits in 2 days)",
+   "last_activity": "2026-11-18",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "~2 days old; 2 contributors",
+    "Relies on coding agents; rewrite quality depends on behavior-recording coverage",
+    "Alternatives: c2rust, manual strangler-fig migration"
+   ],
+   "metrics": {
+    "stars": 1211,
+    "forks": 78,
+    "observed": "2026-11-18 05:09 IST"
+   },
+   "unverified": [
+    "claimed 6-language / 4-agent support not tested"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "n4ze3m/tiny-voca",
+   "category": "AI / speech (TTS)",
+   "url": "https://github.com/n4ze3m/tiny-voca",
+   "one_liner": "4.5M-parameter two-voice English TTS model trained from scratch, running on CPU or in-browser via ONNX, with code, weights, recipe and dataset released.",
+   "created_or_released": "2026-11-14",
+   "date_type": "repo creation date (2026-11-14 21:32 IST)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (pushed 2026-11-17 21:04 IST)",
+   "last_activity": "2026-11-17",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "English only, two voices",
+    "Quality likely below larger models (Kokoro, Piper)",
+    "20 commits, single main author"
+   ],
+   "metrics": {
+    "stars": 694,
+    "forks": 87,
+    "observed": "2026-11-18 05:09 IST"
+   },
+   "unverified": [
+    "~70x real-time CPU speed claim",
+    "license of HF weights/dataset not checked"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "RunanywhereAI/trnrt",
+   "category": "AI infrastructure / LLM inference",
+   "url": "https://github.com/RunanywhereAI/trnrt",
+   "one_liner": "Open LLM inference engine for AWS Trainium with NKI megakernels, long context and an OpenAI-compatible API.",
+   "created_or_released": "2026-10-30",
+   "date_type": "repo creation date (2026-10-31 00:00 IST); Show HN 40 pts on 2026-11-17/18",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (pushed 2026-11-11 15:34 IST)",
+   "last_activity": "2026-11-11",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Niche: needs AWS Trainium2 hardware",
+    "Company-backed (RunAnywhere)",
+    "Alternatives: AWS Neuron vLLM / NxD Inference"
+   ],
+   "metrics": {
+    "stars": 1610,
+    "forks": 20,
+    "observed": "2026-11-18 05:09 IST",
+    "hn_points": 40
+   },
+   "unverified": [
+    "1M-token context and benchmark claims"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "aryamandarda/tamserve",
+   "category": "Computer vision / self-hosted serving",
+   "url": "https://github.com/aryamandarda/tamserve",
+   "one_liner": "Real-time multi-camera object tracking server using SAM3, SAM 2 and EdgeTAM, with one model per GPU serving every camera.",
+   "created_or_released": "2026-11-11",
+   "date_type": "repo creation date (2026-11-11 13:55 IST); Show HN 36 pts",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (pushed 2026-11-17 02:19 IST)",
+   "last_activity": "2026-11-17",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Small project (85 stars), single author",
+    "Requires GPU",
+    "Model weights carry their own licenses"
+   ],
+   "metrics": {
+    "stars": 85,
+    "forks": 6,
+    "observed": "2026-11-18 05:09 IST",
+    "hn_points": 36
+   },
+   "unverified": [
+    "throughput vs. alternatives claim"
+   ]
+  }
+ ]
+}
