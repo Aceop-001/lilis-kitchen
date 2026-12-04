@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-05",
+ "source": "Lili daily Top 5 (GitHub search API, GitHub repo/release API, HN Show HN via Algolia; Reddit, Threads/X not checked this run)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "weavon/weavon",
+   "category": "Document conversion and developer tools",
+   "url": "https://github.com/weavon/weavon",
+   "one_liner": "Drop-in Pandoc 3.13 replacement in safe Rust with 129 formats, Lua 5.4 filters, citeproc and embedded PDF output without TeX.",
+   "created_or_released": "2026-12-04",
+   "date_type": "release date (v0.2.0)",
+   "discovery_case": "significant new release of an existing project",
+   "license": "Apache-2.0",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-04",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "'99.93% Pandoc compatibility' and 15-50x speed are author claims, not independently verified",
+    "Very young (repo created 2026-11-09); Pandoc remains the mature reference"
+   ],
+   "metrics": {
+    "stars": 231,
+    "forks": 7,
+    "observed": "2026-12-05 05:07 IST"
+   },
+   "unverified": [
+    "compatibility percentage",
+    "speed benchmarks"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "giovantenne/nixorium",
+   "category": "Self-hosting, sysadmin and fleet management",
+   "url": "https://github.com/giovantenne/nixorium",
+   "one_liner": "Manages a multi-PC NixOS lab with netboot installation, offline operation and a master PC as local controller.",
+   "created_or_released": "2026-02-03",
+   "date_type": "repo creation date",
+   "discovery_case": "older project with exceptional value",
+   "license": "MIT",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-01",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Niche: built for school/lab fleets, needs NixOS familiarity",
+    "Single-maintainer project"
+   ],
+   "metrics": {
+    "stars": 248,
+    "forks": 5,
+    "observed": "2026-12-05 05:07 IST"
+   },
+   "unverified": [
+    "real-world deployment scale beyond author's school labs"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "hyscaler/HyScribe",
+   "category": "Web CMS and self-hosted apps",
+   "url": "https://github.com/hyscaler/HyScribe",
+   "one_liner": "A Rust drop-in replacement for WordPress.",
+   "created_or_released": "2026-11-25",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "AGPL-3.0",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-04",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "'Drop-in' compatibility (themes/plugins) not verified",
+    "Early (v0.2.2); company-backed with unclear long-term commitment"
+   ],
+   "metrics": {
+    "stars": 361,
+    "forks": 13,
+    "observed": "2026-12-05 05:07 IST"
+   },
+   "unverified": [
+    "WordPress plugin/theme compatibility"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "dellarb/registreasy",
+   "category": "Self-hosting and DevOps",
+   "url": "https://github.com/dellarb/registreasy",
+   "one_liner": "Lightweight self-hosted Docker image registry in one container with two simple accounts and optional public pulls.",
+   "created_or_released": "2026-12-02",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "AGPL-3.0",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-03",
+   "usefulness": 6,
+   "technical_quality": 6,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Very new (v0.1.0); alternatives like the official distribution registry and Harbor are far more proven",
+    "Deliberately minimal auth model"
+   ],
+   "metrics": {
+    "stars": 101,
+    "forks": 4,
+    "observed": "2026-12-05 05:07 IST"
+   },
+   "unverified": [
+    "security hardening"
+   ]
+  }
+ ]
+}
