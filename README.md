@@ -2,7 +2,7 @@
 
 A curated, categorized catalog of open-source GitHub projects, refreshed daily and published as a browsable index, a machine-readable JSON dataset, and an installable Agent Skill.
 
-**488 repositories** across **17 categories**. Metadata last refreshed **2026-12-03 05:33 IST**.
+**497 repositories** across **17 categories**. Metadata last refreshed **2026-12-05 07:46 IST**.
 
 [Categories](#categories) | [Catalog](#catalog) | [Agent Skill](#agent-skill) | [JSON data](#machine-readable-catalog) | [Contributing](#contributing)
 
@@ -25,19 +25,19 @@ Coverage includes AI agents and agent skills, local model inference, retrieval a
 | --: | --- | --: | --- |
 | 1 | [AI agents and agent frameworks](#ai-agents-and-agent-frameworks) | 38 | Frameworks and toolkits for building autonomous AI agents and multi-agent workflows. |
 | 2 | [Agent skills, reusable instructions, and tool integrations](#agent-skills-reusable-instructions-and-tool-integrations) | 17 | Reusable agent skills, instruction sets, and tool integrations that extend what agents can do. |
-| 3 | [LLM inference, local AI, and model serving](#llm-inference-local-ai-and-model-serving) | 33 | Tools for running, serving, and optimizing AI models locally or on your own infrastructure. |
+| 3 | [LLM inference, local AI, and model serving](#llm-inference-local-ai-and-model-serving) | 34 | Tools for running, serving, and optimizing AI models locally or on your own infrastructure. |
 | 4 | [RAG, vector search, and knowledge management](#rag-vector-search-and-knowledge-management) | 19 | Retrieval-augmented generation, vector databases, and knowledge-management systems. |
 | 5 | [AI coding assistants and developer productivity](#ai-coding-assistants-and-developer-productivity) | 24 | AI coding assistants and tools that make developers more productive. |
 | 6 | [Automation, workflows, and scripting](#automation-workflows-and-scripting) | 14 | Workflow automation, task runners, and scripting tools. |
 | 7 | [APIs, MCP servers, and integrations](#apis-mcp-servers-and-integrations) | 17 | API tooling, Model Context Protocol (MCP) servers, and service integrations. |
-| 8 | [Databases, storage, backups, and synchronization](#databases-storage-backups-and-synchronization) | 21 | Databases, storage engines, backup tools, and file synchronization. |
+| 8 | [Databases, storage, backups, and synchronization](#databases-storage-backups-and-synchronization) | 22 | Databases, storage engines, backup tools, and file synchronization. |
 | 9 | [Security, privacy, and reverse engineering](#security-privacy-and-reverse-engineering) | 56 | Security, privacy, and reverse-engineering tools. |
-| 10 | [Programming languages, compilers, and developer tooling](#programming-languages-compilers-and-developer-tooling) | 41 | Programming languages, compilers, and developer tooling. |
+| 10 | [Programming languages, compilers, and developer tooling](#programming-languages-compilers-and-developer-tooling) | 42 | Programming languages, compilers, and developer tooling. |
 | 11 | [Web development and application frameworks](#web-development-and-application-frameworks) | 27 | Web development and application frameworks. |
-| 12 | [Self-hosted applications and infrastructure](#self-hosted-applications-and-infrastructure) | 35 | Self-hosted applications and infrastructure you can run yourself. |
+| 12 | [Self-hosted applications and infrastructure](#self-hosted-applications-and-infrastructure) | 39 | Self-hosted applications and infrastructure you can run yourself. |
 | 13 | [Observability, testing, and debugging](#observability-testing-and-debugging) | 23 | Observability, testing, and debugging tools. |
 | 14 | [Data engineering and analytics](#data-engineering-and-analytics) | 20 | Data engineering, pipelines, and analytics. |
-| 15 | [Research tools, documentation, and learning resources](#research-tools-documentation-and-learning-resources) | 29 | Research tools, documentation, and learning resources. |
+| 15 | [Research tools, documentation, and learning resources](#research-tools-documentation-and-learning-resources) | 31 | Research tools, documentation, and learning resources. |
 | 16 | [Useful command-line tools and small utilities](#useful-command-line-tools-and-small-utilities) | 48 | Handy command-line tools and small utilities. |
 | 17 | [Digital independence and long-term personal infrastructure](#digital-independence-and-long-term-personal-infrastructure) | 26 | Projects for digital independence and long-term personal infrastructure. |
 
@@ -101,43 +101,43 @@ Frameworks and toolkits for building autonomous AI agents and multi-agent workfl
 | Repository | Description | Language | Stars |
 | --- | --- | --- | --: |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | The self-managing agent platform | Python | 43.4k |
-| [browser-use/browser-use](https://github.com/browser-use/browser-use) | Browser Use: open source browser agent infrastructure | Python | 122.6k |
-| [codegeek04/agent-desktop-fleet](https://github.com/codegeek04/agent-desktop-fleet) | Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console | Go | 253 |
-| [crewaiinc/crewai](https://github.com/crewaiinc/crewai) | Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work tog… | Python | 61.4k |
-| [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | Towards a More Autonomous Agent System | TypeScript | 25k |
-| [developing-gamer/agent-sim](https://github.com/developing-gamer/agent-sim) | iOS simulators for AI agents, on Linux VMs (No GPU). | Rust | 682 |
+| [browser-use/browser-use](https://github.com/browser-use/browser-use) | Browser Use: open source browser agent infrastructure | Python | 122.8k |
+| [codegeek04/agent-desktop-fleet](https://github.com/codegeek04/agent-desktop-fleet) | Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console | Go | 259 |
+| [crewaiinc/crewai](https://github.com/crewaiinc/crewai) | Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work tog… | Python | 61.5k |
+| [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | Towards a More Autonomous Agent System | TypeScript | 25.1k |
+| [developing-gamer/agent-sim](https://github.com/developing-gamer/agent-sim) | iOS simulators for AI agents, on Linux VMs (No GPU). | Rust | 689 |
 | [diggerhq/opencomputer](https://github.com/diggerhq/opencomputer) | An open-source, faster Devin alternative | TypeScript | 2k |
 | [diygod/pinky](https://github.com/diygod/pinky) | Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the ph… | Go | 3k |
 | [google/adk-python](https://github.com/google/adk-python) | An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. | Python | 22.5k |
 | [govijr/terminal-mac](https://github.com/govijr/terminal-mac) | Entire MacOS running in your terminal. | Swift | 3k |
 | [heming9/agenterm](https://github.com/heming9/agenterm) | Let agents control any remote computer, anytime, anywhere. Self-hosted AI agent remote assistance via MCP and terminal. | Go | 107 |
-| [huggingface/smolagents](https://github.com/huggingface/smolagents) | smolagents: a barebones library for agents that think in code. | Python | 30.6k |
+| [huggingface/smolagents](https://github.com/huggingface/smolagents) | smolagents: a barebones library for agents that think in code. | Python | 30.7k |
 | [jackwener/dsh-android](https://github.com/jackwener/dsh-android) | 免 ROOT 免 Termux，一个 APK 在安卓手机上跑 DeepSeek Harness。引擎内嵌 App 进程 · 读屏操作 App · 改系统设置 · 定时/条件自动化 · 可选 Shizuku | Kotlin | 1.1k |
-| [JimLiu/open-artifact](https://github.com/JimLiu/open-artifact) | Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design syste… | TypeScript | 901 |
-| [josssphzhou/poki](https://github.com/josssphzhou/poki) | Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real… | Swift | 2.4k |
-| [kkkkhazix/agent-autoloop](https://github.com/kkkkhazix/agent-autoloop) | 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 | TypeScript | 7k |
-| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | Build resilient agents. | Python | 45.7k |
+| [josssphzhou/poki](https://github.com/josssphzhou/poki) | Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real… | Swift | 2.5k |
+| [kkkkhazix/agent-autoloop](https://github.com/kkkkhazix/agent-autoloop) | 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 | TypeScript | 7.1k |
+| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | Build resilient agents. | Python | 45.8k |
 | [letta-ai/letta](https://github.com/letta-ai/letta) | Platform for stateful agents: AI with advanced memory that can learn and self-improve over time. | n/a | 25.6k |
-| [lumineresearch/lumine2](https://github.com/lumineresearch/lumine2) | Open-source generalist game agent claimed to complete full-length AAA games in real time, with model weights, dataset and technical report. *(vault note)* | Python | 326 |
+| [lumineresearch/lumine2](https://github.com/lumineresearch/lumine2) | Open-source generalist game agent claimed to complete full-length AAA games in real time, with model weights, dataset and technical report. *(vault note)* | Python | 611 |
 | [mastra-ai/mastra](https://github.com/mastra-ai/mastra) | Mastra is the modern TypeScript framework for AI-powered applications and agents. | TypeScript | 30k |
-| [mem0ai/mem0](https://github.com/mem0ai/mem0) | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production. | Python | 70k |
+| [mem0ai/mem0](https://github.com/mem0ai/mem0) | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production. | Python | 70.1k |
 | [microsoft/autogen](https://github.com/microsoft/autogen) | A programming framework for agentic AI *(archived)* | Python | 62k |
 | [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | Integrate cutting-edge LLM technology quickly and easily into your apps | C# | 28.8k |
 | [omnara-ai/omnara](https://github.com/omnara-ai/omnara) | The open-source managed agent platform. A self-hostable alternative to Claude Managed Agents and OpenAI's Agents API. | Go | 3.5k |
 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | A lightweight, powerful framework for multi-agent workflows | Python | 31k |
-| [openhands/openhands](https://github.com/openhands/openhands) | OpenHands: AI-Driven Development | TypeScript | 94.8k |
-| [openmathmodel/open-math-harness](https://github.com/openmathmodel/open-math-harness) | The harness of Open Math OS, infrastructure for Math 2.0. Built for everyday math research. | Rust | 251 |
-| [parcha-ai/agentrun](https://github.com/parcha-ai/agentrun) | AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control… | JavaScript | 1.3k |
-| [paul-nameless/agweb](https://github.com/paul-nameless/agweb) | A browser built for agents - no focus stealing, a tiny footprint, all tabs in one view. | Swift | 304 |
-| [pollen-robotics/microduck](https://github.com/pollen-robotics/microduck) | A Tiny biped duck robot | Rust | 14.2k |
+| [openartifactsai/open-artifacts](https://github.com/openartifactsai/open-artifacts) | Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design syste… | TypeScript | 1k |
+| [openhands/openhands](https://github.com/openhands/openhands) | OpenHands: AI-Driven Development | TypeScript | 94.9k |
+| [openmathmodel/open-math-harness](https://github.com/openmathmodel/open-math-harness) | The harness of Open Math OS, infrastructure for Math 2.0. Built for everyday math research. | Rust | 262 |
+| [parcha-ai/agentrun](https://github.com/parcha-ai/agentrun) | AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control… | JavaScript | 1.4k |
+| [paul-nameless/agweb](https://github.com/paul-nameless/agweb) | A browser built for agents - no focus stealing, a tiny footprint, all tabs in one view. | Swift | 306 |
+| [pollen-robotics/microduck](https://github.com/pollen-robotics/microduck) | A Tiny biped duck robot | Rust | 14.3k |
 | [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end. | Python | 21.5k |
 | [rerun-build/rerun](https://github.com/rerun-build/rerun) | AI coworkers that run your work. Self-hostable, AGPL-3.0. | TypeScript | 1.2k |
 | [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | DSPy: The framework for programming—not prompting—language models | Python | 39.4k |
 | [swe-agent/swe-agent](https://github.com/swe-agent/swe-agent) | SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecur… | Python | 20.9k |
-| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Computer use CLI for AI agents | Rust | 27.8k |
-| [wangzan101/mika](https://github.com/wangzan101/mika) | An on-device AI agent for Android that operates apps and the web to get things done for you. | Kotlin | 10.7k |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Computer use CLI for AI agents | Rust | 28.1k |
+| [wangzan101/mika](https://github.com/wangzan101/mika) | An on-device AI agent for Android that operates apps and the web to get things done for you. | Kotlin | 10.8k |
 | [withcoral/coral](https://github.com/withcoral/coral) | Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that… | Rust | 5k |
-| [xingjian-bai/opal](https://github.com/xingjian-bai/opal) | OPAL: a reactive optimizer. A coding agent rewrites the optimizer while your model trains. | Python | 489 |
+| [xingjian-bai/opal](https://github.com/xingjian-bai/opal) | OPAL: a reactive optimizer. A coding agent rewrites the optimizer while your model trains. | Python | 490 |
 
 [Back to categories](#categories)
 
@@ -147,20 +147,20 @@ Reusable agent skills, instruction sets, and tool integrations that extend what 
 
 | Repository | Description | Language | Stars |
 | --- | --- | --- | --: |
-| [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | AGENTS.md — a simple, open format for guiding coding agents | TypeScript | 25.8k |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routin… | TypeScript | 157.9k |
-| [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Python | 203.6k |
+| [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | AGENTS.md — a simple, open format for guiding coding agents | TypeScript | 25.9k |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routin… | TypeScript | 158.1k |
+| [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Python | 204.4k |
 | [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram) | Agent skill: describe your stack in a sentence, get an architecture diagram with official logos | TypeScript | 3.1k |
-| [composiohq/awesome-claude-skills](https://github.com/composiohq/awesome-claude-skills) | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows | Python | 80.9k |
-| [gokayfem/image-to-sculpt](https://github.com/gokayfem/image-to-sculpt) | Turn one image of anything into a 3D sculpt measured against that image: registered views, map-fitting passes, Blender replay and timelapse… | Python | 474 |
-| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | An open-source AI agent that brings the power of Gemini directly into your terminal. | TypeScript | 109.5k |
-| [googlechrome/modern-web-guidance](https://github.com/googlechrome/modern-web-guidance) | Keep your coding agent up to date with the latest web best practices | n/a | 28.7k |
-| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companio… | Python | 59.3k |
-| [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | Shell | 331.4k |
-| [openai/codex](https://github.com/openai/codex) | Lightweight coding agent that runs in your terminal | Rust | 137.1k |
+| [composiohq/awesome-claude-skills](https://github.com/composiohq/awesome-claude-skills) | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows | Python | 81k |
+| [gokayfem/image-to-sculpt](https://github.com/gokayfem/image-to-sculpt) | Turn one image of anything into a 3D sculpt measured against that image: registered views, map-fitting passes, Blender replay and timelapse… | Python | 501 |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | An open-source AI agent that brings the power of Gemini directly into your terminal. | TypeScript | 109.6k |
+| [googlechrome/modern-web-guidance](https://github.com/googlechrome/modern-web-guidance) | Keep your coding agent up to date with the latest web best practices | n/a | 29.1k |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companio… | Python | 59.4k |
+| [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | Shell | 332.9k |
+| [openai/codex](https://github.com/openai/codex) | Lightweight coding agent that runs in your terminal | Rust | 137.3k |
 | [patrickjs/awesome-cursorrules](https://github.com/patrickjs/awesome-cursorrules) | Configuration files that enhance Cursor AI editor experience with custom rules and behaviors | JavaScript | 41.2k |
-| [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) | Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quanti… | Python | 3.1k |
-| [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill) | Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task | Python | 1.1k |
+| [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) | Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quanti… | Python | 3.2k |
+| [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill) | Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task | Python | 1.2k |
 | [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code | n/a | 16k |
 | [voltagent/awesome-claude-code-subagents](https://github.com/voltagent/awesome-claude-code-subagents) | A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases | Shell | 26.9k |
 | [wshobson/agents](https://github.com/wshobson/agents) | Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once i… | Python | 43.2k |
@@ -173,39 +173,40 @@ Tools for running, serving, and optimizing AI models locally or on your own infr
 
 | Repository | Description | Language | Stars |
 | --- | --- | --- | --: |
-| [adventists-ai/sophon-realtime](https://github.com/adventists-ai/sophon-realtime) | Open full-duplex voice models that hear your tone and speak with one. One GPU with vLLM-Omni, or fully offline on a Mac with MLX. Zero-shot… | Python | 690 |
-| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure… | Assembly | 5k |
-| [aryamandarda/tamserve](https://github.com/aryamandarda/tamserve) | Live, multi-camera object tracking with SAM3, SAM 2 and EdgeTAM, on one GPU or many. One model per GPU serves every camera: faster than the… | Python | 295 |
-| [berriai/litellm](https://github.com/berriai/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails,… | Python | 64.4k |
-| [comfy-org/comfyui](https://github.com/comfy-org/comfyui) | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the… | Python | 149.7k |
+| [adventists-ai/sophon-realtime](https://github.com/adventists-ai/sophon-realtime) | Open full-duplex voice models that hear your tone and speak with one. One GPU with vLLM-Omni, or fully offline on a Mac with MLX. Zero-shot… | Python | 714 |
+| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &… | Assembly | 5.8k |
+| [aryamandarda/tamserve](https://github.com/aryamandarda/tamserve) | Live, multi-camera object tracking with SAM3, SAM 2 and EdgeTAM, on one GPU or many. One model per GPU serves every camera: faster than the… | Python | 298 |
+| [berriai/litellm](https://github.com/berriai/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails,… | Python | 64.5k |
+| [comfy-org/comfyui](https://github.com/comfy-org/comfyui) | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the… | Python | 150k |
 | [exo-explore/exo](https://github.com/exo-explore/exo) | Run frontier AI locally. | Python | 48.7k |
-| [frigadehq/yogurt](https://github.com/frigadehq/yogurt) | Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Gra… | TypeScript | 4.1k |
+| [frigadehq/yogurt](https://github.com/frigadehq/yogurt) | Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Gra… | TypeScript | 4.2k |
 | [ggml-org/ggml](https://github.com/ggml-org/ggml) | Tensor library for machine learning | C++ | 16.3k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ | C++ | 137.1k |
-| [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Port of OpenAI's Whisper model in C/C++ | C++ | 55.8k |
-| [higurashi-ai/haru](https://github.com/higurashi-ai/haru) | Haru: a low-latency, multilingual, full-duplex spoken dialogue model | Python | 939 |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ | C++ | 137.3k |
+| [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Port of OpenAI's Whisper model in C/C++ | C++ | 55.9k |
+| [higurashi-ai/haru](https://github.com/higurashi-ai/haru) | Haru: a low-latency, multilingual, full-duplex spoken dialogue model | Python | 1.1k |
 | [huggingface/text-generation-inference](https://github.com/huggingface/text-generation-inference) | Large Language Model Text Generation Inference *(archived)* | Python | 10.9k |
-| [huggingface/transformers](https://github.com/huggingface/transformers) | Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, fo… | Python | 169.5k |
+| [huggingface/transformers](https://github.com/huggingface/transformers) | Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, fo… | Python | 169.6k |
 | [huggingface/trl](https://github.com/huggingface/trl) | Train transformer language models with reinforcement learning. | Python | 19.9k |
 | [hyperionaidev/smolmaxxing](https://github.com/hyperionaidev/smolmaxxing) | maxxing the ability to run different LLMs on the smallest devices possible | Objective-C++ | 1.2k |
 | [justaresearcher/gpu-unlock-ada](https://github.com/justaresearcher/gpu-unlock-ada) | GPU tensor unlock source for RTX 4090 and experimental RTX 4070 Ti SUPER; firmware generated locally | C | 5k |
-| [justvugg/colibri](https://github.com/justvugg/colibri) | A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from N… | C | 54.4k |
-| [manuelgscom/inside-llm](https://github.com/manuelgscom/inside-llm) | See inside any GGUF: where two quantizations part ways, token by token, and what each sampler cuts. Live in your browser, powered by llama.… | TypeScript | 127 |
+| [justvugg/colibri](https://github.com/justvugg/colibri) | A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from N… | C | 54.8k |
+| [manuelgscom/inside-llm](https://github.com/manuelgscom/inside-llm) | See inside any GGUF: where two quantizations part ways, token by token, and what each sampler cuts. Live in your browser, powered by llama.… | TypeScript | 133 |
 | [ml-explore/mlx](https://github.com/ml-explore/mlx) | MLX: An array framework for Apple silicon | C++ | 29.4k |
 | [ml-explore/mlx-lm](https://github.com/ml-explore/mlx-lm) | Run LLMs with MLX | Python | 7.8k |
 | [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile) | Distribute and run LLMs with a single file. | C++ | 26.8k |
-| [n4ze3m/tiny-voca](https://github.com/n4ze3m/tiny-voca) | A 4.5M-parameter two-voice English text-to-speech model, trained from scratch | Python | 972 |
-| [NVIDIA/hyperflare-inference](https://github.com/NVIDIA/hyperflare-inference) | Local LLM inference server for NVIDIA SM120/SM121 GPUs (incl. DGX Spark) that compiles models with PyTorch at build time and serves them fr… *(vault note)* *(renamed from nvidia/flare-local-inference)* | Rust | 935 |
+| [n4ze3m/tiny-voca](https://github.com/n4ze3m/tiny-voca) | A 4.5M-parameter two-voice English text-to-speech model, trained from scratch | Python | 988 |
+| [NVIDIA/hyperflare-inference](https://github.com/NVIDIA/hyperflare-inference) | Local LLM inference server for NVIDIA SM120/SM121 GPUs (incl. DGX Spark) that compiles models with PyTorch at build time and serves them fr… *(vault note)* *(renamed from nvidia/flare-local-inference)* | Rust | 949 |
 | [nvidia/tensorrt-llm](https://github.com/nvidia/tensorrt-llm) | TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizatio… | Python | 15.2k |
-| [ollama/ollama](https://github.com/ollama/ollama) | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | Go | 188.9k |
-| [open-webui/open-webui](https://github.com/open-webui/open-webui) | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) | Svelte | 160.1k |
+| [ollama/ollama](https://github.com/ollama/ollama) | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | Go | 189.1k |
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) | Svelte | 160.2k |
 | [openbmb/minicpm-ocr](https://github.com/openbmb/minicpm-ocr) | Fast, accurate OCR with correctness assessment. | TypeScript | 1.2k |
+| [paoloanzn/ane-native](https://github.com/paoloanzn/ane-native) | Inference library for the Apple Neural Engine (ANE). | C++ | 221 |
 | [runanywhereai/trnrt](https://github.com/runanywhereai/trnrt) | The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token context, OpenAI-compatible API. By RunAnywhere. | Python | 1.7k |
-| [sgl-project/sglang](https://github.com/sgl-project/sglang) | SGLang is a high-performance serving framework for large language models and multimodal models. | Python | 39.3k |
+| [sgl-project/sglang](https://github.com/sgl-project/sglang) | SGLang is a high-performance serving framework for large language models and multimodal models. | Python | 39.4k |
 | [systran/faster-whisper](https://github.com/systran/faster-whisper) | Faster Whisper transcription with CTranslate2 | Python | 27.2k |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. | Python | 80.7k |
-| [video-rebirth/hyperflow-h3-flash](https://github.com/video-rebirth/hyperflow-h3-flash) | HyperFlow H3 Flash: Video Rebirth's 13.7B, 4- to 8-step compressed MiniMax-H3 for joint video and audio generation (INT8 and GGUF) | Python | 260 |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | A high-throughput and memory-efficient inference and serving engine for LLMs | Python | 98.1k |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. | Python | 80.9k |
+| [video-rebirth/hyperflow-h3-flash](https://github.com/video-rebirth/hyperflow-h3-flash) | HyperFlow H3 Flash: Video Rebirth's 13.7B, 4- to 8-step compressed MiniMax-H3 for joint video and audio generation (INT8 and GGUF) | Python | 264 |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | A high-throughput and memory-efficient inference and serving engine for LLMs | Python | 98.2k |
 
 [Back to categories](#categories)
 
@@ -218,12 +219,12 @@ Retrieval-augmented generation, vector databases, and knowledge-management syste
 | [chroma-core/chroma](https://github.com/chroma-core/chroma) | Search infrastructure for AI | Rust | 29.8k |
 | [datalab-to/marker](https://github.com/datalab-to/marker) | Convert PDF to markdown + JSON quickly with high accuracy | Python | 41.2k |
 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and age… | Python | 27.2k |
-| [docling-project/docling](https://github.com/docling-project/docling) | Get your documents ready for gen AI | Python | 71.3k |
+| [docling-project/docling](https://github.com/docling-project/docling) | Get your documents ready for gen AI | Python | 71.5k |
 | [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | A library for efficient similarity search and clustering of dense vectors. | C++ | 42k |
 | [hkuds/lightrag](https://github.com/hkuds/lightrag) | [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation | Python | 41k |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. | Go | 95.1k |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. | Go | 95.2k |
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) | Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less. | Rust | 12k |
-| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | The agent engineering platform. | Python | 150.3k |
+| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | The agent engineering platform. | Python | 150.4k |
 | [logseq/logseq](https://github.com/logseq/logseq) | A privacy-first, open-source platform for knowledge management and collaboration. Download link: http://github.com/logseq/logseq/releases.… | Clojure | 45.8k |
 | [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. | Rust | 60.1k |
 | [microsoft/graphrag](https://github.com/microsoft/graphrag) | A modular graph-based Retrieval-Augmented Generation (RAG) system | Python | 36.8k |
@@ -243,30 +244,30 @@ AI coding assistants and tools that make developers more productive.
 
 | Repository | Description | Language | Stars |
 | --- | --- | --- | --: |
-| [aider-ai/aider](https://github.com/aider-ai/aider) | aider is AI pair programming in your terminal | Python | 50.3k |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | The open source coding agent. | TypeScript | 230.7k |
-| [balanov/uncut](https://github.com/balanov/uncut) | The lossless, headless coding agent harness. One 7 MB static binary, four tools, plain stdin/stdout, no silent cuts. | Go | 101 |
-| [cline/cline](https://github.com/cline/cline) | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. | TypeScript | 72k |
+| [aider-ai/aider](https://github.com/aider-ai/aider) | aider is AI pair programming in your terminal | Python | 50.4k |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | The open source coding agent. | TypeScript | 231.1k |
+| [balanov/uncut](https://github.com/balanov/uncut) | The lossless, headless coding agent harness. One 7 MB static binary, four tools, plain stdin/stdout, no silent cuts. | Go | 102 |
+| [cline/cline](https://github.com/cline/cline) | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. | TypeScript | 72.1k |
 | [continuedev/continue](https://github.com/continuedev/continue) | open-source coding agent | TypeScript | 36.6k |
-| [dandavison/delta](https://github.com/dandavison/delta) | A syntax-highlighting interface for git, diff, blame, and grep/ripgrep | Rust | 33k |
+| [dandavison/delta](https://github.com/dandavison/delta) | A syntax-highlighting interface for git, diff, blame, and grep/ripgrep | Rust | 33.1k |
 | [dominikmartn/harp](https://github.com/dominikmartn/harp) | Run many Claude Code and Codex agents side by side, in one sidebar that tells you which one needs you. An unofficial fork of Warp. | Rust | 726 |
-| [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) | See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex. | JavaScript | 7.5k |
-| [helix-editor/helix](https://github.com/helix-editor/helix) | A post-modern modal text editor. | Rust | 47.2k |
-| [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) | simple terminal UI for git commands | Go | 84.2k |
-| [jetbrains/thinkrail](https://github.com/jetbrains/thinkrail) | ThinkRail is the agentic IDE that gets better every time you use it | TypeScript | 8.5k |
-| [koorchik/swarmy](https://github.com/koorchik/swarmy) | Real-time analytics dashboard for coding agents in your terminal: Claude Code, OpenAI Codex and Google Antigravity together. Every agent an… | Rust | 111 |
-| [microsoft/vscode](https://github.com/microsoft/vscode) | Visual Studio Code | TypeScript | 195.8k |
+| [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) | See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex. | JavaScript | 7.6k |
+| [helix-editor/helix](https://github.com/helix-editor/helix) | A post-modern modal text editor. | Rust | 47.3k |
+| [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) | simple terminal UI for git commands | Go | 84.3k |
+| [jetbrains/thinkrail](https://github.com/jetbrains/thinkrail) | ThinkRail is the agentic IDE that gets better every time you use it | TypeScript | 8.6k |
+| [koorchik/swarmy](https://github.com/koorchik/swarmy) | Real-time analytics dashboard for coding agents in your terminal: Claude Code, OpenAI Codex and Google Antigravity together. Every agent an… | Rust | 112 |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | Visual Studio Code | TypeScript | 195.4k |
 | [neovim/neovim](https://github.com/neovim/neovim) | Vim-fork focused on extensibility and usability | Vim Script | 104.2k |
 | [pre-commit/pre-commit](https://github.com/pre-commit/pre-commit) | A framework for managing and maintaining multi-language pre-commit hooks. | Python | 15.7k |
-| [raine/draftmux](https://github.com/raine/draftmux) | Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview | Rust | 170 |
+| [raine/draftmux](https://github.com/raine/draftmux) | Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview | Rust | 184 |
 | [roocodeinc/roo-code](https://github.com/roocodeinc/roo-code) | Roo Code gives you a whole dev team of AI agents in your code editor. *(archived)* | TypeScript | 24.2k |
-| [rudderlabs/devbox](https://github.com/rudderlabs/devbox) | Open source autonomous engineering harness in your cloud. One sandbox per task, no real secrets inside. | TypeScript | 344 |
+| [rudderlabs/devbox](https://github.com/rudderlabs/devbox) | Open source autonomous engineering harness in your cloud. One sandbox per task, no real secrets inside. | TypeScript | 346 |
 | [sandflow-ai/sand3d](https://github.com/sandflow-ai/sand3d) | 3D modeling in Python, built for LLMs. | HTML | 2.5k |
-| [skorokithakis/symphony](https://github.com/skorokithakis/symphony) | A self-hosted web UI that runs your coding agent on tickets, in a sandbox, on your own machine. | Python | 67 |
+| [skorokithakis/symphony](https://github.com/skorokithakis/symphony) | A self-hosted web UI that runs your coding agent on tickets, in a sandbox, on your own machine. | Python | 69 |
 | [tabbyml/tabby](https://github.com/tabbyml/tabby) | Self-hosted AI coding assistant | Rust | 33.9k |
 | [tals/corgi](https://github.com/tals/corgi) | Happy helper for your terminal | TypeScript | 215 |
 | [yamadashy/repomix](https://github.com/yamadashy/repomix) | Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codeba… | TypeScript | 29.6k |
-| [zed-industries/zed](https://github.com/zed-industries/zed) | Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. | Rust | 96.2k |
+| [zed-industries/zed](https://github.com/zed-industries/zed) | Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. | Rust | 96.4k |
 
 [Back to categories](#categories)
 
@@ -276,20 +277,20 @@ Workflow automation, task runners, and scripting tools.
 
 | Repository | Description | Language | Stars |
 | --- | --- | --- | --: |
-| [activepieces/activepieces](https://github.com/activepieces/activepieces) | AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agent… | TypeScript | 25.8k |
-| [ansible/ansible](https://github.com/ansible/ansible) | Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate every… | Python | 71.7k |
+| [activepieces/activepieces](https://github.com/activepieces/activepieces) | AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agent… | TypeScript | 25.9k |
+| [ansible/ansible](https://github.com/ansible/ansible) | Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate every… | Python | 71.8k |
 | [apache/airflow](https://github.com/apache/airflow) | Apache Airflow - A platform to programmatically author, schedule, and monitor workflows | Python | 47.8k |
 | [casey/just](https://github.com/casey/just) | Just a command runner | Rust | 37k |
 | [go-task/task](https://github.com/go-task/task) | A fast, cross-platform build tool inspired by Make, designed for modern workflows. | Go | 16.4k |
 | [home-assistant/core](https://github.com/home-assistant/core) | Open source home automation that puts local control and privacy first. | Python | 92.7k |
 | [huginn/huginn](https://github.com/huginn/huginn) | Create agents that monitor and act on your behalf. Your agents are standing by! | Ruby | 50.7k |
-| [microsoft/playwright](https://github.com/microsoft/playwright) | Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. | TypeScript | 101.6k |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ inte… | TypeScript | 212.9k |
+| [microsoft/playwright](https://github.com/microsoft/playwright) | Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. | TypeScript | 101.8k |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ inte… | TypeScript | 213.1k |
 | [node-red/node-red](https://github.com/node-red/node-red) | Low-code programming for event-driven applications | JavaScript | 23.9k |
 | [prefecthq/prefect](https://github.com/prefecthq/prefect) | Prefect is a workflow orchestration framework for building resilient data pipelines in Python. | Python | 24.3k |
 | [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | JavaScript API for Chrome and Firefox | TypeScript | 95.9k |
-| [temporalio/temporal](https://github.com/temporalio/temporal) | Temporal service | Go | 24.8k |
-| [windmill-labs/windmill](https://github.com/windmill-labs/windmill) | Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and… | Rust | 18.8k |
+| [temporalio/temporal](https://github.com/temporalio/temporal) | Temporal service | Go | 24.9k |
+| [windmill-labs/windmill](https://github.com/windmill-labs/windmill) | Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and… | Rust | 19k |
 
 [Back to categories](#categories)
 
@@ -301,21 +302,21 @@ API tooling, Model Context Protocol (MCP) servers, and service integrations.
 | --- | --- | --- | --: |
 | [4yk5/ghostman](https://github.com/4yk5/ghostman) | A fast, keyboard-driven TUI API client & webhook inspector. No cloud, no Electron, 100% local-first. | Python | 194 |
 | [enterpilot/gomodel](https://github.com/enterpilot/gomodel) | AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemin… | Go | 1.4k |
-| [github/github-mcp-server](https://github.com/github/github-mcp-server) | GitHub's official MCP Server | Go | 34.9k |
+| [github/github-mcp-server](https://github.com/github/github-mcp-server) | GitHub's official MCP Server | Go | 35k |
 | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to… | TypeScript | 81k |
-| [hridaya423/phonedriver](https://github.com/hridaya423/phonedriver) | MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. A… | Rust | 455 |
+| [hridaya423/phonedriver](https://github.com/hridaya423/phonedriver) | MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. A… | Rust | 456 |
 | [kong/kong](https://github.com/kong/kong) | The API and AI Gateway | Lua | 44.4k |
-| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Playwright MCP server | TypeScript | 40.4k |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Playwright MCP server | TypeScript | 40.5k |
 | [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) | Deterministic testing tools for MCP servers | TypeScript | 11.4k |
 | [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) | Specification and documentation for the Model Context Protocol | TypeScript | 9.8k |
-| [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | The official Python SDK for Model Context Protocol servers and clients | Python | 25k |
+| [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | The official Python SDK for Model Context Protocol servers and clients | Python | 25.1k |
 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | Model Context Protocol Reference Servers | TypeScript | 92.5k |
 | [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | The official TypeScript SDK for Model Context Protocol servers and clients | TypeScript | 13.9k |
-| [oai/openapi-specification](https://github.com/oai/openapi-specification) | The OpenAPI Specification Repository | Markdown | 31.3k |
+| [oai/openapi-specification](https://github.com/oai/openapi-specification) | The OpenAPI Specification Repository | Markdown | 31.4k |
 | [prefecthq/fastmcp](https://github.com/prefecthq/fastmcp) | The fast, Pythonic way to build MCP servers and clients. | Python | 28.9k |
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | A collection of MCP servers. | n/a | 98.7k |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | A collection of MCP servers. | n/a | 98.8k |
 | [usebruno/bruno](https://github.com/usebruno/bruno) | Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia) | JavaScript | 48.7k |
-| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server | Rust | 650 |
+| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server | Rust | 7.8k |
 
 [Back to categories](#categories)
 
@@ -327,25 +328,26 @@ Databases, storage engines, backup tools, and file synchronization.
 | --- | --- | --- | --: |
 | [benbjohnson/litestream](https://github.com/benbjohnson/litestream) | Streaming replication for SQLite. | Go | 14.8k |
 | [borgbackup/borg](https://github.com/borgbackup/borg) | Deduplicating archiver with compression and authenticated encryption. | Python | 14k |
-| [clickhouse/clickhouse](https://github.com/clickhouse/clickhouse) | ClickHouse® is a real-time analytics database management system | C++ | 51.3k |
-| [duckdb/duckdb](https://github.com/duckdb/duckdb) | DuckDB is a high-performance analytical database system | C++ | 43.6k |
-| [infino-ai/infino](https://github.com/infino-ai/infino) | Search library with full-text, vector and SQL indexes inside Parquet. ~2× faster than Lucene on top-k. | Rust | 198 |
-| [kividbio/kividb](https://github.com/kividbio/kividb) | A fast, multi-threaded Redis® and Valkey alternative written in Rust: drop-in compatible, with full-text and vector search built in | Rust | 1.8k |
+| [clickhouse/clickhouse](https://github.com/clickhouse/clickhouse) | ClickHouse® is a real-time analytics database management system | C++ | 51.4k |
+| [duckdb/duckdb](https://github.com/duckdb/duckdb) | DuckDB is a high-performance analytical database system | C++ | 43.7k |
+| [infino-ai/infino](https://github.com/infino-ai/infino) | Retrieval library for agents. Full-text, vector, graph, and SQL indexes, stored on Parquet. | Rust | 198 |
+| [kividbio/kividb](https://github.com/kividbio/kividb) | A fast, multi-threaded Redis® and Valkey alternative written in Rust: drop-in compatible, with full-text and vector search built in | Rust | 2k |
 | [kopia/kopia](https://github.com/kopia/kopia) | Cross-platform backup tool for Windows, macOS & Linux with fast, incremental backups, client-side end-to-end encryption, compression and da… | Go | 15k |
 | [minio/minio](https://github.com/minio/minio) | MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license. *(archived)* | Go | 61.3k |
 | [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) | Open Source realtime backend in 1 file *(archived)* | Go | 61.6k |
-| [postgres/postgres](https://github.com/postgres/postgres) | Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don't work with pull requests on github. To contri… | C | 23k |
+| [postgres/postgres](https://github.com/postgres/postgres) | Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don't work with pull requests on github. To contri… | C | 23.1k |
 | [rclone/rclone](https://github.com/rclone/rclone) | "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azu… | Go | 61.5k |
-| [redis/redis](https://github.com/redis/redis) | For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data str… | C | 77.9k |
-| [restic/restic](https://github.com/restic/restic) | Fast, secure, efficient backup program | Go | 37.6k |
+| [redis/redis](https://github.com/redis/redis) | For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data str… | C | 78k |
+| [restic/restic](https://github.com/restic/restic) | Fast, secure, efficient backup program | Go | 37.7k |
 | [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) | SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed… | Go | 36.4k |
 | [shayanabbas1/dbdelve](https://github.com/shayanabbas1/dbdelve) | Fast and lightweight DB Client made in Rust and GPUI. | Rust | 2.3k |
-| [sqlite/sqlite](https://github.com/sqlite/sqlite) | Official Git mirror of the SQLite source tree | C | 11.2k |
-| [supabase/supabase](https://github.com/supabase/supabase) | The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. | TypeScript | 115.8k |
-| [syncthing/syncthing](https://github.com/syncthing/syncthing) | Open Source Continuous File Synchronization | Go | 91.2k |
-| [tursodatabase/libsql](https://github.com/tursodatabase/libsql) | libSQL is a fork of SQLite that is both Open Source, and Open Contributions. | C | 17.4k |
+| [sqlite/sqlite](https://github.com/sqlite/sqlite) | Official Git mirror of the SQLite source tree | C | 11.3k |
+| [supabase/supabase](https://github.com/supabase/supabase) | The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. | TypeScript | 115.9k |
+| [syncthing/syncthing](https://github.com/syncthing/syncthing) | Open Source Continuous File Synchronization | Go | 91.3k |
+| [tursodatabase/libsql](https://github.com/tursodatabase/libsql) | libSQL is a fork of SQLite that is both Open Source, and Open Contributions. | C | 17.5k |
 | [valkey-io/valkey](https://github.com/valkey-io/valkey) | A flexible distributed key-value database that is optimized for caching and other realtime workloads. | C | 28k |
-| [zabaca/peat](https://github.com/zabaca/peat) | Peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with… | Rust | 173 |
+| [welcome-to-the-sunny-side/misa77](https://github.com/welcome-to-the-sunny-side/misa77) | A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decompression than LZ4 and zstd at equivalen… | C++ | 472 |
+| [zabaca/peat](https://github.com/zabaca/peat) | Peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with… | Rust | 192 |
 
 [Back to categories](#categories)
 
@@ -355,62 +357,62 @@ Security, privacy, and reverse-engineering tools.
 
 | Repository | Description | Language | Stars |
 | --- | --- | --- | --: |
-| [aggib/stroq](https://github.com/aggib/stroq) | Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local hooks that trace risky… | TypeScript | 258 |
+| [aggib/stroq](https://github.com/aggib/stroq) | Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local hooks that trace risky… | TypeScript | 260 |
 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more | Go | 40k |
 | [bitwarden/server](https://github.com/bitwarden/server) | Bitwarden infrastructure/backend (API, database, Docker, etc). | C# | 20.8k |
-| [cybedefend/cybedefend](https://github.com/cybedefend/cybedefend) | Agentic ASPM, the open source Snyk alternative. A full security audit in one command | TypeScript | 242 |
-| [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs | Rust | 72k |
+| [cybedefend/cybedefend](https://github.com/cybedefend/cybedefend) | Agentic ASPM, the open source Snyk alternative. A full security audit in one command | TypeScript | 254 |
+| [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs | Rust | 72.1k |
 | [Eglantine-Community/Eglantine](https://github.com/Eglantine-Community/Eglantine) | An experimental Switch 2 Emulator built for Windows, Linux and MacOS. *(renamed from djihads80/eglantine)* | C++ | 6.4k |
-| [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) | Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs… | JavaScript | 648 |
-| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats… | Rust | 974 |
-| [filosottile/age](https://github.com/filosottile/age) | A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. | Go | 24.6k |
+| [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) | Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs… | JavaScript | 674 |
+| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats… | Rust | 1k |
+| [filosottile/age](https://github.com/filosottile/age) | A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. | Go | 24.7k |
 | [finic-ai/kairos](https://github.com/finic-ai/kairos) | Real time event intelligence, fraud and risk decisioning for financial behavior. | TypeScript | 291 |
 | [frida/frida](https://github.com/frida/frida) | Main repo for hosting release binaries | Meson | 23.1k |
-| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. | Python | 4.1k |
+| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. | Python | 4.6k |
 | [getsops/sops](https://github.com/getsops/sops) | Simple and flexible tool for managing secrets | Go | 24k |
-| [gezine/civswitch](https://github.com/gezine/civswitch) | Nintendo Switch userland code execution using Civilization 7 game cartridge | JavaScript | 789 |
-| [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) | Find secrets with Gitleaks | Go | 31.5k |
-| [gothamor/gta-vcs-recomp](https://github.com/gothamor/gta-vcs-recomp) | A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executabl… | C++ | 818 |
+| [gezine/civswitch](https://github.com/gezine/civswitch) | Nintendo Switch userland code execution using Civilization 7 game cartridge | JavaScript | 794 |
+| [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) | Find secrets with Gitleaks | Go | 31.6k |
+| [gothamor/gta-vcs-recomp](https://github.com/gothamor/gta-vcs-recomp) | A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executabl… | C++ | 823 |
 | [hashicorp/vault](https://github.com/hashicorp/vault) | A tool for secrets management, encryption as a service, and privileged access management | Go | 36.6k |
 | [hedgerow-dev/coldframe](https://github.com/hedgerow-dev/coldframe) | Low-interaction honeypot for supermarket refrigeration controllers (Danfoss AK-SM 800A, Dixell XWEB 500) | Python | 80 |
-| [hevnsnt/cvengine](https://github.com/hevnsnt/cvengine) | AI-first external attack surface assessment with continuous discovery, evidence-based vulnerability validation, and developer-agent MCP int… | Python | 835 |
-| [hikaku-io/hikaku-extension](https://github.com/hikaku-io/hikaku-extension) | Open-source browser extension that flags AI-generated images and video as you browse. Runs entirely on your device. Chrome, Edge and Firefo… | JavaScript | 404 |
+| [hevnsnt/cvengine](https://github.com/hevnsnt/cvengine) | AI-first external attack surface assessment with continuous discovery, evidence-based vulnerability validation, and developer-agent MCP int… | Python | 840 |
+| [hikaku-io/hikaku-extension](https://github.com/hikaku-io/hikaku-extension) | Open-source browser extension that flags AI-generated images and video as you browse. Runs entirely on your device. Chrome, Edge and Firefo… | JavaScript | 403 |
 | [interplains/zero-breach-toolkit](https://github.com/interplains/zero-breach-toolkit) | Free, offline checks for known mercenary spyware on Windows, Mac, Linux, iPhone and Android - plus the doors left open, suspicious links, e… | Python | 5.4k |
 | [jhaizhou-ops/s2arm](https://github.com/jhaizhou-ops/s2arm) | Run your own Switch games natively on iPhone, iPad and Mac: game code rewritten to ARM64, graphics direct to Metal, one app for the whole l… | C# | 4.3k |
 | [juanfont/headscale](https://github.com/juanfont/headscale) | An open source, self-hosted implementation of the Tailscale control server | Go | 46.4k |
-| [juneyaooo/rea-video](https://github.com/juneyaooo/rea-video) | Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切… | Python | 15.7k |
+| [juneyaooo/rea-video](https://github.com/juneyaooo/rea-video) | Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切… | Python | 16.3k |
 | [katrielmoses/voidaccess](https://github.com/katrielmoses/voidaccess) | Self-hosted dark web OSINT platform. Automated threat intelligence from query to graph in 13 steps. Free alternative to Recorded Future, Da… | Python | 1.1k |
-| [keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc) | KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”. | C++ | 30.3k |
-| [lxe/phoneuse](https://github.com/lxe/phoneuse) | See and operate an unmodified iPhone from a Linux PC: AirPlay mirror in, Bluetooth HID mouse/keyboard out, plus a CLI and skill for agents. | Python | 730 |
+| [keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc) | KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”. | C++ | 30.4k |
+| [lxe/phoneuse](https://github.com/lxe/phoneuse) | See and operate an unmodified iPhone from a Linux PC: AirPlay mirror in, Bluetooth HID mouse/keyboard out, plus a CLI and skill for agents. | Python | 735 |
 | [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) | An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers. | Python | 47.3k |
-| [nationalsecurityagency/ghidra](https://github.com/nationalsecurityagency/ghidra) | Ghidra is a software reverse engineering (SRE) framework | Java | 102k |
+| [nationalsecurityagency/ghidra](https://github.com/nationalsecurityagency/ghidra) | Ghidra is a software reverse engineering (SRE) framework | Java | 102.2k |
 | [nmap/nmap](https://github.com/nmap/nmap) | Nmap - the Network Mapper. Github mirror of official SVN repository. | C | 14.2k |
 | [nvidia/garak](https://github.com/nvidia/garak) | the LLM vulnerability scanner | Python | 10.3k |
 | [openai/php2shell-checker](https://github.com/openai/php2shell-checker) | Node script plus Codex skills that check a website or local PHP binary against the patched-version cutoff for the php2shell vulnerabilities… *(vault note)* | JavaScript | 1.5k |
-| [openbao/openbao](https://github.com/openbao/openbao) | OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys. | Go | 9.4k |
+| [openbao/openbao](https://github.com/openbao/openbao) | OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys. | Go | 9.5k |
 | [openssl/openssl](https://github.com/openssl/openssl) | General purpose TLS and crypto library | C | 31.6k |
-| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enablin… | Go | 33.5k |
+| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enablin… | Go | 33.6k |
 | [protectai/llm-guard](https://github.com/protectai/llm-guard) | The Security Toolkit for LLM Interactions *(archived)* | Python | 3.2k |
-| [prototux/aare](https://github.com/prototux/aare) | An open-source reimplementation of the phone side of Android Auto | Kotlin | 707 |
+| [prototux/aare](https://github.com/prototux/aare) | An open-source reimplementation of the phone side of Android Auto | Kotlin | 722 |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | UNIX-like reverse engineering framework and command-line toolset | C | 25.6k |
-| [reukix/reloc](https://github.com/reukix/reloc) | iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) | Swift | 4.6k |
+| [reukix/reloc](https://github.com/reukix/reloc) | iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) | Swift | 4.8k |
 | [rizinorg/cutter](https://github.com/rizinorg/cutter) | Free and Open Source Reverse Engineering Platform powered by rizin | C++ | 20.3k |
-| [root0ne/gguf-radar](https://github.com/root0ne/gguf-radar) | Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files. | Python | 622 |
-| [scottsturrock/open-suite](https://github.com/scottsturrock/open-suite) | A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborat… *(renamed from opentrap/opentrap)* | Java | 1.3k |
+| [root0ne/gguf-radar](https://github.com/root0ne/gguf-radar) | Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files. | Python | 681 |
+| [scottsturrock/open-suite](https://github.com/scottsturrock/open-suite) | A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborat… *(renamed from opentrap/opentrap)* | Java | 1.9k |
 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | Lightweight static analysis for many languages. Find bug variants with patterns that look like source code. | C | 18.2k |
-| [shagg88/cogbox](https://github.com/shagg88/cogbox) | This is an open source, all-in-one, static recompilation project that I built from the ground up for the Xbox 360 Gears of War series. All… | C++ | 645 |
+| [shagg88/cogbox](https://github.com/shagg88/cogbox) | This is an open source, all-in-one, static recompilation project that I built from the ground up for the Xbox 360 Gears of War series. All… | C++ | 653 |
 | [Snapintosh/Snapintosh](https://github.com/Snapintosh/Snapintosh) | EL2 hypervisor and toolchain that boots macOS on the ASUS A16 (Snapdragon X2 Elite), with an Adreno Metal/IOGPU stack *(renamed from acelogic/snapintosh)* | Python | 1.3k |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Craft Anything: understand how any software works, and craft your own. | Rust | 47.4k |
-| [tailscale/tailscale](https://github.com/tailscale/tailscale) | The easiest, most secure way to use WireGuard and 2FA. | Go | 40.1k |
-| [theorem-labs/oss-verify-proofs](https://github.com/theorem-labs/oss-verify-proofs) | Theorem statements about OSS-Fuzz fuzz targets as compiled RISC-V binaries, and machine-checked Rocq proofs of them | Rocq Prover | 230 |
-| [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) | Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero,… | Python | 1.1k |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Craft Anything: understand how any software works, and craft your own. | Rust | 48.7k |
+| [tailscale/tailscale](https://github.com/tailscale/tailscale) | The easiest, most secure way to use WireGuard and 2FA. | Go | 40.3k |
+| [theorem-labs/oss-verify-proofs](https://github.com/theorem-labs/oss-verify-proofs) | Theorem statements about OSS-Fuzz fuzz targets as compiled RISC-V binaries, and machine-checked Rocq proofs of them | Rocq Prover | 232 |
+| [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) | Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero,… | Python | 1.2k |
 | [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | Find, verify, and analyze leaked credentials | Go | 29.9k |
-| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files no… | C | 8.7k |
+| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files no… | C | 8.8k |
 | [verlintas/noir](https://github.com/verlintas/noir) | 手机隐私审计：用 adb 扫出 Android 应用的权限、上报端点与数据流向，并给出可回滚的处置。Desktop Android leak audit: permissions, endpoints, data flows, reversible fixes. | Kotlin | 3.8k |
-| [villagers654/venture](https://github.com/villagers654/venture) | A Meta Quest emulator for PC VR. Play the Quest games you own on Windows and Linux. | C++ | 472 |
+| [villagers654/venture](https://github.com/villagers654/venture) | A Meta Quest emulator for PC VR. Play the Quest games you own on Windows and Linux. | C++ | 473 |
 | [wireshark/wireshark](https://github.com/wireshark/wireshark) | Read-only mirror of Wireshark's Git repository at https://gitlab.com/wireshark/wireshark. You're welcome to submit pull requests there. | C | 10.5k |
 | [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) | An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis. | C++ | 50.5k |
-| [ybblab/Jiumi](https://github.com/ybblab/Jiumi) | 揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required. | Kotlin | 2k |
+| [ybblab/Jiumi](https://github.com/ybblab/Jiumi) | 揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required. | Kotlin | 2.1k |
 
 [Back to categories](#categories)
 
@@ -420,47 +422,48 @@ Programming languages, compilers, and developer tooling.
 
 | Repository | Description | Language | Stars |
 | --- | --- | --- | --: |
-| [afk-surf/xnulinux](https://github.com/afk-surf/xnulinux) | XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) | C | 5.2k |
-| [apakottur/unref](https://github.com/apakottur/unref) | An extremely fast Python dead code finder, written in Rust. | Rust | 170 |
-| [astral-sh/ruff](https://github.com/astral-sh/ruff) | An extremely fast Python linter and code formatter, written in Rust. | Rust | 51.7k |
-| [astral-sh/uv](https://github.com/astral-sh/uv) | An extremely fast Python package and project manager, written in Rust. | Rust | 92.9k |
+| [afk-surf/xnulinux](https://github.com/afk-surf/xnulinux) | XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) | C | 5.6k |
+| [apakottur/unref](https://github.com/apakottur/unref) | An extremely fast Python dead code finder, written in Rust. | Rust | 172 |
+| [arktypeio/arktype](https://github.com/arktypeio/arktype) | TypeScript's smallest, fastest validator. One prompt away. | TypeScript | 7.9k |
+| [astral-sh/ruff](https://github.com/astral-sh/ruff) | An extremely fast Python linter and code formatter, written in Rust. | Rust | 51.8k |
+| [astral-sh/uv](https://github.com/astral-sh/uv) | An extremely fast Python package and project manager, written in Rust. | Rust | 93k |
 | [biomejs/biome](https://github.com/biomejs/biome) | A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP. | Rust | 26.3k |
 | [bytecodealliance/wasmtime](https://github.com/bytecodealliance/wasmtime) | A lightweight WebAssembly runtime that is fast, secure, and standards-compliant | Rust | 18.9k |
 | [denoland/deno](https://github.com/denoland/deno) | A modern runtime for JavaScript and TypeScript. | Rust | 109.1k |
-| [deterministic-machines/deslop-please](https://github.com/deterministic-machines/deslop-please) | Bring (back) sanity to your code | Rust | 1.6k |
-| [devvmhq/devvm](https://github.com/devvmhq/devvm) | One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding | Go | 849 |
-| [egoist/mygo](https://github.com/egoist/mygo) | Develop desktop apps with native UI or web frontend in Go | Go | 7.4k |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave th… | Rust | 5.5k |
-| [el4cteo/shrink-anything](https://github.com/el4cteo/shrink-anything) | Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tes… | Rust | 492 |
-| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby,… | Rust | 13.1k |
-| [finiteloop/truss](https://github.com/finiteloop/truss) | Truss is a programming language designed for agent-written software | Rust | 581 |
+| [deterministic-machines/deslop-please](https://github.com/deterministic-machines/deslop-please) | Bring (back) sanity to your code | Rust | 1.7k |
+| [devvmhq/devvm](https://github.com/devvmhq/devvm) | One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding | Go | 863 |
+| [egoist/mygo](https://github.com/egoist/mygo) | Develop desktop apps with native UI or web frontend in Go | Go | 7.5k |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave th… | Rust | 6.5k |
+| [el4cteo/shrink-anything](https://github.com/el4cteo/shrink-anything) | Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tes… | Rust | 502 |
+| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby,… | Rust | 14.1k |
+| [finiteloop/truss](https://github.com/finiteloop/truss) | Truss is a programming language designed for agent-written software | Rust | 826 |
 | [firenook-dev/firenook](https://github.com/firenook-dev/firenook) | A faster drop-in replacement for the Firebase Local Emulator Suite: keep your firebase.json, SDKs and ports, and get 40× faster writes, 10×… | Rust | 112 |
-| [golang/go](https://github.com/golang/go) | The Go programming language | Go | 139.8k |
+| [golang/go](https://github.com/golang/go) | The Go programming language | Go | 139.5k |
 | [ivankovic/omnidiff](https://github.com/ivankovic/omnidiff) | Fast, robust, accurate diffing | Rust | 1.6k |
-| [jdx/mise](https://github.com/jdx/mise) | dev tools, env vars, task runner | Rust | 36.7k |
-| [libracoder/kiri](https://github.com/libracoder/kiri) | A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative | Rust | 15.5k |
+| [jdx/mise](https://github.com/jdx/mise) | dev tools, env vars, task runner | Rust | 36.8k |
+| [libracoder/kiri](https://github.com/libracoder/kiri) | Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running. | Rust | 16k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. | LLVM | 41.7k |
-| [makepad/relax](https://github.com/makepad/relax) | Relax Rust JIT | Rust | 711 |
+| [makepad/relax](https://github.com/makepad/relax) | Relax Rust JIT | Rust | 719 |
 | [matheuzgomes/gawain](https://github.com/matheuzgomes/gawain) | Every Python type declared, every covenant kept. | Rust | 52 |
 | [microsoft/typescript](https://github.com/microsoft/typescript) | TypeScript is a superset of JavaScript that compiles to clean JavaScript output. | Go | 112k |
-| [nixos/nixpkgs](https://github.com/nixos/nixpkgs) | Nix Packages collection & NixOS | Nix | 27k |
-| [nodejs/node](https://github.com/nodejs/node) | Node.js JavaScript runtime | JavaScript | 123.9k |
+| [nixos/nixpkgs](https://github.com/nixos/nixpkgs) | Nix Packages collection & NixOS | Nix | 27.1k |
+| [nodejs/node](https://github.com/nodejs/node) | Node.js JavaScript runtime | JavaScript | 123.6k |
 | [oven-sh/bun](https://github.com/oven-sh/bun) | Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one | Rust | 97.2k |
-| [pithings/unkernel](https://github.com/pithings/unkernel) | A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second. | TypeScript | 5.8k |
-| [praveenperera/warpspec](https://github.com/praveenperera/warpspec) | Early alpha GPU and multi-core CPU explicit-state model checker for TLA+, compiled from spec to Rust and PTX | Rust | 23 |
-| [python/cpython](https://github.com/python/cpython) | The Python programming language | Python | 78.3k |
+| [pithings/unkernel](https://github.com/pithings/unkernel) | A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second. | TypeScript | 6.3k |
+| [praveenperera/warpspec](https://github.com/praveenperera/warpspec) | Early alpha GPU and multi-core CPU explicit-state model checker for TLA+, compiled from spec to Rust and PTX | Rust | 67 |
+| [python/cpython](https://github.com/python/cpython) | The Python programming language | Python | 77.9k |
 | [rauchg/xeet](https://github.com/rauchg/xeet) | X posts rendered to PNG without a browser, in safe Rust and WebAssembly. | JavaScript | 158 |
-| [reylosql/reylo](https://github.com/reylosql/reylo) | Import .sql files into TypeScript with full type inference and zero codegen. *(renamed from colinhacks/reylo)* | Rust | 1.8k |
-| [rivet-dev/open-orange](https://github.com/rivet-dev/open-orange) | Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers. | TypeScript | 907 |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | Empowering everyone to build reliable and efficient software. | Rust | 122.6k |
-| [scarletkc/colab-playground](https://github.com/scarletkc/colab-playground) | A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins. | Rust | 627 |
-| [springcraft-ai/springrep](https://github.com/springcraft-ai/springrep) | An exact B-rep geometry kernel in Rust | Rust | 93 |
-| [staryone/motlab](https://github.com/staryone/motlab) | Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your r… | JavaScript | 674 |
-| [tractordev/webframe](https://github.com/tractordev/webframe) | Run a web page like a program | Go | 296 |
+| [reylosql/reylo](https://github.com/reylosql/reylo) | Import .sql files into TypeScript with full type inference and zero codegen. *(renamed from colinhacks/reylo)* | Rust | 1.9k |
+| [rivet-dev/open-orange](https://github.com/rivet-dev/open-orange) | Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers. | TypeScript | 918 |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | Empowering everyone to build reliable and efficient software. | Rust | 122.3k |
+| [scarletkc/colab-playground](https://github.com/scarletkc/colab-playground) | A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins. | Rust | 660 |
+| [springcraft-ai/springrep](https://github.com/springcraft-ai/springrep) | An exact B-rep geometry kernel in Rust | Rust | 97 |
+| [staryone/motlab](https://github.com/staryone/motlab) | Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your r… | JavaScript | 682 |
+| [tractordev/webframe](https://github.com/tractordev/webframe) | Run a web page like a program | Go | 297 |
 | [tree-sitter/tree-sitter](https://github.com/tree-sitter/tree-sitter) | An incremental parsing system for programming tools | Rust | 27.7k |
 | [webassembly/spec](https://github.com/webassembly/spec) | WebAssembly specification, reference interpreter, and test suite. | WebAssembly | 3.5k |
-| [Weft-Rust/Weft](https://github.com/Weft-Rust/Weft) | Voxel sandbox engine in Rust and Vulkan where the base game is itself a mod built only on the public SDK. *(vault note)* *(renamed from vortexso4/weft)* | Rust | 404 |
-| [ziglang/zig](https://github.com/ziglang/zig) | Moved to Codeberg | Zig | 43.5k |
+| [Weft-Rust/Weft](https://github.com/Weft-Rust/Weft) | Voxel sandbox engine in Rust and Vulkan where the base game is itself a mod built only on the public SDK. *(vault note)* *(renamed from vortexso4/weft)* | Rust | 405 |
+| [ziglang/zig](https://github.com/ziglang/zig) | Moved to Codeberg | Zig | 43.6k |
 
 [Back to categories](#categories)
 
@@ -470,33 +473,33 @@ Web development and application frameworks.
 
 | Repository | Description | Language | Stars |
 | --- | --- | --- | --: |
-| [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax) | An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. | TypeScript | 751 |
+| [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax) | An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. | TypeScript | 895 |
 | [bigskysoftware/htmx](https://github.com/bigskysoftware/htmx) | </> htmx - high power tools for HTML | JavaScript | 49.7k |
-| [django/django](https://github.com/django/django) | The Web framework for perfectionists with deadlines. | Python | 91.6k |
+| [django/django](https://github.com/django/django) | The Web framework for perfectionists with deadlines. | Python | 91.3k |
 | [electron/electron](https://github.com/electron/electron) | Build cross-platform desktop apps with JavaScript, HTML, and CSS | C++ | 124.3k |
 | [fastapi/fastapi](https://github.com/fastapi/fastapi) | FastAPI framework, high performance, easy to learn, fast to code, ready for production | Python | 105.2k |
 | [flutter/flutter](https://github.com/flutter/flutter) | Flutter makes it easy and fast to build beautiful apps for mobile and beyond | Dart | 181.6k |
 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | The world’s fastest framework for building websites. | Go | 90.6k |
-| [honojs/hono](https://github.com/honojs/hono) | Web framework built on Web Standards | TypeScript | 33.2k |
-| [humpalumps/ultra-water](https://github.com/humpalumps/ultra-water) | Real-time FFT ocean renderer for three.js (WebGL2): shore breakers, foam, caustics, underwater rendering and buoyancy at 170–300 fps | JavaScript | 697 |
-| [laravel/framework](https://github.com/laravel/framework) | Laravel is a web application framework with expressive, elegant syntax. | PHP | 35.3k |
+| [honojs/hono](https://github.com/honojs/hono) | Web framework built on Web Standards | TypeScript | 33.3k |
+| [humpalumps/ultra-water](https://github.com/humpalumps/ultra-water) | Real-time FFT ocean renderer for three.js (WebGL2): shore breakers, foam, caustics, underwater rendering and buoyancy at 170–300 fps | JavaScript | 699 |
+| [laravel/framework](https://github.com/laravel/framework) | Laravel is a web application framework with expressive, elegant syntax. | PHP | 35.4k |
 | [livliv-dev/player](https://github.com/livliv-dev/player) | A lightweight 2.5D character player for the web, with lip sync and webcam face tracking. | TypeScript | 1.7k |
-| [meshy-dev/threert](https://github.com/meshy-dev/threert) | Hardware ray-traced three.js: a real-time path tracer behind a three.js-style API. Rust + wgpu engine, TypeScript scene and gameplay packag… | Rust | 795 |
-| [opencoredev/islandcn](https://github.com/opencoredev/islandcn) | The open-source Dynamic Island for React, installed with shadcn. | TypeScript | 877 |
-| [r44vc0rp/dashsplat](https://github.com/r44vc0rp/dashsplat) | Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffus… | Python | 411 |
+| [meshy-dev/threert](https://github.com/meshy-dev/threert) | The native runtime for three.js: three.js, down to the metal. 45× smaller than Electron, on a Sony PS3, and path-traced at 60 fps on ray-tr… | Rust | 804 |
+| [opencoredev/islandcn](https://github.com/opencoredev/islandcn) | The open-source Dynamic Island for React, installed with shadcn. | TypeScript | 879 |
+| [r44vc0rp/dashsplat](https://github.com/r44vc0rp/dashsplat) | Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffus… | Python | 417 |
 | [rails/rails](https://github.com/rails/rails) | Ruby on Rails | Ruby | 59.2k |
-| [react/react](https://github.com/react/react) | The library for web and native user interfaces. | JavaScript | 252.8k |
-| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make… | TypeScript | 129.8k |
+| [react/react](https://github.com/react/react) | The library for web and native user interfaces. | JavaScript | 252.4k |
+| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make… | TypeScript | 130k |
 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | web development for the rest of us | JavaScript | 90.2k |
 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | A utility-first CSS framework for rapid UI development. | TypeScript | 99.1k |
 | [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. | Rust | 113.5k |
-| [vercel/ai](https://github.com/vercel/ai) | The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications… | TypeScript | 28.3k |
-| [vercel/next.js](https://github.com/vercel/next.js) | The React Framework | JavaScript | 143.9k |
-| [vitejs/vite](https://github.com/vitejs/vite) | Next generation frontend tooling. It's fast! | TypeScript | 84.3k |
+| [vercel/ai](https://github.com/vercel/ai) | The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications… | TypeScript | 28.4k |
+| [vercel/next.js](https://github.com/vercel/next.js) | The React Framework | JavaScript | 144k |
+| [vitejs/vite](https://github.com/vitejs/vite) | Next generation frontend tooling. It's fast! | TypeScript | 84.4k |
 | [vuejs/core](https://github.com/vuejs/core) | Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web. | TypeScript | 55.3k |
 | [wesbos/3d-model-anything](https://github.com/wesbos/3d-model-anything) | Capture iPhone LiDAR and photos, reconstruct editable Three.js rooms, and explore them in a browser. | Swift | 3.2k |
-| [wevm/ondine](https://github.com/wevm/ondine) | Fast and simple diagrams. | Rust | 456 |
-| [withastro/astro](https://github.com/withastro/astro) | The web framework for content-driven websites. | TypeScript | 64.4k |
+| [wevm/ondine](https://github.com/wevm/ondine) | Fast and simple diagrams. | Rust | 455 |
+| [withastro/astro](https://github.com/withastro/astro) | The web framework for content-driven websites. | TypeScript | 64.5k |
 
 [Back to categories](#categories)
 
@@ -506,41 +509,45 @@ Self-hosted applications and infrastructure you can run yourself.
 
 | Repository | Description | Language | Stars |
 | --- | --- | --- | --: |
-| [adguardteam/adguardhome](https://github.com/adguardteam/adguardhome) | Network-wide ads & trackers blocking DNS server | TypeScript | 39k |
-| [caddyserver/caddy](https://github.com/caddyserver/caddy) | Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS | Go | 79.9k |
-| [coollabsio/coolify](https://github.com/coollabsio/coolify) | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack… | PHP | 67.5k |
-| [dokku/dokku](https://github.com/dokku/dokku) | A docker-powered PaaS that helps you build and manage the lifecycle of applications | Go | 32.2k |
+| [adguardteam/adguardhome](https://github.com/adguardteam/adguardhome) | Network-wide ads & trackers blocking DNS server | TypeScript | 39.1k |
+| [caddyserver/caddy](https://github.com/caddyserver/caddy) | Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS | Go | 80k |
+| [coollabsio/coolify](https://github.com/coollabsio/coolify) | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack… | PHP | 67.8k |
+| [dellarb/registreasy](https://github.com/dellarb/registreasy) | Lightweight, self-hosted Docker image registry. One container, two simple accounts, optional public pulls. | Python | 104 |
+| [dokku/dokku](https://github.com/dokku/dokku) | A docker-powered PaaS that helps you build and manage the lifecycle of applications | Go | 32.3k |
 | [egoist/tinytraffic](https://github.com/egoist/tinytraffic) | self-host web analytics in a single binary | Go | 248 |
 | [freshrss/freshrss](https://github.com/freshrss/freshrss) | A free, self-hostable news aggregator… | PHP | 16.7k |
-| [fzakaria/tabernetes](https://github.com/fzakaria/tabernetes) | A Kubernetes cluster whose nodes are browser tabs | Go | 345 |
+| [fzakaria/tabernetes](https://github.com/fzakaria/tabernetes) | A Kubernetes cluster whose nodes are browser tabs | Go | 362 |
+| [giovantenne/nixorium](https://github.com/giovantenne/nixorium) | Manages a multi-PC NixOS lab, optimized for network installation (Netboot) with no internet access and a master PC acting as the local cont… | Go | 250 |
 | [goauthentik/authentik](https://github.com/goauthentik/authentik) | The authentication glue you need. | Python | 26.6k |
-| [holyarrs/holyarrs](https://github.com/holyarrs/holyarrs) | One self-hosted app for your shows, movies and music. | Go | 3.2k |
-| [immich-app/immich](https://github.com/immich-app/immich) | High performance self-hosted photo and video management solution. | TypeScript | 120.7k |
+| [holyarrs/holyarrs](https://github.com/holyarrs/holyarrs) | One self-hosted app for your shows, movies and music. | Go | 3.3k |
+| [hyscaler/hyscribe](https://github.com/hyscaler/hyscribe) | HyScribe: Drop-in WordPress Rust replacement | Rust | 366 |
+| [immich-app/immich](https://github.com/immich-app/immich) | High performance self-hosted photo and video management solution. | TypeScript | 120.9k |
 | [jakobhviid/verso](https://github.com/jakobhviid/verso) | Verso for Immich: a native app for your Immich library on the iPhone, the iPad, the Apple TV, the Mac and Linux, with phone backup and the… | Swift | 85 |
-| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | The Free Software Media System - Server Backend & API | C# | 60k |
+| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | The Free Software Media System - Server Backend & API | C# | 60.1k |
 | [k3s-io/k3s](https://github.com/k3s-io/k3s) | Lightweight Kubernetes | Go | 34.6k |
 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | Open Source Identity and Access Management For Modern Applications and Services | Java | 38.2k |
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | Production-Grade Container Scheduling and Management | Go | 129.3k |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | Production-Grade Container Scheduling and Management | Go | 128.9k |
 | [lonewolf-im/lonewolf](https://github.com/lonewolf-im/lonewolf) | XMPP with teeth | Rust | 128 |
-| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | A fancy self-hosted monitoring tool | JavaScript | 95.1k |
+| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | A fancy self-hosted monitoring tool | JavaScript | 95.2k |
 | [miniflux/v2](https://github.com/miniflux/v2) | Minimalist and opinionated feed reader | Go | 10k |
 | [nextcloud/server](https://github.com/nextcloud/server) | Nextcloud server, a safe home for all your data | PHP | 37.7k |
-| [nginx/nginx](https://github.com/nginx/nginx) | The official NGINX Open Source repository. | C | 34.2k |
-| [ngxson/esp32-usb-to-airprint](https://github.com/ngxson/esp32-usb-to-airprint) | Add AirPrint / AirScan support to your old printer, using just a cheap ESP32-S3 | C | 368 |
-| [nitrosend/nitromta](https://github.com/nitrosend/nitromta) | The open-source Amazon SES replacement. Built in Rust. | Rust | 127 |
-| [opentodoapp/opentodo](https://github.com/opentodoapp/opentodo) | Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app,… | TypeScript | 997 |
+| [nginx/nginx](https://github.com/nginx/nginx) | The official NGINX Open Source repository. | C | 34.4k |
+| [ngxson/esp32-usb-to-airprint](https://github.com/ngxson/esp32-usb-to-airprint) | Add AirPrint / AirScan support to your old printer, using just a cheap ESP32-S3 | C | 373 |
+| [nitrosend/nitromta](https://github.com/nitrosend/nitromta) | The open-source Amazon SES replacement. Built in Rust. | Rust | 126 |
+| [opentodoapp/opentodo](https://github.com/opentodoapp/opentodo) | Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app,… | TypeScript | 1.1k |
 | [opentofu/opentofu](https://github.com/opentofu/opentofu) | OpenTofu lets you declaratively manage your cloud infrastructure. | Go | 31.1k |
-| [oxydizer/rediwm](https://github.com/oxydizer/rediwm) | RediWM is a Wayland compositor written in Zig (OpenGL ES) that includes everything in one process | Zig | 258 |
-| [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | A community-supported supercharged document management system: scan, index and archive all your documents | Python | 48.9k |
-| [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) | A black hole for Internet advertisements | Shell | 62.3k |
-| [portainer/portainer](https://github.com/portainer/portainer) | Making Docker and Kubernetes management easy. | TypeScript | 38.9k |
-| [prusa3d/prusa-connect](https://github.com/prusa3d/prusa-connect) | Prusa Connect: a local server for your printers | Go | 345 |
-| [reason-machines/aspen](https://github.com/reason-machines/aspen) | A self-hostable Git server for agent-scale traffic: packs in object storage, per-branch history in Postgres. Pre-alpha. | Rust | 138 |
+| [oxydizer/rediwm](https://github.com/oxydizer/rediwm) | RediWM is a Wayland compositor written in Zig (OpenGL ES) that includes everything in one process | Zig | 261 |
+| [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | A community-supported supercharged document management system: scan, index and archive all your documents | Python | 49k |
+| [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) | A black hole for Internet advertisements | Shell | 62.4k |
+| [portainer/portainer](https://github.com/portainer/portainer) | Making Docker and Kubernetes management easy. | TypeScript | 39k |
+| [prusa3d/prusa-connect](https://github.com/prusa3d/prusa-connect) | Prusa Connect: a local server for your printers | Go | 355 |
+| [reason-machines/aspen](https://github.com/reason-machines/aspen) | A self-hostable Git server for agent-scale traffic: packs in object storage, per-branch history in Postgres. Pre-alpha. | Rust | 139 |
 | [rolottr/bambu-bar](https://github.com/rolottr/bambu-bar) | Native macOS, Windows & Linux (GNOME, KDE Plasma, Omarchy) menu bar & tray monitor for Bambu Lab 3D printers: progress, floating camera, de… | C# | 252 |
+| [seearms/keystone](https://github.com/seearms/keystone) | A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detection… | Python | 691 |
 | [serveroshq/panel](https://github.com/serveroshq/panel) | The open source ServerOS panel: one place to run the Linux servers you already own. | PHP | 1.3k |
-| [sol1560/captae](https://github.com/sol1560/captae) | Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants | Rust | 1.8k |
-| [sqlpxc/airhand](https://github.com/sqlpxc/airhand) | High-performance, low-latency remote desktop QUIC transport · hardware encoding and decoding · up to 120 fps Windows · macOS · Linux · Andr… | Rust | 2.2k |
-| [traefik/traefik](https://github.com/traefik/traefik) | The Cloud Native Application Proxy | Go | 65.9k |
+| [sol1560/captae](https://github.com/sol1560/captae) | Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants | Rust | 1.9k |
+| [sqlpxc/airhand](https://github.com/sqlpxc/airhand) | High-performance, low-latency remote desktop QUIC transport · hardware encoding and decoding · up to 120 fps Windows · macOS · Linux · Andr… | Rust | 2.3k |
+| [traefik/traefik](https://github.com/traefik/traefik) | The Cloud Native Application Proxy | Go | 66k |
 
 [Back to categories](#categories)
 
@@ -554,24 +561,24 @@ Observability, testing, and debugging tools.
 | [brendangregg/flamegraph](https://github.com/brendangregg/flamegraph) | Stack trace visualizer | Perl | 19.9k |
 | [confident-ai/deepeval](https://github.com/confident-ai/deepeval) | The LLM Evaluation Framework | Python | 19.9k |
 | [getsentry/sentry](https://github.com/getsentry/sentry) | Developer-first error tracking and performance monitoring | Python | 45.9k |
-| [grafana/grafana](https://github.com/grafana/grafana) | The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prome… | Go | 78.4k |
+| [grafana/grafana](https://github.com/grafana/grafana) | The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prome… | Go | 78.5k |
 | [grafana/k6](https://github.com/grafana/k6) | A modern load testing tool, using Go and JavaScript | Go | 32.5k |
 | [grafana/loki](https://github.com/grafana/loki) | Like Prometheus, but for logs. | Go | 29.3k |
 | [iovisor/bcc](https://github.com/iovisor/bcc) | BCC - Tools for BPF-based Linux IO analysis, networking, monitoring, and more | C | 22.8k |
 | [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | CNCF Jaeger, a Distributed Tracing Platform | Go | 23.5k |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open… | TypeScript | 38.1k |
-| [michidk/sidebyside](https://github.com/michidk/sidebyside) | Open one URL in Firefox, Chromium, Epiphany and more side by side, each a real browser in its own Linux VM running in WebAssembly in your t… | TypeScript | 145 |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open… | TypeScript | 38.2k |
+| [michidk/sidebyside](https://github.com/michidk/sidebyside) | Open one URL in Firefox, Chromium, Epiphany and more side by side, each a real browser in its own Linux VM running in WebAssembly in your t… | TypeScript | 153 |
 | [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | OpenTelemetry Collector | Go | 7.8k |
-| [prometheus/prometheus](https://github.com/prometheus/prometheus) | The Prometheus monitoring system and time series database. | Go | 68.1k |
-| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, Deep… | TypeScript | 27.9k |
-| [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | The pytest framework makes it easy to write small tests, yet scales to support complex functional testing | Python | 14.8k |
-| [replit/datacat](https://github.com/replit/datacat) | Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores data in PostgreSQL or ClickHouse. Accepts OpenTelemetry dat… | TypeScript | 635 |
+| [prometheus/prometheus](https://github.com/prometheus/prometheus) | The Prometheus monitoring system and time series database. | Go | 68.2k |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, Deep… | TypeScript | 28k |
+| [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | The pytest framework makes it easy to write small tests, yet scales to support complex functional testing | Python | 14.9k |
+| [replit/datacat](https://github.com/replit/datacat) | Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores data in PostgreSQL or ClickHouse. Accepts OpenTelemetry dat… | TypeScript | 640 |
 | [rr-debugger/rr](https://github.com/rr-debugger/rr) | Record and Replay Framework | C++ | 10.8k |
 | [shanselman/gputaskman](https://github.com/shanselman/gputaskman) | A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights for NVIDIA, AMD, and Intel… | Python | 4k |
 | [signoz/signoz](https://github.com/signoz/signoz) | SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in o… | TypeScript | 32.8k |
-| [tracer-cloud/opensre](https://github.com/tracer-cloud/opensre) | The open-source agent for CI/CD reliability. | Python | 17.6k |
+| [tracer-cloud/opensre](https://github.com/tracer-cloud/opensre) | The open-source agent for CI/CD reliability. | Python | 18.2k |
 | [victoriametrics/victoriametrics](https://github.com/victoriametrics/victoriametrics) | VictoriaMetrics: fast, cost-effective monitoring solution and time series database | Go | 18.3k |
-| [vitest-dev/vitest](https://github.com/vitest-dev/vitest) | Next generation testing framework powered by Vite. | TypeScript | 17.6k |
+| [vitest-dev/vitest](https://github.com/vitest-dev/vitest) | Next generation testing framework powered by Vite. | TypeScript | 17.7k |
 | [winnin/farol](https://github.com/winnin/farol) | Know the risk of merging a pull request, and where it lives. Free, open-source CLI and GitHub Action: after your AI review, farol shows the… | TypeScript | 190 |
 
 [Back to categories](#categories)
@@ -594,14 +601,14 @@ Data engineering, pipelines, and analytics.
 | [dlt-hub/dlt](https://github.com/dlt-hub/dlt) | data load tool (dlt) is an open source Python library that makes data loading easy | Python | 6.2k |
 | [evidence-dev/evidence](https://github.com/evidence-dev/evidence) | Business intelligence as code: build fast, interactive data visualizations in SQL and markdown | TypeScript | 7.2k |
 | [fivetran/great_expectations](https://github.com/fivetran/great_expectations) | Always know what to expect from your data. | Python | 12k |
-| [hugues31/duckpad](https://github.com/hugues31/duckpad) | The data transformation tool the open-source community deserves. Build visual DuckDB pipelines in SQL or Python and trace a result cell bac… | Python | 311 |
+| [hugues31/duckpad](https://github.com/hugues31/duckpad) | The data transformation tool the open-source community deserves. Build visual DuckDB pipelines in SQL or Python and trace a result cell bac… | Python | 313 |
 | [jupyter/notebook](https://github.com/jupyter/notebook) | Jupyter Interactive Notebook | Jupyter Notebook | 13.5k |
 | [marimo-team/marimo](https://github.com/marimo-team/marimo) | A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git.… | Python | 23.9k |
 | [metabase/metabase](https://github.com/metabase/metabase) | The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data | Clojure | 50.8k |
-| [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, s… | Python | 50.7k |
+| [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, s… | Python | 50.8k |
 | [pola-rs/polars](https://github.com/pola-rs/polars) | Extremely fast Query Engine for DataFrames, written in Rust | Rust | 40.7k |
 | [streamlit/streamlit](https://github.com/streamlit/streamlit) | Streamlit — The agent-native framework for data apps and dashboards. | Python | 46.6k |
-| [surendrapandar/minilytics](https://github.com/surendrapandar/minilytics) | Opensource Revenue-first analytics for indie hackers & solo founders | TypeScript | 847 |
+| [surendrapandar/minilytics](https://github.com/surendrapandar/minilytics) | Opensource Revenue-first analytics for indie hackers & solo founders | TypeScript | 848 |
 
 [Back to categories](#categories)
 
@@ -611,34 +618,36 @@ Research tools, documentation, and learning resources.
 
 | Repository | Description | Language | Stars |
 | --- | --- | --- | --: |
-| [archivebox/archivebox](https://github.com/archivebox/archivebox) | Open source self-hosted web archiving. Takes URLs/browser history/bookmarks/Pocket/Pinboard/etc., saves HTML, JS, PDFs, media, and more... | Python | 29.1k |
-| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | An autonomous agent that conducts deep research on any data using any LLM providers | Python | 31k |
-| [axiommath/cfsg](https://github.com/axiommath/cfsg) | A Lean formalization of the Classification of Finite Simple Groups | Lean | 181 |
+| [archivebox/archivebox](https://github.com/archivebox/archivebox) | Open source self-hosted web archiving. Takes URLs/browser history/bookmarks/Pocket/Pinboard/etc., saves HTML, JS, PDFs, media, and more... | Python | 29.2k |
+| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | An autonomous agent that conducts deep research on any data using any LLM providers | Python | 31.1k |
+| [axiommath/cfsg](https://github.com/axiommath/cfsg) | A Lean formalization of the Classification of Finite Simple Groups | Lean | 182 |
 | [dbreunig/nesformer](https://github.com/dbreunig/nesformer) | An NES CPU compiled into the weights of a stock Qwen3.5 model | Python | 304 |
-| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. | Python | 380.1k |
+| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. | Python | 379.3k |
 | [freecodecamp/freecodecamp](https://github.com/freecodecamp/freecodecamp) | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | TypeScript | 459.9k |
 | [fursoy/fursoy-cpu](https://github.com/fursoy/fursoy-cpu) | 64-bit out-of-order superscalar RISC-V processor (RV64IMAFDV + Zba/Zbb) in SystemVerilog. Boots Linux 6.6.50 + BusyBox under Sv39 virtual m… | C++ | 70 |
 | [gildas-lormeau/singlefile](https://github.com/gildas-lormeau/singlefile) | Web Extension for saving a faithful copy of a complete web page in a single HTML file | JavaScript | 23.1k |
 | [hybridrobotics/supermimic](https://github.com/hybridrobotics/supermimic) | Humanoid whole-body motion tracking with one differentiable world model. | Python | 2.2k |
 | [ivarvong/lantern](https://github.com/ivarvong/lantern) | Animated, steppable code explainers. Zero-dependency TypeScript, SVG output, browser and Cloudflare Workers. | TypeScript | 252 |
 | [jgm/pandoc](https://github.com/jgm/pandoc) | Universal markup converter | Haskell | 47.2k |
-| [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | A complete computer science study plan to become a software engineer. | n/a | 365.3k |
+| [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | A complete computer science study plan to become a software engineer. | n/a | 365.4k |
 | [karpathy/nanogpt](https://github.com/karpathy/nanogpt) | The simplest, fastest repository for training/finetuning medium-sized GPTs. | Python | 65.3k |
 | [lexifina/global-law](https://github.com/lexifina/global-law) | The world's law in git: any provision, any country, any date, and the law that wrote each word. | HTML | 2.4k |
-| [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) | 交互式电子电路学堂：用可以动手拨弄的仿真学电路 | TypeScript | 1.2k |
+| [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) | 交互式电子电路学堂：用可以动手拨弄的仿真学电路 | TypeScript | 1.3k |
+| [luka0x12/lyra](https://github.com/luka0x12/lyra) | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SF… | Python | 1.4k |
 | [meta/docusaurus](https://github.com/meta/docusaurus) | Easy to maintain open source documentation websites. *(renamed from facebook/docusaurus)* | TypeScript | 66.8k |
 | [mkdocs/mkdocs](https://github.com/mkdocs/mkdocs) | Project documentation with Markdown. | Python | 22.6k |
-| [ossu/computer-science](https://github.com/ossu/computer-science) | Path to a free self-taught education in Computer Science! | HTML | 211.9k |
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs | Python | 502.7k |
-| [rasbt/llms-from-scratch](https://github.com/rasbt/llms-from-scratch) | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step | Jupyter Notebook | 109.5k |
+| [ossu/computer-science](https://github.com/ossu/computer-science) | Path to a free self-taught education in Computer Science! | HTML | 212.2k |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs | Python | 503k |
+| [rasbt/llms-from-scratch](https://github.com/rasbt/llms-from-scratch) | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step | Jupyter Notebook | 109.6k |
 | [rust-lang/mdbook](https://github.com/rust-lang/mdbook) | Create book from markdown files. Like Gitbook but implemented in Rust | Rust | 22.3k |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with th… | n/a | 546.6k |
-| [skild-ai/steel](https://github.com/skild-ai/steel) | A lightweight, scaleable rigid-body physics solver | Python | 297 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with th… | n/a | 547.6k |
+| [skild-ai/steel](https://github.com/skild-ai/steel) | An agent-friendly, scaleable rigid-body physics solver | Python | 328 |
 | [squidfunk/mkdocs-material](https://github.com/squidfunk/mkdocs-material) | Documentation that simply works | Python | 27.7k |
 | [stanford-oval/storm](https://github.com/stanford-oval/storm) | An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations. | Python | 32k |
-| [tldr-pages/tldr](https://github.com/tldr-pages/tldr) | Collaborative cheatsheets for console commands . | Markdown | 64.3k |
+| [tldr-pages/tldr](https://github.com/tldr-pages/tldr) | Collaborative cheatsheets for console commands . | Markdown | 64.4k |
 | [typst/typst](https://github.com/typst/typst) | A markup-based typesetting system that is powerful and easy to learn. | Rust | 57.7k |
-| [vaibhaav-tiwari/deepseek-v3-jax](https://github.com/vaibhaav-tiwari/deepseek-v3-jax) | DeepSeek V3 (MLA, DeepSeekMoE, aux-loss-free balancing, MTP) in ~200 lines of pure JAX, trained on a MacBook Air. | Python | 285 |
+| [vaibhaav-tiwari/deepseek-v3-jax](https://github.com/vaibhaav-tiwari/deepseek-v3-jax) | DeepSeek V3 (MLA, DeepSeekMoE, aux-loss-free balancing, MTP) in ~200 lines of pure JAX, trained on a MacBook Air. | Python | 287 |
+| [weavon/weavon](https://github.com/weavon/weavon) | Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAs… | Rust | 278 |
 | [zotero/zotero](https://github.com/zotero/zotero) | Zotero is a free, easy-to-use tool to help you collect, organize, annotate, cite, and share your research sources. | JavaScript | 16.1k |
 
 [Back to categories](#categories)
@@ -650,53 +659,53 @@ Handy command-line tools and small utilities.
 | Repository | Description | Language | Stars |
 | --- | --- | --- | --: |
 | [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) | A smarter cd command. Supports all major shells. | Rust | 41k |
-| [anomalyco/hex](https://github.com/anomalyco/hex) | Local voice dictation for mac, windows and linux | Rust | 9.5k |
-| [anomalyco/hokum](https://github.com/anomalyco/hokum) | Notifications for Wayland that look like they belong on a computer from this decade. Drawn with Rune. | Rust | 263 |
+| [anomalyco/hex](https://github.com/anomalyco/hex) | Local voice dictation for mac, windows and linux | Rust | 9.7k |
+| [anomalyco/hokum](https://github.com/anomalyco/hokum) | Notifications for Wayland that look like they belong on a computer from this decade. Drawn with Rune. | Rust | 265 |
 | [aristocratos/btop](https://github.com/aristocratos/btop) | A monitor of resources | C++ | 35.6k |
 | [arjun-ingole/hop](https://github.com/arjun-ingole/hop) | Install Linux next to Windows without a USB stick | PowerShell | 2.2k |
-| [atuinsh/atuin](https://github.com/atuinsh/atuin) | Shell history and AI agent sessions, searchable, resumable and synced across machines | Rust | 32.8k |
-| [avaneesh-inamdar/stream-tube-desktop](https://github.com/avaneesh-inamdar/stream-tube-desktop) | Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in | Rust | 2.1k |
-| [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. | Rust | 1.8k |
-| [brmmm3/zar-rs](https://github.com/brmmm3/zar-rs) | High-performance archive(r) written in Rust with lanuage bindings for C, C++, C#, Go, Java, Python, Lua and node.js | Rust | 83 |
-| [burntsushi/ripgrep](https://github.com/burntsushi/ripgrep) | ripgrep recursively searches directories for a regex pattern while respecting your gitignore | Rust | 70.7k |
-| [chanke17/kurocat](https://github.com/chanke17/kurocat) | KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·U… | C++ | 979 |
+| [atuinsh/atuin](https://github.com/atuinsh/atuin) | Shell history and AI agent sessions, searchable, resumable and synced across machines | Rust | 32.9k |
+| [avaneesh-inamdar/stream-tube-desktop](https://github.com/avaneesh-inamdar/stream-tube-desktop) | Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in | Rust | 2.2k |
+| [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. | Rust | 1.9k |
+| [brmmm3/zar-rs](https://github.com/brmmm3/zar-rs) | High-performance archive(r) written in Rust with lanuage bindings for C, C++, C#, Go, Java, Python, Lua and node.js | Rust | 91 |
+| [burntsushi/ripgrep](https://github.com/burntsushi/ripgrep) | ripgrep recursively searches directories for a regex pattern while respecting your gitignore | Rust | 70.8k |
+| [chanke17/kurocat](https://github.com/chanke17/kurocat) | KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·U… | C++ | 1k |
 | [charmbracelet/gum](https://github.com/charmbracelet/gum) | A tool for glamorous shell scripts | Go | 24.8k |
-| [clementtsang/bottom](https://github.com/clementtsang/bottom) | Yet another cross-platform graphical process/system monitor. | Rust | 14.4k |
-| [devicedaw/device](https://github.com/devicedaw/device) | A cross-platform digital audio workstation with a real-time C++ engine and a GPU-drawn Rust interface. | Rust | 258 |
-| [djyde/dalibre](https://github.com/djyde/dalibre) | A lightweight Calibre alternative | Go | 433 |
-| [eza-community/eza](https://github.com/eza-community/eza) | A modern alternative to ls | Rust | 24.2k |
-| [ffmpeg/ffmpeg](https://github.com/ffmpeg/ffmpeg) | Mirror of https://git.ffmpeg.org/ffmpeg.git | C | 68.7k |
-| [heydeer/slimdeer](https://github.com/heydeer/slimdeer) | Smaller images, same picture. Compress PNGs to PNG or WebP with automatic quality. PNG output is 8–12% smaller than TinyPNG at equal qualit… *(renamed from heydeer/pngdeer)* | Rust | 600 |
+| [clementtsang/bottom](https://github.com/clementtsang/bottom) | Yet another cross-platform graphical process/system monitor. | Rust | 14.5k |
+| [devicedaw/device](https://github.com/devicedaw/device) | A cross-platform digital audio workstation with a real-time C++ engine and a GPU-drawn Rust interface. | Rust | 275 |
+| [djyde/dalibre](https://github.com/djyde/dalibre) | A lightweight Calibre alternative | Go | 438 |
+| [eza-community/eza](https://github.com/eza-community/eza) | A modern alternative to ls | Rust | 24.3k |
+| [ffmpeg/ffmpeg](https://github.com/ffmpeg/ffmpeg) | Mirror of https://git.ffmpeg.org/ffmpeg.git | C | 68.9k |
+| [heydeer/slimdeer](https://github.com/heydeer/slimdeer) | Smaller images, same picture. Compress PNGs to PNG or WebP with automatic quality. PNG output is 8–12% smaller than TinyPNG at equal qualit… *(renamed from heydeer/pngdeer)* | Rust | 602 |
 | [htop-dev/htop](https://github.com/htop-dev/htop) | htop - an interactive process viewer | C | 8.5k |
-| [hugo-dz/spritefusion-sprite-normals](https://github.com/hugo-dz/spritefusion-sprite-normals) | A tool to generate normal maps from any sprite and animated sprite sheet. | Rust | 879 |
-| [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) | Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM). | Python | 3.2k |
+| [hugo-dz/spritefusion-sprite-normals](https://github.com/hugo-dz/spritefusion-sprite-normals) | A tool to generate normal maps from any sprite and animated sprite sheet. | Rust | 882 |
+| [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) | Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM). | Python | 3.3k |
 | [imagemagick/imagemagick](https://github.com/imagemagick/imagemagick) | ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and of… | C | 18k |
 | [johncassil/dontallow](https://github.com/johncassil/dontallow) | Auto-dismiss the macOS 'Allow X to find devices on local networks?' prompt. Presses Don't Allow for you, zero CPU idle, survives reboots. | Swift | 100 |
 | [jqlang/jq](https://github.com/jqlang/jq) | Command-line JSON processor | C | 36.6k |
-| [junegunn/fzf](https://github.com/junegunn/fzf) | A command-line fuzzy finder | Go | 84.7k |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | A command-line fuzzy finder | Go | 84.8k |
 | [justrach/nanolight](https://github.com/justrach/nanolight) | A ⌘Space launcher for the Mac, drawn by nanoui: apps, math, Google suggestions with results in the panel, Grok and X | Zig | 410 |
 | [koalaman/shellcheck](https://github.com/koalaman/shellcheck) | ShellCheck, a static analysis tool for shell scripts | Haskell | 40.4k |
-| [krisgfx9/wireless-device-battery-monitor](https://github.com/krisgfx9/wireless-device-battery-monitor) | Windows 10/11 tray app showing battery levels of wireless mice, headsets, keyboards and controllers without vendor software. *(vault note)* *(repository unavailable)* | n/a | n/a |
-| [lemxy/winrust](https://github.com/lemxy/winrust) | Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe. | Rust | 2.1k |
-| [lishuangqiang/mixbar](https://github.com/lishuangqiang/mixbar) | Per-app volume mixer for macOS — no driver, no account. Built on Core Audio Process Tap. | Swift | 367 |
+| [krisgfx9/wireless-device-battery-monitor](https://github.com/krisgfx9/wireless-device-battery-monitor) | Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor… | C++ | 6.3k |
+| [lemxy/winrust](https://github.com/lemxy/winrust) | Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe. | Rust | 2.2k |
+| [lishuangqiang/mixbar](https://github.com/lishuangqiang/mixbar) | Per-app volume mixer for macOS — no driver, no account. Built on Core Audio Process Tap. | Swift | 371 |
 | [lonthq/overtone-captions](https://github.com/lonthq/overtone-captions) | Reliable transcription, with captions cut for every screen shape from one file. An open caption format, a video.js plugin with style packs,… | TypeScript | 62 |
-| [mikefarah/yq](https://github.com/mikefarah/yq) | yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor | Go | 16.4k |
-| [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | OBS Studio - Free and open source software for live streaming and screen recording | C | 80.4k |
-| [os6/nospeaker](https://github.com/os6/nospeaker) | make your macbook's trackpad talk using its haptic motor | Swift | 2.1k |
-| [sharkdp/bat](https://github.com/sharkdp/bat) | A cat(1) clone with wings. | Rust | 61.7k |
+| [mikefarah/yq](https://github.com/mikefarah/yq) | yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor | Go | 16.5k |
+| [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | OBS Studio - Free and open source software for live streaming and screen recording | C | 80.5k |
+| [os6/nospeaker](https://github.com/os6/nospeaker) | make your macbook's trackpad talk using its haptic motor | Swift | 2.2k |
+| [sharkdp/bat](https://github.com/sharkdp/bat) | A cat(1) clone with wings. | Rust | 61.8k |
 | [sharkdp/fd](https://github.com/sharkdp/fd) | A simple, fast and user-friendly alternative to 'find' | Rust | 45.4k |
-| [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine) | A command-line benchmarking tool | Rust | 29.4k |
-| [simpsoka/zigzag](https://github.com/simpsoka/zigzag) | Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create des… | Rust | 1.3k |
-| [starship/starship](https://github.com/starship/starship) | The minimal, blazing-fast, and infinitely customizable prompt for any shell! | Rust | 61.1k |
+| [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine) | A command-line benchmarking tool | Rust | 29.5k |
+| [simpsoka/zigzag](https://github.com/simpsoka/zigzag) | Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create des… | Rust | 1.4k |
+| [starship/starship](https://github.com/starship/starship) | The minimal, blazing-fast, and infinitely customizable prompt for any shell! | Rust | 61.2k |
 | [tealdeer-rs/tealdeer](https://github.com/tealdeer-rs/tealdeer) | A very fast implementation of tldr in Rust. | Rust | 6.7k |
 | [th0rgal/satmux](https://github.com/th0rgal/satmux) | Accelerate high-latency GEO inflight Wi-Fi via warm BBR TCP multiplexing + 1-RTT Ground-TLS + zlib (zero dependencies) | Python | 1.4k |
 | [tmux/tmux](https://github.com/tmux/tmux) | tmux source code | C | 50.8k |
-| [wquguru/cicada](https://github.com/wquguru/cicada) | 知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream,… | Swift | 4.1k |
+| [wquguru/cicada](https://github.com/wquguru/cicada) | 知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream,… | Swift | 4.2k |
 | [xampprocky/tokei](https://github.com/xampprocky/tokei) | Count your code, quickly. | Rust | 15.2k |
-| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | A feature-rich command-line audio/video downloader | Python | 212.4k |
-| [zellij-org/zellij](https://github.com/zellij-org/zellij) | A terminal workspace with batteries included | Rust | 36.4k |
-| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课… | Python | 21k |
-| [zigaowang/zigzag](https://github.com/zigaowang/zigzag) | Feels great. Weighs nothing. The lightweight browser for Mac. | Swift | 402 |
+| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | A feature-rich command-line audio/video downloader | Python | 212.9k |
+| [zellij-org/zellij](https://github.com/zellij-org/zellij) | A terminal workspace with batteries included | Rust | 36.5k |
+| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课… | Python | 22.1k |
+| [zigaowang/zigzag](https://github.com/zigaowang/zigzag) | Feels great. Weighs nothing. The lightweight browser for Mac. | Swift | 407 |
 
 [Back to categories](#categories)
 
@@ -707,11 +716,11 @@ Projects for digital independence and long-term personal infrastructure.
 | Repository | Description | Language | Stars |
 | --- | --- | --- | --: |
 | [anonaddy/anonaddy](https://github.com/anonaddy/anonaddy) | Anonymous email forwarding | PHP | 5k |
-| [appflowy-io/appflowy](https://github.com/appflowy-io/appflowy) | Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control… | Dart | 79.9k |
+| [appflowy-io/appflowy](https://github.com/appflowy-io/appflowy) | Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control… | Dart | 80k |
 | [beemdevelopment/aegis](https://github.com/beemdevelopment/aegis) | A free, secure and open source app for Android to manage your 2-step verification tokens. | Java | 13.7k |
 | [element-hq/synapse](https://github.com/element-hq/synapse) | Synapse: Matrix homeserver written in Python/Twisted + Rust | Python | 4.8k |
 | [ely-open-source/elyoffice](https://github.com/ely-open-source/elyoffice) | Ely Office: offline-first desktop apps in Rust and GPUI | Rust | 1.9k |
-| [ente/ente](https://github.com/ente/ente) | End-to-end encrypted cloud for everything. | Dart | 30.7k |
+| [ente/ente](https://github.com/ente/ente) | End-to-end encrypted cloud for everything. | Dart | 30.8k |
 | [immortal-protocols/lastbook](https://github.com/immortal-protocols/lastbook) | Offline knowledge AI, maps and videos for survival and rebuilding | Python | 3.2k |
 | [kiwix/kiwix-tools](https://github.com/kiwix/kiwix-tools) | Command line Kiwix tools: kiwix-serve, kiwix-manage, ... | C++ | 1k |
 | [kovidgoyal/calibre](https://github.com/kovidgoyal/calibre) | The official source code repository for the calibre ebook manager | Python | 26.6k |
@@ -728,10 +737,10 @@ Projects for digital independence and long-term personal infrastructure.
 | [simple-login/app](https://github.com/simple-login/app) | The SimpleLogin back-end and web app | Python | 7.2k |
 | [standardnotes/app](https://github.com/standardnotes/app) | Think fearlessly with end-to-end encrypted notes and files. For issues, visit https://standardnotes.com/forum or https://standardnotes.com/… | TypeScript | 6.7k |
 | [thunderbird/thunderbird-android](https://github.com/thunderbird/thunderbird-android) | Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail) | Kotlin | 14.3k |
-| [toeverything/affine](https://github.com/toeverything/affine) | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating… | TypeScript | 81.7k |
+| [toeverything/affine](https://github.com/toeverything/affine) | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating… | TypeScript | 82.4k |
 | [tutao/tutanota](https://github.com/tutao/tutanota) | Tuta is an email service with a strong focus on security and privacy that lets you encrypt emails, contacts and calendar entries on all you… | TypeScript | 8.2k |
 | [twofas/2fas-android](https://github.com/twofas/2fas-android) | Source code for 2FAS Auth Android app | Kotlin | 1.6k |
-| [yetone/rewind-for-x](https://github.com/yetone/rewind-for-x) | Chrome extension: look back at posts that scrolled past on your X home timeline | JavaScript | 456 |
+| [yetone/rewind-for-x](https://github.com/yetone/rewind-for-x) | Chrome extension: look back at posts that scrolled past on your X home timeline | JavaScript | 458 |
 
 [Back to categories](#categories)
 

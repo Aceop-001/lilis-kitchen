@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-03T05:33:43+05:30",
+ "metadata_refreshed": "2026-12-05T07:46:25+05:30",
  "category": "💾 Databases, storage, backups, and synchronization",
  "category_id": "08-databases-storage-backups-and-synchronization",
- "repo_count": 21,
+ "repo_count": 22,
  "repositories": [
   {
    "name": "benbjohnson/litestream",
@@ -39,7 +39,7 @@
    "description": "ClickHouse® is a real-time analytics database management system",
    "description_source": "github",
    "language": "C++",
-   "stars": 51300,
+   "stars": 51400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -51,7 +51,7 @@
    "description": "DuckDB is a high-performance analytical database system",
    "description_source": "github",
    "language": "C++",
-   "stars": 43600,
+   "stars": 43700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -60,7 +60,7 @@
    "url": "https://github.com/infino-ai/infino",
    "category": "💾 Databases, storage, backups, and synchronization",
    "category_id": "08-databases-storage-backups-and-synchronization",
-   "description": "Search library with full-text, vector and SQL indexes inside Parquet. ~2× faster than Lucene on top-k.",
+   "description": "Retrieval library for agents. Full-text, vector, graph, and SQL indexes, stored on Parquet.",
    "description_source": "github",
    "language": "Rust",
    "stars": 198,
@@ -75,7 +75,7 @@
    "description": "A fast, multi-threaded Redis® and Valkey alternative written in Rust: drop-in compatible, with full-text and vector search built in",
    "description_source": "github",
    "language": "Rust",
-   "stars": 1800,
+   "stars": 2000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -123,7 +123,7 @@
    "description": "Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don't work with pull requests on github. To contribute, please see https://wiki.postgresql.org/wiki/Submitting_a_Patch",
    "description_source": "github",
    "language": "C",
-   "stars": 23000,
+   "stars": 23100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -147,7 +147,7 @@
    "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
    "description_source": "github",
    "language": "C",
-   "stars": 77900,
+   "stars": 78000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -159,7 +159,7 @@
    "description": "Fast, secure, efficient backup program",
    "description_source": "github",
    "language": "Go",
-   "stars": 37600,
+   "stars": 37700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +195,7 @@
    "description": "Official Git mirror of the SQLite source tree",
    "description_source": "github",
    "language": "C",
-   "stars": 11200,
+   "stars": 11300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -207,7 +207,7 @@
    "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 115800,
+   "stars": 115900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -219,7 +219,7 @@
    "description": "Open Source Continuous File Synchronization",
    "description_source": "github",
    "language": "Go",
-   "stars": 91200,
+   "stars": 91300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -231,7 +231,7 @@
    "description": "libSQL is a fork of SQLite that is both Open Source, and Open Contributions.",
    "description_source": "github",
    "language": "C",
-   "stars": 17400,
+   "stars": 17500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -248,6 +248,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "welcome-to-the-sunny-side/misa77",
+   "url": "https://github.com/welcome-to-the-sunny-side/misa77",
+   "category": "💾 Databases, storage, backups, and synchronization",
+   "category_id": "08-databases-storage-backups-and-synchronization",
+   "description": "A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decompression than LZ4 and zstd at equivalent ratios.",
+   "description_source": "github",
+   "language": "C++",
+   "stars": 472,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "zabaca/peat",
    "url": "https://github.com/zabaca/peat",
    "category": "💾 Databases, storage, backups, and synchronization",
@@ -255,7 +267,7 @@
    "description": "Peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 173,
+   "stars": 192,
    "archived": false,
    "metadata_status": "live"
   }
