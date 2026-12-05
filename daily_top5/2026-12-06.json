@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-06",
+ "source": "Lili daily Top 5 (checked: GitHub search API, GitHub repo/release/readme API, HN Show HN via Algolia; failed: Reddit JSON API returned 403; Threads/X not checked this run)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "eunomia-bpf/ebpfos",
+   "category": "Operating systems and kernel research",
+   "url": "https://github.com/eunomia-bpf/ebpfos",
+   "one_liner": "Compiles Linux's own C source into verifier-checked eBPF components so the running kernel can replace any function per process tree, cgroup or object.",
+   "created_or_released": "2026-12-01",
+   "date_type": "repo creation date (v0.1.0 released same day)",
+   "discovery_case": "new repository",
+   "license": "GPL-2.0",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-05",
+   "usefulness": 7,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "Research-grade; README's coverage figures (66-70% verifier pass, ~91.5% live-replaceable) are author claims",
+    "Targets a specific Linux version; not production-ready"
+   ],
+   "metrics": {
+    "stars": 332,
+    "forks": 14,
+    "observed": "2026-12-06 05:07 IST"
+   },
+   "unverified": [
+    "function coverage percentages",
+    "performance overhead"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "vercel-labs/tui",
+   "category": "Developer tools and terminal UI",
+   "url": "https://github.com/vercel-labs/tui",
+   "one_liner": "TypeScript library for terminal apps that runs on Node.js 24+ and compiles to a single native executable via scriptc.",
+   "created_or_released": "2026-12-05",
+   "date_type": "repo creation date (v0.2.0/v0.2.1 released same day)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-05",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Labeled experimental by Vercel Labs; API will change before 1.0",
+    "Alternatives: Ink, Bubble Tea (Go), Ratatui (Rust)"
+   ],
+   "metrics": {
+    "stars": 328,
+    "forks": 11,
+    "observed": "2026-12-06 05:07 IST"
+   },
+   "unverified": [
+    "native compile performance claims"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "andylizf/open-daytona",
+   "category": "AI agents infrastructure and sandboxing",
+   "url": "https://github.com/andylizf/open-daytona",
+   "one_liner": "Self-hosted agent sandboxes for RL on Slurm clusters using rootless gVisor, no Docker or root, driven by the unmodified Daytona Python SDK.",
+   "created_or_released": "2026-11-29",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-03",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Niche: aimed at HPC/Slurm research clusters",
+    "Single-maintainer academic project; Daytona SDK compatibility only tested on listed versions"
+   ],
+   "metrics": {
+    "stars": 281,
+    "forks": 13,
+    "observed": "2026-12-06 05:07 IST"
+   },
+   "unverified": [
+    "fidelity versus hosted Daytona at scale"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "HappyFox001/CleanJepa",
+   "category": "Machine learning research",
+   "url": "https://github.com/HappyFox001/CleanJepa",
+   "one_liner": "Minimal pure-PyTorch implementations of JEPA and latent world models (I-JEPA, V-JEPA, DINO-WM, LeWM, LpWM) for researchers.",
+   "created_or_released": "2026-12-04",
+   "date_type": "release date (v0.2.0)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-05",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Reimplementations; results versus original papers not verified",
+    "Very young (repo created 2026-11-30)"
+   ],
+   "metrics": {
+    "stars": 403,
+    "forks": 34,
+    "observed": "2026-12-06 05:07 IST"
+   },
+   "unverified": [
+    "reproduction accuracy versus official implementations"
+   ]
+  }
+ ]
+}
