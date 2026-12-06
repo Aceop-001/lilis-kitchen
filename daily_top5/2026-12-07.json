@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-07",
+ "source": "Lili daily Top 5 (checked: GitHub search API, GitHub repo/release/readme API, HN Show HN via Algolia; failed: Reddit JSON API returned 403; Threads/X not checked this run)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "google-deepmind/formal-papers",
+   "category": "Formal verification and AI for math",
+   "url": "https://github.com/google-deepmind/formal-papers",
+   "one_liner": "Open collection of AI-generated, machine-checked Lean 4 formalizations of math/CS papers, built on a shared library (PaperLib) with axiom-tracked 'megatheorems'.",
+   "created_or_released": "2026-12-04",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-05",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "README explicitly warns to 'expect mistakes'; formalizations are AI-generated and less curated than Mathlib",
+    "Megatheorems are backed by axioms, so some results depend on unproved statements",
+    "Niche audience (Lean/formal methods); alternatives: Mathlib, cslib"
+   ],
+   "metrics": {
+    "stars": 856,
+    "forks": 91,
+    "observed": "2026-12-07 05:11 IST"
+   },
+   "unverified": [
+    "number of papers formalized",
+    "correctness of individual formalizations"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "MiniMax-AI/MFlashKV",
+   "category": "AI inference infrastructure (GPU-to-NVMe I/O)",
+   "url": "https://github.com/MiniMax-AI/MFlashKV",
+   "one_liner": "C++17 library letting GPU (CUDA SM90+) and Ascend 950 kernels read/write 4 KiB NVMe SSD blocks directly via per-link queue pairs, aimed at KV-cache offload.",
+   "created_or_released": "2026-12-05",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-06",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Requires Hopper-class GPUs with DOCA GPUNetIO/RoCEv2 or Ascend 950 hardware",
+    "No GitHub releases yet; repo days old",
+    "Alternatives: NVIDIA GPUDirect Storage, BaM"
+   ],
+   "metrics": {
+    "stars": 246,
+    "forks": 18,
+    "observed": "2026-12-07 05:11 IST"
+   },
+   "unverified": [
+    "performance figures in the bundled paper"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "xikhar/pixelcore",
+   "category": "Agent skills and creative tools",
+   "url": "https://github.com/xikhar/pixelcore",
+   "one_liner": "Agent Skill plus a zero-dependency WebGL2 engine that composes lit, layered, animated pixel art (games, loops, stills) from primitives instead of sprite sheets.",
+   "created_or_released": "2026-12-05",
+   "date_type": "release date (v0.2.0; repo created 2026-12-04)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-05",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Output quality depends on the driving agent/model",
+    "Very young (two releases in two days)",
+    "Alternatives: Aseprite, PixelLab (proprietary)"
+   ],
+   "metrics": {
+    "stars": 792,
+    "forks": 73,
+    "observed": "2026-12-07 05:11 IST"
+   },
+   "unverified": [
+    "gallery reproducibility from short briefs"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "igorsyrbu/openboard",
+   "category": "Productivity / native macOS apps",
+   "url": "https://github.com/igorsyrbu/openboard",
+   "one_liner": "Small native macOS (Swift) single-user project manager with Kanban/List views, local single-file storage, JSON export and an agent command for AI agents.",
+   "created_or_released": "2026-12-04",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-04",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "macOS only",
+    "Single maintainer, created 2026-12-04; no activity since that day",
+    "Alternatives: Plane, Taiga, Things/OmniFocus (proprietary)"
+   ],
+   "metrics": {
+    "stars": 287,
+    "forks": 60,
+    "observed": "2026-12-07 05:11 IST"
+   },
+   "unverified": [
+    "3.6 MB app size and idle CPU/memory figures are author-measured"
+   ]
+  }
+ ]
+}
