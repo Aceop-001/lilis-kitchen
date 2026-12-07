@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-08",
+ "source": "Lili daily Top 5 (checked: GitHub search API, GitHub repo/release/readme API, GitHub trending, HN Show HN via Algolia; failed: Reddit JSON API returned 403 for r/opensource, r/selfhosted, r/LocalLLaMA, r/programming; X not checked this run)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "sai2fast/zword",
+   "category": "Reverse engineering / agent tooling",
+   "url": "https://github.com/sai2fast/zword",
+   "one_liner": "Rust reverse-engineering engine with a CLI (zword) and a shared MCP server (zword-mcp) that finds functions, follows references and decompiles executables, libraries, firmware and app packages to typed C, with byte-level evidence.",
+   "created_or_released": "2026-12-07",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-07",
+   "usefulness": 8,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Created 2026-12-07 with only 4 commits; no releases yet",
+    "Single maintainer; decompiler accuracy vs mature tools is unproven",
+    "Alternatives: Ghidra (+GhidraMCP), radare2/rizin, Binary Ninja (proprietary)"
+   ],
+   "metrics": {
+    "stars": 363,
+    "forks": 38,
+    "observed": "2026-12-08 05:11 IST"
+   },
+   "unverified": [
+    "README benchmark and speed claims",
+    "breadth of supported formats/architectures"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "Aditya1404Sal/wasmdroid",
+   "category": "Emulation / WebAssembly",
+   "url": "https://github.com/Aditya1404Sal/wasmdroid",
+   "one_liner": "Runs Android 17 (LineageOS 24) in a browser tab on a real Linux kernel compiled to WebAssembly (unkernel fork), with an arm64 JIT to Wasm and virgl rendering on WebGL2.",
+   "created_or_released": "2026-12-06",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-07",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Downloads ~620 MB before start (900 MB system image)",
+    "Builds on pithings/unkernel; mostly a demo, not a daily-use Android runtime",
+    "Alternatives: Android Emulator, Waydroid, Redroid"
+   ],
+   "metrics": {
+    "stars": 257,
+    "forks": 26,
+    "observed": "2026-12-08 05:11 IST"
+   },
+   "unverified": [
+    "performance and app compatibility in the browser"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "HKUDS/Game-Anything",
+   "category": "AI education / game generation",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "one_liner": "Agent-driven toolkit from HKUDS that turns any learning topic into a playable interactive game, with a GameHub to play and share results.",
+   "created_or_released": "2026-12-06",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-07",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Game quality depends on the underlying LLM/agent and API access",
+    "Needs Node.js 20.10+ and Python 3.10+",
+    "Alternatives: Rosebud AI, generic coding agents prompted to build games"
+   ],
+   "metrics": {
+    "stars": 2324,
+    "forks": 225,
+    "observed": "2026-12-08 05:11 IST"
+   },
+   "unverified": [
+    "learning effectiveness of generated games"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "d3xvn/pawn",
+   "category": "ML research / chess",
+   "url": "https://github.com/d3xvn/pawn",
+   "one_liner": "0.94M-parameter searchless chess transformer (one forward pass per move) trained in ~10 hours on a MacBook from Lichess Stockfish evals, reported at 74.6% on DeepMind's 10,000-puzzle benchmark.",
+   "created_or_released": "2026-12-06",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-06",
+   "usefulness": 5,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Research/demo project; only 3 commits and no activity since 2026-12-06",
+    "Weaker than DeepMind's 9M searchless model (85.5% per README)",
+    "Alternatives: Stockfish, Leela Chess Zero, DeepMind searchless_chess"
+   ],
+   "metrics": {
+    "stars": 289,
+    "forks": 30,
+    "observed": "2026-12-08 05:11 IST"
+   },
+   "unverified": [
+    "74.6% puzzle score",
+    "~2109 Elo vs Stockfish 19 at fixed strength"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "suyash-singh101/fast-dpdfnet",
+   "category": "Audio / speech enhancement inference",
+   "url": "https://github.com/suyash-singh101/fast-dpdfnet",
+   "one_liner": "Offline ONNX graph optimization plus chunked/batched inference for Ceva-IP's DPDFNet causal speech denoiser, targeting much lower CPU use on servers and desktops with a numpy+onnxruntime runtime.",
+   "created_or_released": "2026-12-05",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active",
+   "last_activity": "2026-12-06",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Optimization layer for one model (DPDFNet), not a general denoiser",
+    "Chunking (40-100 ms) adds latency vs 10 ms frames",
+    "Alternatives: official DPDFNet, RNNoise, DeepFilterNet"
+   ],
+   "metrics": {
+    "stars": 379,
+    "forks": 28,
+    "observed": "2026-12-08 05:11 IST"
+   },
+   "unverified": [
+    "68-84% CPU reduction and 'identical audio' claims"
+   ]
+  }
+ ]
+}
