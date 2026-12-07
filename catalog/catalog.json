@@ -2,8 +2,8 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-06T05:39:45+05:30",
- "repo_count": 501,
+ "metadata_refreshed": "2026-12-07T05:43:00+05:30",
+ "repo_count": 505,
  "category_count": 17,
  "repositories": [
   {
@@ -26,7 +26,7 @@
    "description": "Browser Use: open source browser agent infrastructure",
    "description_source": "github",
    "language": "Python",
-   "stars": 122800,
+   "stars": 122900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -38,7 +38,7 @@
    "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
    "description_source": "github",
    "language": "Go",
-   "stars": 262,
+   "stars": 264,
    "archived": false,
    "metadata_status": "live"
   },
@@ -50,7 +50,7 @@
    "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
    "description_source": "github",
    "language": "Python",
-   "stars": 61500,
+   "stars": 61600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -74,7 +74,7 @@
    "description": "iOS simulators for AI agents, on Linux VMs (No GPU).",
    "description_source": "github",
    "language": "Rust",
-   "stars": 694,
+   "stars": 697,
    "archived": false,
    "metadata_status": "live"
   },
@@ -98,7 +98,7 @@
    "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
    "description_source": "github",
    "language": "Go",
-   "stars": 3100,
+   "stars": 3200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -170,7 +170,7 @@
    "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 1000,
+   "stars": 1100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -230,7 +230,7 @@
    "description": "Open-source generalist game agent claimed to complete full-length AAA games in real time, with model weights, dataset and technical report.",
    "description_source": "vault_note",
    "language": "Python",
-   "stars": 659,
+   "stars": 932,
    "archived": false,
    "metadata_status": "live"
   },
@@ -350,7 +350,7 @@
    "description": "A browser built for agents - no focus stealing, a tiny footprint, all tabs in one view.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 307,
+   "stars": 308,
    "archived": false,
    "metadata_status": "live"
   },
@@ -374,7 +374,7 @@
    "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
    "description_source": "github",
    "language": "Python",
-   "stars": 21500,
+   "stars": 21600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -422,7 +422,7 @@
    "description": "Computer use CLI for AI agents",
    "description_source": "github",
    "language": "Rust",
-   "stars": 28200,
+   "stars": 28300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -434,7 +434,7 @@
    "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
    "description_source": "github",
    "language": "Kotlin",
-   "stars": 10800,
+   "stars": 10900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -482,7 +482,7 @@
    "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 158200,
+   "stars": 158300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -494,7 +494,7 @@
    "description": "Public repository for Agent Skills",
    "description_source": "github",
    "language": "Python",
-   "stars": 204800,
+   "stars": 205100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -530,7 +530,7 @@
    "description": "Turn one image of anything into a 3D sculpt measured against that image: registered views, map-fitting passes, Blender replay and timelapse. A skill for coding agents.",
    "description_source": "github",
    "language": "Python",
-   "stars": 509,
+   "stars": 548,
    "archived": false,
    "metadata_status": "live"
   },
@@ -554,7 +554,7 @@
    "description": "Keep your coding agent up to date with the latest web best practices",
    "description_source": "github",
    "language": null,
-   "stars": 29200,
+   "stars": 29400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -578,7 +578,7 @@
    "description": "An agentic skills framework & software development methodology that works.",
    "description_source": "github",
    "language": "Shell",
-   "stars": 333300,
+   "stars": 333900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -590,7 +590,7 @@
    "description": "Lightweight coding agent that runs in your terminal",
    "description_source": "github",
    "language": "Rust",
-   "stars": 137400,
+   "stars": 137500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -614,7 +614,7 @@
    "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
    "description_source": "github",
    "language": "Python",
-   "stars": 3200,
+   "stars": 3300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -662,7 +662,19 @@
    "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
    "description_source": "github",
    "language": "Python",
-   "stars": 43200,
+   "stars": 43300,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "xikhar/pixelcore",
+   "url": "https://github.com/xikhar/pixelcore",
+   "category": "🧩 Agent skills, reusable instructions, and tool integrations",
+   "category_id": "02-agent-skills-reusable-instructions-and-tool-integrations",
+   "description": "An Agent Skill for making pixel art games and animations",
+   "description_source": "github",
+   "language": "JavaScript",
+   "stars": 797,
    "archived": false,
    "metadata_status": "live"
   },
@@ -674,7 +686,7 @@
    "description": "Open full-duplex voice models that hear your tone and speak with one. One GPU with vLLM-Omni, or fully offline on a Mac with MLX. Zero-shot voice cloning, OpenAI Realtime / GPT-Live compatible, free hosted API trial. Apache-2.0.",
    "description_source": "github",
    "language": "Python",
-   "stars": 721,
+   "stars": 725,
    "archived": false,
    "metadata_status": "live"
   },
@@ -686,7 +698,7 @@
    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
    "description_source": "github",
    "language": "Assembly",
-   "stars": 6100,
+   "stars": 6400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -722,7 +734,7 @@
    "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
    "description_source": "github",
    "language": "Python",
-   "stars": 150100,
+   "stars": 150200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -746,7 +758,7 @@
    "description": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 4200,
+   "stars": 4300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -770,7 +782,7 @@
    "description": "LLM inference in C/C++",
    "description_source": "github",
    "language": "C++",
-   "stars": 137600,
+   "stars": 137900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -782,7 +794,7 @@
    "description": "Port of OpenAI's Whisper model in C/C++",
    "description_source": "github",
    "language": "C++",
-   "stars": 55900,
+   "stars": 56000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -841,7 +853,7 @@
    "category_id": "03-llm-inference-local-ai-and-model-serving",
    "description": "maxxing the ability to run different LLMs on the smallest devices possible",
    "description_source": "github",
-   "language": "Objective-C++",
+   "language": "C",
    "stars": 1200,
    "archived": false,
    "metadata_status": "live"
@@ -866,7 +878,7 @@
    "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
    "description_source": "github",
    "language": "C",
-   "stars": 55000,
+   "stars": 55100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -878,7 +890,19 @@
    "description": "See inside any GGUF: where two quantizations part ways, token by token, and what each sampler cuts. Live in your browser, powered by llama.cpp (CUDA or Vulkan).",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 141,
+   "stars": 147,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "minimax-ai/mflashkv",
+   "url": "https://github.com/minimax-ai/mflashkv",
+   "category": "🧠 LLM inference, local AI, and model serving",
+   "category_id": "03-llm-inference-local-ai-and-model-serving",
+   "description": "C++17 library letting GPU (CUDA SM90+) and Ascend 950 kernels read/write 4 KiB NVMe SSD blocks directly via per-link queue pairs, aimed at KV-cache offload.",
+   "description_source": "vault_note",
+   "language": "C++",
+   "stars": 254,
    "archived": false,
    "metadata_status": "live"
   },
@@ -926,7 +950,7 @@
    "description": "A 4.5M-parameter two-voice English text-to-speech model, trained from scratch",
    "description_source": "github",
    "language": "Python",
-   "stars": 993,
+   "stars": 994,
    "archived": false,
    "metadata_status": "live"
   },
@@ -938,7 +962,7 @@
    "description": "Local LLM inference server for NVIDIA SM120/SM121 GPUs (incl. DGX Spark) that compiles models with PyTorch at build time and serves them from a Rust runtime without Python.",
    "description_source": "vault_note",
    "language": "Rust",
-   "stars": 955,
+   "stars": 959,
    "archived": false,
    "metadata_status": "live"
   },
@@ -962,7 +986,7 @@
    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
    "description_source": "github",
    "language": "Go",
-   "stars": 189300,
+   "stars": 189400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -974,7 +998,7 @@
    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
    "description_source": "github",
    "language": "Svelte",
-   "stars": 160300,
+   "stars": 160400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -998,7 +1022,7 @@
    "description": "Inference library for the Apple Neural Engine (ANE).",
    "description_source": "github",
    "language": "C++",
-   "stars": 225,
+   "stars": 234,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1022,7 +1046,7 @@
    "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
    "description_source": "github",
    "language": "Python",
-   "stars": 39400,
+   "stars": 39500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1046,7 +1070,7 @@
    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
    "description_source": "github",
    "language": "Python",
-   "stars": 81200,
+   "stars": 81700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1130,7 +1154,7 @@
    "description": "A library for efficient similarity search and clustering of dense vectors.",
    "description_source": "github",
    "language": "C++",
-   "stars": 42000,
+   "stars": 42100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1142,7 +1166,7 @@
    "description": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation",
    "description_source": "github",
    "language": "Python",
-   "stars": 41000,
+   "stars": 41100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1178,7 +1202,7 @@
    "description": "The agent engineering platform.",
    "description_source": "github",
    "language": "Python",
-   "stars": 150400,
+   "stars": 150500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1214,7 +1238,7 @@
    "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
    "description_source": "github",
    "language": "Python",
-   "stars": 36800,
+   "stars": 36900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1322,7 +1346,7 @@
    "description": "The open source coding agent.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 231200,
+   "stars": 231400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1334,7 +1358,7 @@
    "description": "The lossless, headless coding agent harness. One 7 MB static binary, four tools, plain stdin/stdout, no silent cuts.",
    "description_source": "github",
    "language": "Go",
-   "stars": 102,
+   "stars": 103,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1382,7 +1406,7 @@
    "description": "Run many Claude Code and Codex agents side by side, in one sidebar that tells you which one needs you. An unofficial fork of Warp.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 727,
+   "stars": 729,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1394,7 +1418,7 @@
    "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 7600,
+   "stars": 7700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1418,7 +1442,7 @@
    "description": "simple terminal UI for git commands",
    "description_source": "github",
    "language": "Go",
-   "stars": 84300,
+   "stars": 84400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1442,7 +1466,7 @@
    "description": "Real-time analytics dashboard for coding agents in your terminal: Claude Code, OpenAI Codex and Google Antigravity together. Every agent and subagent live, history, API-equivalent spend, weekly limits per project, worktrees, a login vault. Local only, read-only, one static binary.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 112,
+   "stars": 113,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1454,7 +1478,7 @@
    "description": "Visual Studio Code",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 195500,
+   "stars": 195700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1490,7 +1514,7 @@
    "description": "Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview",
    "description_source": "github",
    "language": "Rust",
-   "stars": 187,
+   "stars": 194,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1514,7 +1538,7 @@
    "description": "Open source autonomous engineering harness in your cloud. One sandbox per task, no real secrets inside.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 346,
+   "stars": 347,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1538,7 +1562,7 @@
    "description": "A self-hosted web UI that runs your coding agent on tickets, in a sandbox, on your own machine.",
    "description_source": "github",
    "language": "Python",
-   "stars": 70,
+   "stars": 71,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1574,7 +1598,7 @@
    "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 29600,
+   "stars": 29700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1586,7 +1610,7 @@
    "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 96400,
+   "stars": 96500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1622,7 +1646,7 @@
    "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
    "description_source": "github",
    "language": "Python",
-   "stars": 47800,
+   "stars": 47900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1634,7 +1658,7 @@
    "description": "🤖 Just a command runner",
    "description_source": "github",
    "language": "Rust",
-   "stars": 37000,
+   "stars": 37100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1658,7 +1682,7 @@
    "description": ":house_with_garden: Open source home automation that puts local control and privacy first.",
    "description_source": "github",
    "language": "Python",
-   "stars": 92700,
+   "stars": 92800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1682,7 +1706,7 @@
    "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 101900,
+   "stars": 102000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1694,7 +1718,7 @@
    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 213200,
+   "stars": 213300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1706,7 +1730,7 @@
    "description": "Low-code programming for event-driven applications",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 23900,
+   "stars": 24000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1766,7 +1790,7 @@
    "description": "A fast, keyboard-driven TUI API client & webhook inspector. No cloud, no Electron, 100% local-first.",
    "description_source": "github",
    "language": "Python",
-   "stars": 194,
+   "stars": 195,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1802,7 +1826,7 @@
    "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 81000,
+   "stars": 81100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1814,7 +1838,7 @@
    "description": "MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. Asks before it pays.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 462,
+   "stars": 470,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1862,7 +1886,7 @@
    "description": "Specification and documentation for the Model Context Protocol",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 9800,
+   "stars": 9900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1910,7 +1934,7 @@
    "description": "The OpenAPI Specification Repository",
    "description_source": "github",
    "language": "Markdown",
-   "stars": 31400,
+   "stars": 31300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1946,7 +1970,7 @@
    "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 48700,
+   "stars": 48800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -1958,7 +1982,7 @@
    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "description_source": "github",
    "language": "Rust",
-   "stars": 9700,
+   "stars": 11200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2030,7 +2054,7 @@
    "description": "A fast, multi-threaded Redis® and Valkey alternative written in Rust: drop-in compatible, with full-text and vector search built in",
    "description_source": "github",
    "language": "Rust",
-   "stars": 2000,
+   "stars": 2100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2042,7 +2066,7 @@
    "description": "Cross-platform backup tool for Windows, macOS & Linux with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication. CLI and GUI included.",
    "description_source": "github",
    "language": "Go",
-   "stars": 15000,
+   "stars": 15100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2114,7 +2138,7 @@
    "description": "Fast, secure, efficient backup program",
    "description_source": "github",
    "language": "Go",
-   "stars": 37700,
+   "stars": 37800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2174,7 +2198,7 @@
    "description": "Open Source Continuous File Synchronization",
    "description_source": "github",
    "language": "Go",
-   "stars": 91300,
+   "stars": 91400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2210,7 +2234,7 @@
    "description": "A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decompression than LZ4 and zstd at equivalent ratios.",
    "description_source": "github",
    "language": "C++",
-   "stars": 487,
+   "stars": 499,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2222,7 +2246,7 @@
    "description": "Peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 193,
+   "stars": 195,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2234,7 +2258,7 @@
    "description": "EL2 hypervisor and toolchain that boots macOS on the ASUS A16 (Snapdragon X2 Elite), with an Adreno Metal/IOGPU stack",
    "description_source": "github",
    "language": "Python",
-   "stars": 1300,
+   "stars": 1400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2246,7 +2270,7 @@
    "description": "Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local hooks that trace risky commands to the content that dictated them. Open source, no telemetry.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 260,
+   "stars": 261,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2258,7 +2282,7 @@
    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
    "description_source": "github",
    "language": "Go",
-   "stars": 40000,
+   "stars": 40100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2282,7 +2306,7 @@
    "description": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 330,
+   "stars": 419,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2318,7 +2342,7 @@
    "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 688,
+   "stars": 703,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2378,7 +2402,7 @@
    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "description_source": "github",
    "language": "Python",
-   "stars": 4700,
+   "stars": 4800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2402,7 +2426,7 @@
    "description": "Nintendo Switch userland code execution using Civilization 7 game cartridge",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 795,
+   "stars": 796,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2426,7 +2450,7 @@
    "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
    "description_source": "github",
    "language": "C++",
-   "stars": 830,
+   "stars": 836,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2462,7 +2486,7 @@
    "description": "AI-first external attack surface assessment with continuous discovery, evidence-based vulnerability validation, and developer-agent MCP integration.",
    "description_source": "github",
    "language": "Python",
-   "stars": 840,
+   "stars": 844,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2498,7 +2522,7 @@
    "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
    "description_source": "github",
    "language": "C#",
-   "stars": 4400,
+   "stars": 4600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2522,7 +2546,7 @@
    "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
    "description_source": "github",
    "language": "Python",
-   "stars": 16500,
+   "stars": 16700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2582,7 +2606,7 @@
    "description": "Ghidra is a software reverse engineering (SRE) framework",
    "description_source": "github",
    "language": "Java",
-   "stars": 102200,
+   "stars": 102300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2642,7 +2666,7 @@
    "description": "General purpose TLS and crypto library",
    "description_source": "github",
    "language": "C",
-   "stars": 31600,
+   "stars": 31700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2654,7 +2678,7 @@
    "description": "A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborator and a built-in OWASP ZAP scanner. Linux, AGPL-3.0.",
    "description_source": "github",
    "language": "Java",
-   "stars": 2100,
+   "stars": 2200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2690,7 +2714,7 @@
    "description": "An open-source reimplementation of the phone side of Android Auto",
    "description_source": "github",
    "language": "Kotlin",
-   "stars": 732,
+   "stars": 739,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2714,7 +2738,7 @@
    "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
    "description_source": "github",
    "language": "Swift",
-   "stars": 4900,
+   "stars": 5000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2738,7 +2762,7 @@
    "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
    "description_source": "github",
    "language": "Python",
-   "stars": 709,
+   "stars": 727,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2762,7 +2786,7 @@
    "description": "This is an open source, all-in-one, static recompilation project that I built from the ground up for the Xbox 360 Gears of War series. All 4 games have been personally recompiled for use with a fully native renderer by me.",
    "description_source": "github",
    "language": "C++",
-   "stars": 659,
+   "stars": 674,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2774,7 +2798,7 @@
    "description": "Craft Anything: understand how any software works, and craft your own.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 49100,
+   "stars": 49600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2786,7 +2810,7 @@
    "description": "The easiest, most secure way to use WireGuard and 2FA.",
    "description_source": "github",
    "language": "Go",
-   "stars": 40300,
+   "stars": 40400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2798,7 +2822,7 @@
    "description": "Theorem statements about OSS-Fuzz fuzz targets as compiled RISC-V binaries, and machine-checked Rocq proofs of them",
    "description_source": "github",
    "language": "Rocq Prover",
-   "stars": 232,
+   "stars": 233,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2810,7 +2834,7 @@
    "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
    "description_source": "github",
    "language": "Python",
-   "stars": 1200,
+   "stars": 1300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2834,7 +2858,7 @@
    "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
    "description_source": "github",
    "language": "C",
-   "stars": 8800,
+   "stars": 8900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2858,7 +2882,7 @@
    "description": "A Meta Quest emulator for PC VR. Play the Quest games you own on Windows and Linux.",
    "description_source": "github",
    "language": "C++",
-   "stars": 477,
+   "stars": 481,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2906,7 +2930,7 @@
    "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
    "description_source": "github",
    "language": "C",
-   "stars": 5700,
+   "stars": 5800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2918,7 +2942,7 @@
    "description": "An extremely fast Python dead code finder, written in Rust.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 173,
+   "stars": 174,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2942,7 +2966,7 @@
    "description": "An extremely fast Python linter and code formatter, written in Rust.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 51800,
+   "stars": 51900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2954,7 +2978,7 @@
    "description": "An extremely fast Python package and project manager, written in Rust.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 93000,
+   "stars": 93100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3026,7 +3050,7 @@
    "description": "One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding",
    "description_source": "github",
    "language": "Go",
-   "stars": 866,
+   "stars": 869,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3050,7 +3074,7 @@
    "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 6700,
+   "stars": 6800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3062,7 +3086,7 @@
    "description": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 517,
+   "stars": 574,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3074,7 +3098,7 @@
    "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 14400,
+   "stars": 14700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3086,7 +3110,7 @@
    "description": "Compile Linux into eBPF and make it a dynamically composable operating system",
    "description_source": "github",
    "language": "Python",
-   "stars": 332,
+   "stars": 352,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3098,7 +3122,7 @@
    "description": "Truss is a programming language designed for agent-written software",
    "description_source": "github",
    "language": "Rust",
-   "stars": 844,
+   "stars": 859,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3110,7 +3134,7 @@
    "description": "A faster drop-in replacement for the Firebase Local Emulator Suite: keep your firebase.json, SDKs and ports, and get 40× faster writes, 10× less memory, no Java, and data that survives restarts.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 112,
+   "stars": 113,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3158,7 +3182,7 @@
    "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 16200,
+   "stars": 16500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3182,7 +3206,7 @@
    "description": "Relax Rust JIT",
    "description_source": "github",
    "language": "Rust",
-   "stars": 720,
+   "stars": 721,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3254,7 +3278,7 @@
    "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 6500,
+   "stars": 6600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3266,7 +3290,7 @@
    "description": "Early alpha GPU and multi-core CPU explicit-state model checker for TLA+, compiled from spec to Rust and PTX",
    "description_source": "github",
    "language": "Rust",
-   "stars": 68,
+   "stars": 71,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3290,7 +3314,7 @@
    "description": "X posts rendered to PNG without a browser, in safe Rust and WebAssembly.",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 160,
+   "stars": 161,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3314,7 +3338,7 @@
    "description": "Empowering everyone to build reliable and efficient software.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 122400,
+   "stars": 122500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3326,7 +3350,7 @@
    "description": "A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 669,
+   "stars": 673,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3338,7 +3362,7 @@
    "description": "An exact B-rep geometry kernel in Rust",
    "description_source": "github",
    "language": "Rust",
-   "stars": 98,
+   "stars": 101,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3350,7 +3374,7 @@
    "description": "Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your references.",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 687,
+   "stars": 691,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3374,7 +3398,7 @@
    "description": "An incremental parsing system for programming tools",
    "description_source": "github",
    "language": "Rust",
-   "stars": 27700,
+   "stars": 27800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3386,7 +3410,7 @@
    "description": "Fast terminal apps in TypeScript, compiled to native",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 337,
+   "stars": 511,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3398,7 +3422,7 @@
    "description": "Voxel sandbox engine in Rust and Vulkan where the base game is itself a mod built only on the public SDK.",
    "description_source": "vault_note",
    "language": "Rust",
-   "stars": 406,
+   "stars": 409,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3434,7 +3458,7 @@
    "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 913,
+   "stars": 931,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3506,7 +3530,7 @@
    "description": "The world’s fastest framework for building websites.",
    "description_source": "github",
    "language": "Go",
-   "stars": 90600,
+   "stars": 90700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3518,7 +3542,7 @@
    "description": "Web framework built on Web Standards",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 33300,
+   "stars": 33400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3530,7 +3554,7 @@
    "description": "Real-time FFT ocean renderer for three.js (WebGL2): shore breakers, foam, caustics, underwater rendering and buoyancy at 170–300 fps",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 700,
+   "stars": 701,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3566,7 +3590,7 @@
    "description": "The native runtime for three.js: three.js, down to the metal. 45× smaller than Electron, on a Sony PS3, and path-traced at 60 fps on ray-tracing GPUs.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 811,
+   "stars": 815,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3578,7 +3602,7 @@
    "description": "The open-source Dynamic Island for React, installed with shadcn.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 883,
+   "stars": 888,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3590,7 +3614,7 @@
    "description": "Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view.",
    "description_source": "github",
    "language": "Python",
-   "stars": 419,
+   "stars": 420,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3614,7 +3638,7 @@
    "description": "The library for web and native user interfaces.",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 252400,
+   "stars": 252500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3626,7 +3650,7 @@
    "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 130000,
+   "stars": 130100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3650,7 +3674,7 @@
    "description": "A utility-first CSS framework for rapid UI development.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 99100,
+   "stars": 99200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3698,7 +3722,7 @@
    "description": "Next generation frontend tooling. It's fast!",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 84400,
+   "stars": 84500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3722,7 +3746,7 @@
    "description": "Capture iPhone LiDAR and photos, reconstruct editable Three.js rooms, and explore them in a browser.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 3200,
+   "stars": 3300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3746,7 +3770,7 @@
    "description": "The web framework for content-driven websites.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 64500,
+   "stars": 64600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3770,7 +3794,7 @@
    "description": "Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK.",
    "description_source": "github",
    "language": "Python",
-   "stars": 281,
+   "stars": 294,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3794,7 +3818,7 @@
    "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
    "description_source": "github",
    "language": "PHP",
-   "stars": 67900,
+   "stars": 68000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3806,7 +3830,7 @@
    "description": "Lightweight, self-hosted Docker image registry. One container, two simple accounts, optional public pulls.",
    "description_source": "github",
    "language": "Python",
-   "stars": 110,
+   "stars": 114,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3830,7 +3854,7 @@
    "description": "self-host web analytics in a single binary",
    "description_source": "github",
    "language": "Go",
-   "stars": 249,
+   "stars": 250,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3854,7 +3878,7 @@
    "description": "A Kubernetes cluster whose nodes are browser tabs",
    "description_source": "github",
    "language": "Go",
-   "stars": 366,
+   "stars": 369,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3866,7 +3890,7 @@
    "description": "Manages a multi-PC NixOS lab, optimized for network installation (Netboot) with no internet access and a master PC acting as the local controller.",
    "description_source": "github",
    "language": "Go",
-   "stars": 258,
+   "stars": 266,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3902,7 +3926,19 @@
    "description": "HyScribe: Drop-in WordPress Rust replacement",
    "description_source": "github",
    "language": "Rust",
-   "stars": 673,
+   "stars": 715,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "igorsyrbu/openboard",
+   "url": "https://github.com/igorsyrbu/openboard",
+   "category": "🏠 Self-hosted applications and infrastructure",
+   "category_id": "12-self-hosted-applications-and-infrastructure",
+   "description": "A native macOS project management tool",
+   "description_source": "github",
+   "language": "Swift",
+   "stars": 290,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3914,7 +3950,7 @@
    "description": "High performance self-hosted photo and video management solution.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 120900,
+   "stars": 121000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3926,7 +3962,7 @@
    "description": "Verso for Immich: a native app for your Immich library on the iPhone, the iPad, the Apple TV, the Mac and Linux, with phone backup and the library as a drive in Files or Finder. Unofficial.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 87,
+   "stars": 88,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3938,7 +3974,7 @@
    "description": "The Free Software Media System - Server Backend & API",
    "description_source": "github",
    "language": "C#",
-   "stars": 60100,
+   "stars": 60200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3962,7 +3998,7 @@
    "description": "Open Source Identity and Access Management For Modern Applications and Services",
    "description_source": "github",
    "language": "Java",
-   "stars": 38200,
+   "stars": 38300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3974,7 +4010,7 @@
    "description": "Production-Grade Container Scheduling and Management",
    "description_source": "github",
    "language": "Go",
-   "stars": 128900,
+   "stars": 129000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3986,7 +4022,7 @@
    "description": "XMPP with teeth 🐺",
    "description_source": "github",
    "language": "Rust",
-   "stars": 128,
+   "stars": 129,
    "archived": false,
    "metadata_status": "live"
   },
@@ -3998,7 +4034,7 @@
    "description": "A fancy self-hosted monitoring tool",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 95200,
+   "stars": 95300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4046,7 +4082,7 @@
    "description": "Add AirPrint / AirScan support to your old printer, using just a cheap ESP32-S3",
    "description_source": "github",
    "language": "C",
-   "stars": 373,
+   "stars": 374,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4091,10 +4127,10 @@
    "url": "https://github.com/oxydizer/rediwm",
    "category": "🏠 Self-hosted applications and infrastructure",
    "category_id": "12-self-hosted-applications-and-infrastructure",
-   "description": "RediWM is a Wayland compositor written in Zig (OpenGL ES) that includes everything in one process",
+   "description": "An independent Wayland desktop environment for Linux and FreeBSD.",
    "description_source": "github",
    "language": "Zig",
-   "stars": 262,
+   "stars": 263,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4118,7 +4154,7 @@
    "description": "A black hole for Internet advertisements",
    "description_source": "github",
    "language": "Shell",
-   "stars": 62400,
+   "stars": 62500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4142,7 +4178,7 @@
    "description": "Prusa Connect: a local server for your printers",
    "description_source": "github",
    "language": "Go",
-   "stars": 358,
+   "stars": 359,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4166,7 +4202,7 @@
    "description": "Native macOS, Windows & Linux (GNOME, KDE Plasma, Omarchy) menu bar & tray monitor for Bambu Lab 3D printers: progress, floating camera, desktop widgets, AMS grams, multi-printer & alerts over LAN.",
    "description_source": "github",
    "language": "C#",
-   "stars": 254,
+   "stars": 255,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4178,7 +4214,7 @@
    "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "description_source": "github",
    "language": "Python",
-   "stars": 1100,
+   "stars": 1200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4190,7 +4226,7 @@
    "description": "The open source ServerOS panel: one place to run the Linux servers you already own.",
    "description_source": "github",
    "language": "PHP",
-   "stars": 1300,
+   "stars": 1400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4202,7 +4238,7 @@
    "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "description_source": "github",
    "language": "Rust",
-   "stars": 2000,
+   "stars": 2100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4346,7 +4382,7 @@
    "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 38200,
+   "stars": 38300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4358,7 +4394,7 @@
    "description": "Open one URL in Firefox, Chromium, Epiphany and more side by side, each a real browser in its own Linux VM running in WebAssembly in your tab. A static page, no server.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 153,
+   "stars": 155,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4394,7 +4430,7 @@
    "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 28000,
+   "stars": 28100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4418,7 +4454,7 @@
    "description": "Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores data in PostgreSQL or ClickHouse. Accepts OpenTelemetry data.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 643,
+   "stars": 660,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4466,7 +4502,7 @@
    "description": "The open-source agent for CI/CD reliability.",
    "description_source": "github",
    "language": "Python",
-   "stars": 18200,
+   "stars": 18300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4478,7 +4514,7 @@
    "description": "VictoriaMetrics: fast, cost-effective monitoring solution and time series database",
    "description_source": "github",
    "language": "Go",
-   "stars": 18300,
+   "stars": 18400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4526,7 +4562,7 @@
    "description": "Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics",
    "description_source": "github",
    "language": "C++",
-   "stars": 17400,
+   "stars": 17500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4730,7 +4766,7 @@
    "description": "Streamlit — The agent-native framework for data apps and dashboards.",
    "description_source": "github",
    "language": "Python",
-   "stars": 46600,
+   "stars": 46700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4742,7 +4778,7 @@
    "description": "Opensource Revenue-first analytics for indie hackers & solo founders",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 847,
+   "stars": 848,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4790,7 +4826,7 @@
    "description": "An NES CPU compiled into the weights of a stock Qwen3.5 model",
    "description_source": "github",
    "language": "Python",
-   "stars": 306,
+   "stars": 307,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4802,7 +4838,7 @@
    "description": "Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.",
    "description_source": "github",
    "language": "Python",
-   "stars": 379400,
+   "stars": 379500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4826,7 +4862,7 @@
    "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 459900,
+   "stars": 460000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4855,6 +4891,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "google-deepmind/formal-papers",
+   "url": "https://github.com/google-deepmind/formal-papers",
+   "category": "🎓 Research tools, documentation, and learning resources",
+   "category_id": "15-research-tools-documentation-and-learning-resources",
+   "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+   "description_source": "github",
+   "language": "Lean",
+   "stars": 863,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "happyfox001/cleanjepa",
    "url": "https://github.com/happyfox001/cleanjepa",
    "category": "🎓 Research tools, documentation, and learning resources",
@@ -4862,7 +4910,7 @@
    "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
    "description_source": "github",
    "language": "Python",
-   "stars": 403,
+   "stars": 442,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4898,7 +4946,7 @@
    "description": "Universal markup converter",
    "description_source": "github",
    "language": "Haskell",
-   "stars": 47200,
+   "stars": 47300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4946,7 +4994,7 @@
    "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 1400,
+   "stars": 1500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4958,7 +5006,7 @@
    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
    "description_source": "github",
    "language": "Python",
-   "stars": 1600,
+   "stars": 1700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4994,7 +5042,7 @@
    "description": "A collective list of free APIs",
    "description_source": "github",
    "language": "Python",
-   "stars": 503100,
+   "stars": 503300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5018,7 +5066,7 @@
    "description": "Create book from markdown files. Like Gitbook but implemented in Rust",
    "description_source": "github",
    "language": "Rust",
-   "stars": 22300,
+   "stars": 22400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5030,7 +5078,7 @@
    "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
    "description_source": "github",
    "language": null,
-   "stars": 548100,
+   "stars": 548600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5042,7 +5090,7 @@
    "description": "An agent-friendly, scaleable rigid-body physics solver",
    "description_source": "github",
    "language": "Python",
-   "stars": 341,
+   "stars": 351,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5114,7 +5162,7 @@
    "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 626,
+   "stars": 777,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5138,7 +5186,7 @@
    "description": "A smarter cd command. Supports all major shells.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 41000,
+   "stars": 41100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5150,7 +5198,7 @@
    "description": "Local voice dictation for mac, windows and linux",
    "description_source": "github",
    "language": "Rust",
-   "stars": 9700,
+   "stars": 9800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5210,7 +5258,7 @@
    "description": "Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 2300,
+   "stars": 2400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5222,7 +5270,7 @@
    "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 2200,
+   "stars": 2400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5294,7 +5342,7 @@
    "description": "A cross-platform digital audio workstation with a real-time C++ engine and a GPU-drawn Rust interface.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 278,
+   "stars": 288,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5306,7 +5354,7 @@
    "description": "A lightweight Calibre alternative",
    "description_source": "github",
    "language": "Go",
-   "stars": 441,
+   "stars": 443,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5342,7 +5390,7 @@
    "description": "Smaller images, same picture. Compress PNGs to PNG or WebP with automatic quality. PNG output is 8–12% smaller than TinyPNG at equal quality on the median image. Command line and browser.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 602,
+   "stars": 604,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5366,7 +5414,7 @@
    "description": "A tool to generate normal maps from any sprite and animated sprite sheet.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 885,
+   "stars": 887,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5378,7 +5426,7 @@
    "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
    "description_source": "github",
    "language": "Python",
-   "stars": 3300,
+   "stars": 3400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5462,7 +5510,7 @@
    "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
    "description_source": "github",
    "language": "C++",
-   "stars": 6300,
+   "stars": 6400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5474,7 +5522,7 @@
    "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 2600,
+   "stars": 2800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5486,7 +5534,7 @@
    "description": "Per-app volume mixer for macOS — no driver, no account. Built on Core Audio Process Tap.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 372,
+   "stars": 373,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5534,7 +5582,7 @@
    "description": "make your macbook's trackpad talk using its haptic motor",
    "description_source": "github",
    "language": "Swift",
-   "stars": 2200,
+   "stars": 2300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5630,7 +5678,7 @@
    "description": "tmux source code",
    "description_source": "github",
    "language": "C",
-   "stars": 50800,
+   "stars": 50900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5666,7 +5714,7 @@
    "description": "A feature-rich command-line audio/video downloader",
    "description_source": "github",
    "language": "Python",
-   "stars": 213200,
+   "stars": 213400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5678,7 +5726,7 @@
    "description": "A terminal workspace with batteries included",
    "description_source": "github",
    "language": "Rust",
-   "stars": 36500,
+   "stars": 36600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5690,7 +5738,7 @@
    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
    "description_source": "github",
    "language": "Python",
-   "stars": 22300,
+   "stars": 22600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5702,7 +5750,7 @@
    "description": "Feels great. Weighs nothing. The lightweight browser for Mac.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 411,
+   "stars": 414,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5726,7 +5774,7 @@
    "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
    "description_source": "github",
    "language": "Dart",
-   "stars": 80000,
+   "stars": 80100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5906,7 +5954,7 @@
    "description": "Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 3500,
+   "stars": 3600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5954,7 +6002,7 @@
    "description": "Think fearlessly with end-to-end encrypted notes and files. For issues, visit https://standardnotes.com/forum or https://standardnotes.com/help.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 6700,
+   "stars": 6800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -5966,7 +6014,7 @@
    "description": "Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)",
    "description_source": "github",
    "language": "Kotlin",
-   "stars": 14300,
+   "stars": 14400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -6014,7 +6062,7 @@
    "description": "Chrome extension: look back at posts that scrolled past on your X home timeline",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 461,
+   "stars": 464,
    "archived": false,
    "metadata_status": "live"
   }

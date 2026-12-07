@@ -2,8 +2,8 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-06T05:39:45+05:30",
- "repo_count": 501,
+ "metadata_refreshed": "2026-12-07T05:43:00+05:30",
+ "repo_count": 505,
  "category_count": 17,
  "categories": [
   {
@@ -17,14 +17,14 @@
    "id": "02-agent-skills-reusable-instructions-and-tool-integrations",
    "title": "🧩 Agent skills, reusable instructions, and tool integrations",
    "description": "Reusable agent skills, instruction sets, and tool integrations that extend what agents can do.",
-   "count": 17,
+   "count": 18,
    "file": "catalog/categories/02-agent-skills-reusable-instructions-and-tool-integrations.json"
   },
   {
    "id": "03-llm-inference-local-ai-and-model-serving",
    "title": "🧠 LLM inference, local AI, and model serving",
    "description": "Tools for running, serving, and optimizing AI models locally or on your own infrastructure.",
-   "count": 34,
+   "count": 35,
    "file": "catalog/categories/03-llm-inference-local-ai-and-model-serving.json"
   },
   {
@@ -87,7 +87,7 @@
    "id": "12-self-hosted-applications-and-infrastructure",
    "title": "🏠 Self-hosted applications and infrastructure",
    "description": "Self-hosted applications and infrastructure you can run yourself.",
-   "count": 40,
+   "count": 41,
    "file": "catalog/categories/12-self-hosted-applications-and-infrastructure.json"
   },
   {
@@ -108,7 +108,7 @@
    "id": "15-research-tools-documentation-and-learning-resources",
    "title": "🎓 Research tools, documentation, and learning resources",
    "description": "Research tools, documentation, and learning resources.",
-   "count": 32,
+   "count": 33,
    "file": "catalog/categories/15-research-tools-documentation-and-learning-resources.json"
   },
   {
