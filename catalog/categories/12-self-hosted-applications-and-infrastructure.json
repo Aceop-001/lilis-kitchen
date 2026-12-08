@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-07T05:43:00+05:30",
+ "metadata_refreshed": "2026-12-08T05:50:48+05:30",
  "category": "🏠 Self-hosted applications and infrastructure",
  "category_id": "12-self-hosted-applications-and-infrastructure",
  "repo_count": 41,
@@ -27,7 +27,7 @@
    "description": "Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK.",
    "description_source": "github",
    "language": "Python",
-   "stars": 294,
+   "stars": 315,
    "archived": false,
    "metadata_status": "live"
   },
@@ -39,7 +39,7 @@
    "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
    "description_source": "github",
    "language": "Go",
-   "stars": 80000,
+   "stars": 80100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -63,7 +63,7 @@
    "description": "Lightweight, self-hosted Docker image registry. One container, two simple accounts, optional public pulls.",
    "description_source": "github",
    "language": "Python",
-   "stars": 114,
+   "stars": 119,
    "archived": false,
    "metadata_status": "live"
   },
@@ -111,7 +111,7 @@
    "description": "A Kubernetes cluster whose nodes are browser tabs",
    "description_source": "github",
    "language": "Go",
-   "stars": 369,
+   "stars": 378,
    "archived": false,
    "metadata_status": "live"
   },
@@ -123,7 +123,7 @@
    "description": "Manages a multi-PC NixOS lab, optimized for network installation (Netboot) with no internet access and a master PC acting as the local controller.",
    "description_source": "github",
    "language": "Go",
-   "stars": 266,
+   "stars": 274,
    "archived": false,
    "metadata_status": "live"
   },
@@ -147,7 +147,7 @@
    "description": "One self-hosted app for your shows, movies and music.",
    "description_source": "github",
    "language": "Go",
-   "stars": 3400,
+   "stars": 3500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -159,7 +159,7 @@
    "description": "HyScribe: Drop-in WordPress Rust replacement",
    "description_source": "github",
    "language": "Rust",
-   "stars": 715,
+   "stars": 835,
    "archived": false,
    "metadata_status": "live"
   },
@@ -171,7 +171,7 @@
    "description": "A native macOS project management tool",
    "description_source": "github",
    "language": "Swift",
-   "stars": 290,
+   "stars": 372,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +183,7 @@
    "description": "High performance self-hosted photo and video management solution.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 121000,
+   "stars": 121100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -207,7 +207,7 @@
    "description": "The Free Software Media System - Server Backend & API",
    "description_source": "github",
    "language": "C#",
-   "stars": 60200,
+   "stars": 60300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -255,7 +255,7 @@
    "description": "XMPP with teeth 🐺",
    "description_source": "github",
    "language": "Rust",
-   "stars": 129,
+   "stars": 130,
    "archived": false,
    "metadata_status": "live"
   },
@@ -291,7 +291,7 @@
    "description": "☁️ Nextcloud server, a safe home for all your data",
    "description_source": "github",
    "language": "PHP",
-   "stars": 37700,
+   "stars": 37800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -315,7 +315,7 @@
    "description": "Add AirPrint / AirScan support to your old printer, using just a cheap ESP32-S3",
    "description_source": "github",
    "language": "C",
-   "stars": 374,
+   "stars": 375,
    "archived": false,
    "metadata_status": "live"
   },
@@ -339,7 +339,7 @@
    "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 1200,
+   "stars": 1300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -363,7 +363,7 @@
    "description": "An independent Wayland desktop environment for Linux and FreeBSD.",
    "description_source": "github",
    "language": "Zig",
-   "stars": 263,
+   "stars": 265,
    "archived": false,
    "metadata_status": "live"
   },
@@ -375,7 +375,7 @@
    "description": "A community-supported supercharged document management system: scan, index and archive all your documents",
    "description_source": "github",
    "language": "Python",
-   "stars": 49000,
+   "stars": 49100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -387,7 +387,7 @@
    "description": "A black hole for Internet advertisements",
    "description_source": "github",
    "language": "Shell",
-   "stars": 62500,
+   "stars": 62600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -411,7 +411,7 @@
    "description": "Prusa Connect: a local server for your printers",
    "description_source": "github",
    "language": "Go",
-   "stars": 359,
+   "stars": 362,
    "archived": false,
    "metadata_status": "live"
   },
@@ -435,7 +435,7 @@
    "description": "Native macOS, Windows & Linux (GNOME, KDE Plasma, Omarchy) menu bar & tray monitor for Bambu Lab 3D printers: progress, floating camera, desktop widgets, AMS grams, multi-printer & alerts over LAN.",
    "description_source": "github",
    "language": "C#",
-   "stars": 255,
+   "stars": 256,
    "archived": false,
    "metadata_status": "live"
   },
@@ -447,7 +447,7 @@
    "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "description_source": "github",
    "language": "Python",
-   "stars": 1200,
+   "stars": 1300,
    "archived": false,
    "metadata_status": "live"
   },

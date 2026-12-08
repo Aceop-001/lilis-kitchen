@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-07T05:43:00+05:30",
+ "metadata_refreshed": "2026-12-08T05:50:48+05:30",
  "category": "🎓 Research tools, documentation, and learning resources",
  "category_id": "15-research-tools-documentation-and-learning-resources",
- "repo_count": 33,
+ "repo_count": 35,
  "repositories": [
   {
    "name": "archivebox/archivebox",
@@ -44,6 +44,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "d3xvn/pawn",
+   "url": "https://github.com/d3xvn/pawn",
+   "category": "🎓 Research tools, documentation, and learning resources",
+   "category_id": "15-research-tools-documentation-and-learning-resources",
+   "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+   "description_source": "github",
+   "language": "Python",
+   "stars": 292,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "dbreunig/nesformer",
    "url": "https://github.com/dbreunig/nesformer",
    "category": "🎓 Research tools, documentation, and learning resources",
@@ -51,7 +63,7 @@
    "description": "An NES CPU compiled into the weights of a stock Qwen3.5 model",
    "description_source": "github",
    "language": "Python",
-   "stars": 307,
+   "stars": 308,
    "archived": false,
    "metadata_status": "live"
   },
@@ -63,7 +75,7 @@
    "description": "Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.",
    "description_source": "github",
    "language": "Python",
-   "stars": 379500,
+   "stars": 379600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -123,7 +135,7 @@
    "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
    "description_source": "github",
    "language": "Lean",
-   "stars": 863,
+   "stars": 1300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -135,7 +147,19 @@
    "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
    "description_source": "github",
    "language": "Python",
-   "stars": 442,
+   "stars": 450,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "hkuds/game-anything",
+   "url": "https://github.com/hkuds/game-anything",
+   "category": "🎓 Research tools, documentation, and learning resources",
+   "category_id": "15-research-tools-documentation-and-learning-resources",
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "description_source": "github",
+   "language": "JavaScript",
+   "stars": 2300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +207,7 @@
    "description": "A complete computer science study plan to become a software engineer.",
    "description_source": "github",
    "language": null,
-   "stars": 365400,
+   "stars": 365500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -231,7 +255,7 @@
    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
    "description_source": "github",
    "language": "Python",
-   "stars": 1700,
+   "stars": 1800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -255,7 +279,7 @@
    "description": "🎓 Path to a free self-taught education in Computer Science!",
    "description_source": "github",
    "language": "HTML",
-   "stars": 212300,
+   "stars": 212400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -267,7 +291,7 @@
    "description": "A collective list of free APIs",
    "description_source": "github",
    "language": "Python",
-   "stars": 503300,
+   "stars": 503500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -279,7 +303,7 @@
    "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
    "description_source": "github",
    "language": "Jupyter Notebook",
-   "stars": 109600,
+   "stars": 109700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -303,7 +327,7 @@
    "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
    "description_source": "github",
    "language": null,
-   "stars": 548600,
+   "stars": 549100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -315,7 +339,7 @@
    "description": "An agent-friendly, scaleable rigid-body physics solver",
    "description_source": "github",
    "language": "Python",
-   "stars": 351,
+   "stars": 354,
    "archived": false,
    "metadata_status": "live"
   },
@@ -384,10 +408,10 @@
    "url": "https://github.com/weavon/weavon",
    "category": "🎓 Research tools, documentation, and learning resources",
    "category_id": "15-research-tools-documentation-and-learning-resources",
-   "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+   "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 777,
+   "stars": 881,
    "archived": false,
    "metadata_status": "live"
   },
