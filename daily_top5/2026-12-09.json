@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-09",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "jizizr/uulan",
+   "category": "Self-hosted apps and remote access",
+   "url": "https://github.com/jizizr/uulan",
+   "one_liner": "Serverless, account-free LAN remote desktop for Windows and macOS with a fully GPU capture/encode/decode pipeline, local hardware cursor and Wi-Fi-aware rate control.",
+   "created_or_released": "2026-12-05",
+   "date_type": "repo creation date (v0.5.0 released 2026-12-09 IST)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (days old, very active: 74 commits, multiple releases)",
+   "last_activity": "2026-12-09",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "LAN-only by design (no internet relay)",
+    "Windows and macOS only",
+    "README in Chinese",
+    "Latency figures (8.3 ms median) are author-reported, not independently verified"
+   ],
+   "metrics": {
+    "stars": 255,
+    "forks": 36,
+    "observed": "2026-12-09 05:11 IST"
+   },
+   "unverified": [
+    "latency benchmarks"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "Paxa/postbird",
+   "category": "Developer tools and databases",
+   "url": "https://github.com/Paxa/postbird",
+   "one_liner": "Long-running open-source PostgreSQL GUI client for macOS, Linux and Windows, revived with v0.9.x releases (v0.9.3), Snap Store publishing and connection status checks; featured on Show HN.",
+   "created_or_released": "2026-12-08",
+   "date_type": "release date (v0.9.3, IST)",
+   "discovery_case": "significant new release of an existing project",
+   "license": "MIT",
+   "maintenance_status": "actively maintained (releases 2026-11-16, 2026-11-18, 2026-12-08 IST)",
+   "last_activity": "2026-12-09",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Established category (alternatives: pgAdmin, DBeaver, Beekeeper Studio, TablePlus)",
+   "limitations": [
+    "Crowded category with mature alternatives",
+    "Postgres-only",
+    "Revival is recent; long-term cadence unproven"
+   ],
+   "metrics": {
+    "stars": 1710,
+    "forks": 131,
+    "observed": "2026-12-09 05:11 IST"
+   },
+   "unverified": [
+    "release changelog contents beyond commit messages"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "DominikScholz/walzer",
+   "category": "Creative coding and audio",
+   "url": "https://github.com/DominikScholz/walzer",
+   "one_liner": "Write songs in a few lines of JavaScript in a live browser editor, then play them in any app with a small Rust/WASM engine using sampled instruments and studio effects.",
+   "created_or_released": "2026-12-08",
+   "date_type": "repo creation date (IST)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (1 day old; README states early stage)",
+   "last_activity": "2026-12-08",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Meaningful variation (alternatives: Tone.js, Strudel)",
+   "limitations": [
+    "Self-described early stage",
+    "Only 6 commits so far",
+    "\"AI-first\" positioning; engine size/quality claims not verified"
+   ],
+   "metrics": {
+    "stars": 434,
+    "forks": 28,
+    "observed": "2026-12-09 05:11 IST"
+   },
+   "unverified": [
+    "engine size claims",
+    "latest_release"
+   ]
+  }
+ ]
+}
