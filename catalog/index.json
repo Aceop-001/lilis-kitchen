@@ -2,8 +2,8 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-08T05:50:48+05:30",
- "repo_count": 510,
+ "metadata_refreshed": "2026-12-09T05:40:04+05:30",
+ "repo_count": 513,
  "category_count": 17,
  "categories": [
   {
@@ -59,7 +59,7 @@
    "id": "08-databases-storage-backups-and-synchronization",
    "title": "💾 Databases, storage, backups, and synchronization",
    "description": "Databases, storage engines, backup tools, and file synchronization.",
-   "count": 22,
+   "count": 23,
    "file": "catalog/categories/08-databases-storage-backups-and-synchronization.json"
   },
   {
@@ -87,7 +87,7 @@
    "id": "12-self-hosted-applications-and-infrastructure",
    "title": "🏠 Self-hosted applications and infrastructure",
    "description": "Self-hosted applications and infrastructure you can run yourself.",
-   "count": 41,
+   "count": 42,
    "file": "catalog/categories/12-self-hosted-applications-and-infrastructure.json"
   },
   {
@@ -115,7 +115,7 @@
    "id": "16-useful-command-line-tools-and-small-utilities",
    "title": "🐚 Useful command-line tools and small utilities",
    "description": "Handy command-line tools and small utilities.",
-   "count": 48,
+   "count": 49,
    "file": "catalog/categories/16-useful-command-line-tools-and-small-utilities.json"
   },
   {

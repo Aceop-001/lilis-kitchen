@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-08T05:50:48+05:30",
+ "metadata_refreshed": "2026-12-09T05:40:04+05:30",
  "category": "💾 Databases, storage, backups, and synchronization",
  "category_id": "08-databases-storage-backups-and-synchronization",
- "repo_count": 22,
+ "repo_count": 23,
  "repositories": [
   {
    "name": "benbjohnson/litestream",
@@ -39,7 +39,7 @@
    "description": "ClickHouse® is a real-time analytics database management system",
    "description_source": "github",
    "language": "C++",
-   "stars": 51400,
+   "stars": 51500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -51,7 +51,7 @@
    "description": "DuckDB is a high-performance analytical database system",
    "description_source": "github",
    "language": "C++",
-   "stars": 43800,
+   "stars": 43900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -60,7 +60,7 @@
    "url": "https://github.com/infino-ai/infino",
    "category": "💾 Databases, storage, backups, and synchronization",
    "category_id": "08-databases-storage-backups-and-synchronization",
-   "description": "Retrieval library for agents. Full-text, vector, graph, and SQL indexes, stored on Parquet.",
+   "description": "Full-text, vector, hybrid and SQL search over one copy of your data. 2× faster than Lucene. No servers: the index is plain Parquet on S3 or local disk.",
    "description_source": "github",
    "language": "Rust",
    "stars": 200,
@@ -101,6 +101,18 @@
    "language": "Go",
    "stars": 61300,
    "archived": true,
+   "metadata_status": "live"
+  },
+  {
+   "name": "paxa/postbird",
+   "url": "https://github.com/paxa/postbird",
+   "category": "💾 Databases, storage, backups, and synchronization",
+   "category_id": "08-databases-storage-backups-and-synchronization",
+   "description": "Open source PostgreSQL GUI client for macOS, Linux and Windows",
+   "description_source": "github",
+   "language": "TypeScript",
+   "stars": 1700,
+   "archived": false,
    "metadata_status": "live"
   },
   {
@@ -147,7 +159,7 @@
    "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
    "description_source": "github",
    "language": "C",
-   "stars": 78000,
+   "stars": 78100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -255,7 +267,7 @@
    "description": "A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decompression than LZ4 and zstd at equivalent ratios.",
    "description_source": "github",
    "language": "C++",
-   "stars": 509,
+   "stars": 512,
    "archived": false,
    "metadata_status": "live"
   },
@@ -267,7 +279,7 @@
    "description": "Peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 211,
+   "stars": 213,
    "archived": false,
    "metadata_status": "live"
   }
