@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-11",
+ "source": "Omori daily Top 5 scan (GitHub search API, GitHub trending, HN Algolia; Reddit .json failed 403)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "tiann/iDroid",
+   "category": "Mobile, emulation and virtualization",
+   "url": "https://github.com/tiann/iDroid",
+   "one_liner": "Android app that boots unmodified iOS natively on arm64 Android phones via ikernel, a small stand-in for Apple's XNU kernel, without root, flashing, CPU emulation or a hypervisor.",
+   "created_or_released": "2026-12-09",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "GPL-3.0",
+   "maintenance_status": "newer/promising (days old); latest release v0.3 released 2026-12-10",
+   "last_activity": "2026-12-11",
+   "usefulness": 9,
+   "technical_quality": 9,
+   "originality": "Highly original",
+   "limitations": [
+    "Work in progress; known issues documented",
+    "Downloads iOS firmware from Apple at runtime; legal/ToS questions for users",
+    "Claims not independently tested"
+   ],
+   "metrics": {
+    "stars": 4742,
+    "forks": 575,
+    "observed": "2026-12-11 05:09 IST"
+   },
+   "unverified": [
+    "device compatibility list"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "anomalyco/tear",
+   "category": "Testing and developer tools",
+   "url": "https://github.com/anomalyco/tear",
+   "one_liner": "Deterministic simulation and model-based/property testing toolkit (TypeScript, Rust, Swift) that drives real apps in many interleavings, shrinks failures and gives exact replay tokens.",
+   "created_or_released": "2026-12-10",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (days old); latest release v0.3.1 released 2026-12-11",
+   "last_activity": "2026-12-11",
+   "usefulness": 8,
+   "technical_quality": 9,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Created 2026-12-10; API likely to change",
+    "Effectiveness on large real systems not verified"
+   ],
+   "metrics": {
+    "stars": 686,
+    "forks": 13,
+    "observed": "2026-12-11 05:09 IST"
+   },
+   "unverified": []
+  },
+  {
+   "rank": 3,
+   "name": "marselnenaj/tachyon",
+   "category": "Geospatial and self-hosted infrastructure",
+   "url": "https://github.com/marselnenaj/tachyon",
+   "one_liner": "Single-binary Rust world geocoder with a drop-in Photon API, compact per-country shards and low-RAM operation.",
+   "created_or_released": "2026-12-09",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (days old); latest release v0.1.15 released 2026-12-11",
+   "last_activity": "2026-12-11",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Benchmarks are author-run vs Photon",
+    "Single maintainer, days old"
+   ],
+   "metrics": {
+    "stars": 327,
+    "forks": 26,
+    "observed": "2026-12-11 05:09 IST"
+   },
+   "unverified": [
+    "benchmark figures (3,250 req/s planet etc.)"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "facebookresearch/universal-brain",
+   "category": "AI research models (neuroscience)",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "one_liner": "Code for the Universal Brain Model, one foundation model for EEG, MEG, iEEG, fMRI and fNIRS recordings, with paper, tutorials and Hugging Face weights.",
+   "created_or_released": "2026-12-09",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (days old); latest release v0.1.1 released 2026-12-09",
+   "last_activity": "2026-12-09",
+   "usefulness": 6,
+   "technical_quality": 9,
+   "originality": "Highly original",
+   "limitations": [
+    "Weights are CC BY-NC 4.0 (non-commercial); code is MIT",
+    "Niche audience (neuroscience/BCI)"
+   ],
+   "metrics": {
+    "stars": 1096,
+    "forks": 126,
+    "observed": "2026-12-11 05:09 IST"
+   },
+   "unverified": [
+    "NeuralBench first-place claims"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "weightspacelabs/theta",
+   "category": "AI research models",
+   "url": "https://github.com/weightspacelabs/theta",
+   "one_liner": "Theta, a conditional-VAE foundation model that encodes neural-network weights into a latent space and decodes them back into working networks (200M/1B/3B checkpoints).",
+   "created_or_released": "2026-12-08",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (days old); latest release v1.0.2 released 2026-12-09",
+   "last_activity": "2026-12-09",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Highly original",
+   "limitations": [
+    "Research-stage; practical use cases still unproven",
+    "Checkpoint weights license not verified separately from MIT code"
+   ],
+   "metrics": {
+    "stars": 608,
+    "forks": 69,
+    "observed": "2026-12-11 05:09 IST"
+   },
+   "unverified": [
+    "weights license"
+   ]
+  }
+ ]
+}
