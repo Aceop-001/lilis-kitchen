@@ -2,8 +2,8 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-11T05:36:45+05:30",
- "repo_count": 513,
+ "metadata_refreshed": "2026-12-11T05:38:12+05:30",
+ "repo_count": 518,
  "category_count": 17,
  "repositories": [
   {
@@ -1107,6 +1107,18 @@
    "description_source": "github",
    "language": "Python",
    "stars": 98600,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "weightspacelabs/theta",
+   "url": "https://github.com/weightspacelabs/theta",
+   "category": "🧠 LLM inference, local AI, and model serving",
+   "category_id": "03-llm-inference-local-ai-and-model-serving",
+   "description": "Theta - a foundation model of neural networks",
+   "description_source": "github",
+   "language": "Python",
+   "stars": 609,
    "archived": false,
    "metadata_status": "live"
   },
@@ -2887,6 +2899,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "tiann/idroid",
+   "url": "https://github.com/tiann/idroid",
+   "category": "🔐 Security, privacy, and reverse engineering",
+   "category_id": "09-security-privacy-and-reverse-engineering",
+   "description": "Open an app. You're in iOS.",
+   "description_source": "github",
+   "language": "C++",
+   "stars": 4800,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "trufflesecurity/trufflehog",
    "url": "https://github.com/trufflesecurity/trufflehog",
    "category": "🔐 Security, privacy, and reverse engineering",
@@ -4099,6 +4123,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "marselnenaj/tachyon",
+   "url": "https://github.com/marselnenaj/tachyon",
+   "category": "🏠 Self-hosted applications and infrastructure",
+   "category_id": "12-self-hosted-applications-and-infrastructure",
+   "description": "A world geocoder in a single Rust binary. 9.57 GiB planet, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.",
+   "description_source": "github",
+   "language": "Rust",
+   "stars": 328,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "miniflux/v2",
    "url": "https://github.com/miniflux/v2",
    "category": "🏠 Self-hosted applications and infrastructure",
@@ -4323,6 +4359,18 @@
    "description_source": "github",
    "language": "Go",
    "stars": 66100,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "anomalyco/tear",
+   "url": "https://github.com/anomalyco/tear",
+   "category": "🔍 Observability, testing, and debugging",
+   "category_id": "13-observability-testing-and-debugging",
+   "description": "Deterministic simulation and model-based testing. Verify your code.",
+   "description_source": "github",
+   "language": "TypeScript",
+   "stars": 699,
    "archived": false,
    "metadata_status": "live"
   },
@@ -4923,6 +4971,18 @@
    "description_source": "github",
    "language": "TypeScript",
    "stars": 66900,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "facebookresearch/universal-brain",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "category": "🎓 Research tools, documentation, and learning resources",
+   "category_id": "15-research-tools-documentation-and-learning-resources",
+   "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+   "description_source": "github",
+   "language": "Jupyter Notebook",
+   "stars": 1100,
    "archived": false,
    "metadata_status": "live"
   },

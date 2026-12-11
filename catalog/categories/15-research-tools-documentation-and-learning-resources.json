@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-11T05:36:45+05:30",
+ "metadata_refreshed": "2026-12-11T05:38:12+05:30",
  "category": "🎓 Research tools, documentation, and learning resources",
  "category_id": "15-research-tools-documentation-and-learning-resources",
- "repo_count": 35,
+ "repo_count": 36,
  "repositories": [
   {
    "name": "archivebox/archivebox",
@@ -88,6 +88,18 @@
    "description_source": "github",
    "language": "TypeScript",
    "stars": 66900,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "facebookresearch/universal-brain",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "category": "🎓 Research tools, documentation, and learning resources",
+   "category_id": "15-research-tools-documentation-and-learning-resources",
+   "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+   "description_source": "github",
+   "language": "Jupyter Notebook",
+   "stars": 1100,
    "archived": false,
    "metadata_status": "live"
   },

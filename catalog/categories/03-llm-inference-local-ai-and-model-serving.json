@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-11T05:36:45+05:30",
+ "metadata_refreshed": "2026-12-11T05:38:12+05:30",
  "category": "🧠 LLM inference, local AI, and model serving",
  "category_id": "03-llm-inference-local-ai-and-model-serving",
- "repo_count": 36,
+ "repo_count": 37,
  "repositories": [
   {
    "name": "adventists-ai/sophon-realtime",
@@ -436,6 +436,18 @@
    "description_source": "github",
    "language": "Python",
    "stars": 98600,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "weightspacelabs/theta",
+   "url": "https://github.com/weightspacelabs/theta",
+   "category": "🧠 LLM inference, local AI, and model serving",
+   "category_id": "03-llm-inference-local-ai-and-model-serving",
+   "description": "Theta - a foundation model of neural networks",
+   "description_source": "github",
+   "language": "Python",
+   "stars": 609,
    "archived": false,
    "metadata_status": "live"
   }

@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-11T05:36:45+05:30",
+ "metadata_refreshed": "2026-12-11T05:38:12+05:30",
  "category": "🏠 Self-hosted applications and infrastructure",
  "category_id": "12-self-hosted-applications-and-infrastructure",
- "repo_count": 42,
+ "repo_count": 43,
  "repositories": [
   {
    "name": "adguardteam/adguardhome",
@@ -280,6 +280,18 @@
    "description_source": "github",
    "language": "JavaScript",
    "stars": 95400,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "marselnenaj/tachyon",
+   "url": "https://github.com/marselnenaj/tachyon",
+   "category": "🏠 Self-hosted applications and infrastructure",
+   "category_id": "12-self-hosted-applications-and-infrastructure",
+   "description": "A world geocoder in a single Rust binary. 9.57 GiB planet, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.",
+   "description_source": "github",
+   "language": "Rust",
+   "stars": 328,
    "archived": false,
    "metadata_status": "live"
   },

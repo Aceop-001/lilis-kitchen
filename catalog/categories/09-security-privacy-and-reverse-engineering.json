@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-11T05:36:45+05:30",
+ "metadata_refreshed": "2026-12-11T05:38:12+05:30",
  "category": "🔐 Security, privacy, and reverse engineering",
  "category_id": "09-security-privacy-and-reverse-engineering",
- "repo_count": 58,
+ "repo_count": 59,
  "repositories": [
   {
    "name": "Snapintosh/Snapintosh",
@@ -616,6 +616,18 @@
    "description_source": "github",
    "language": "Python",
    "stars": 1900,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "tiann/idroid",
+   "url": "https://github.com/tiann/idroid",
+   "category": "🔐 Security, privacy, and reverse engineering",
+   "category_id": "09-security-privacy-and-reverse-engineering",
+   "description": "Open an app. You're in iOS.",
+   "description_source": "github",
+   "language": "C++",
+   "stars": 4800,
    "archived": false,
    "metadata_status": "live"
   },

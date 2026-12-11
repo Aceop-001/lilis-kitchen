@@ -2,7 +2,7 @@
 
 A curated, categorized catalog of open-source GitHub projects, refreshed daily and published as a browsable index, a machine-readable JSON dataset, and an installable Agent Skill.
 
-**513 repositories** across **17 categories**. Metadata last refreshed **2026-12-11 05:36 IST**.
+**518 repositories** across **17 categories**. Metadata last refreshed **2026-12-11 05:38 IST**.
 
 [Categories](#categories) | [Catalog](#catalog) | [Agent Skill](#agent-skill) | [JSON data](#machine-readable-catalog) | [Contributing](#contributing)
 
@@ -25,19 +25,19 @@ Coverage includes AI agents and agent skills, local model inference, retrieval a
 | --: | --- | --: | --- |
 | 1 | [AI agents and agent frameworks](#ai-agents-and-agent-frameworks) | 38 | Frameworks and toolkits for building autonomous AI agents and multi-agent workflows. |
 | 2 | [Agent skills, reusable instructions, and tool integrations](#agent-skills-reusable-instructions-and-tool-integrations) | 18 | Reusable agent skills, instruction sets, and tool integrations that extend what agents can do. |
-| 3 | [LLM inference, local AI, and model serving](#llm-inference-local-ai-and-model-serving) | 36 | Tools for running, serving, and optimizing AI models locally or on your own infrastructure. |
+| 3 | [LLM inference, local AI, and model serving](#llm-inference-local-ai-and-model-serving) | 37 | Tools for running, serving, and optimizing AI models locally or on your own infrastructure. |
 | 4 | [RAG, vector search, and knowledge management](#rag-vector-search-and-knowledge-management) | 19 | Retrieval-augmented generation, vector databases, and knowledge-management systems. |
 | 5 | [AI coding assistants and developer productivity](#ai-coding-assistants-and-developer-productivity) | 24 | AI coding assistants and tools that make developers more productive. |
 | 6 | [Automation, workflows, and scripting](#automation-workflows-and-scripting) | 14 | Workflow automation, task runners, and scripting tools. |
 | 7 | [APIs, MCP servers, and integrations](#apis-mcp-servers-and-integrations) | 17 | API tooling, Model Context Protocol (MCP) servers, and service integrations. |
 | 8 | [Databases, storage, backups, and synchronization](#databases-storage-backups-and-synchronization) | 23 | Databases, storage engines, backup tools, and file synchronization. |
-| 9 | [Security, privacy, and reverse engineering](#security-privacy-and-reverse-engineering) | 58 | Security, privacy, and reverse-engineering tools. |
+| 9 | [Security, privacy, and reverse engineering](#security-privacy-and-reverse-engineering) | 59 | Security, privacy, and reverse-engineering tools. |
 | 10 | [Programming languages, compilers, and developer tooling](#programming-languages-compilers-and-developer-tooling) | 44 | Programming languages, compilers, and developer tooling. |
 | 11 | [Web development and application frameworks](#web-development-and-application-frameworks) | 27 | Web development and application frameworks. |
-| 12 | [Self-hosted applications and infrastructure](#self-hosted-applications-and-infrastructure) | 42 | Self-hosted applications and infrastructure you can run yourself. |
-| 13 | [Observability, testing, and debugging](#observability-testing-and-debugging) | 23 | Observability, testing, and debugging tools. |
+| 12 | [Self-hosted applications and infrastructure](#self-hosted-applications-and-infrastructure) | 43 | Self-hosted applications and infrastructure you can run yourself. |
+| 13 | [Observability, testing, and debugging](#observability-testing-and-debugging) | 24 | Observability, testing, and debugging tools. |
 | 14 | [Data engineering and analytics](#data-engineering-and-analytics) | 20 | Data engineering, pipelines, and analytics. |
-| 15 | [Research tools, documentation, and learning resources](#research-tools-documentation-and-learning-resources) | 35 | Research tools, documentation, and learning resources. |
+| 15 | [Research tools, documentation, and learning resources](#research-tools-documentation-and-learning-resources) | 36 | Research tools, documentation, and learning resources. |
 | 16 | [Useful command-line tools and small utilities](#useful-command-line-tools-and-small-utilities) | 49 | Handy command-line tools and small utilities. |
 | 17 | [Digital independence and long-term personal infrastructure](#digital-independence-and-long-term-personal-infrastructure) | 26 | Projects for digital independence and long-term personal infrastructure. |
 
@@ -210,6 +210,7 @@ Tools for running, serving, and optimizing AI models locally or on your own infr
 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. | Python | 83.2k |
 | [video-rebirth/hyperflow-h3-flash](https://github.com/video-rebirth/hyperflow-h3-flash) | HyperFlow H3 Flash: Video Rebirth's 13.7B, 4- to 8-step compressed MiniMax-H3 for joint video and audio generation (INT8 and GGUF) | Python | 271 |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | A high-throughput and memory-efficient inference and serving engine for LLMs | Python | 98.6k |
+| [weightspacelabs/theta](https://github.com/weightspacelabs/theta) | Theta - a foundation model of neural networks | Python | 609 |
 
 [Back to categories](#categories)
 
@@ -412,6 +413,7 @@ Security, privacy, and reverse-engineering tools.
 | [tailscale/tailscale](https://github.com/tailscale/tailscale) | The easiest, most secure way to use WireGuard and 2FA. | Go | 40.7k |
 | [theorem-labs/oss-verify-proofs](https://github.com/theorem-labs/oss-verify-proofs) | Theorem statements about OSS-Fuzz fuzz targets as compiled RISC-V binaries, and machine-checked Rocq proofs of them | Rocq Prover | 235 |
 | [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) | Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, H… | Python | 1.9k |
+| [tiann/idroid](https://github.com/tiann/idroid) | Open an app. You're in iOS. | C++ | 4.8k |
 | [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | Find, verify, and analyze leaked credentials | Go | 30k |
 | [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files no… | C | 9k |
 | [verlintas/noir](https://github.com/verlintas/noir) | 手机隐私审计：用 adb 扫出 Android 应用的权限、上报端点与数据流向，并给出可回滚的处置。Desktop Android leak audit: permissions, endpoints, data flows, reversible fixes. | Kotlin | 3.9k |
@@ -541,6 +543,7 @@ Self-hosted applications and infrastructure you can run yourself.
 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | Production-Grade Container Scheduling and Management | Go | 128.9k |
 | [lonewolf-im/lonewolf](https://github.com/lonewolf-im/lonewolf) | XMPP with teeth | Rust | 131 |
 | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | A fancy self-hosted monitoring tool | JavaScript | 95.4k |
+| [marselnenaj/tachyon](https://github.com/marselnenaj/tachyon) | A world geocoder in a single Rust binary. 9.57 GiB planet, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API. | Rust | 328 |
 | [miniflux/v2](https://github.com/miniflux/v2) | Minimalist and opinionated feed reader | Go | 10k |
 | [nextcloud/server](https://github.com/nextcloud/server) | Nextcloud server, a safe home for all your data | PHP | 37.8k |
 | [nginx/nginx](https://github.com/nginx/nginx) | The official NGINX Open Source repository. | C | 34.5k |
@@ -568,6 +571,7 @@ Observability, testing, and debugging tools.
 
 | Repository | Description | Language | Stars |
 | --- | --- | --- | --: |
+| [anomalyco/tear](https://github.com/anomalyco/tear) | Deterministic simulation and model-based testing. Verify your code. | TypeScript | 699 |
 | [arize-ai/phoenix](https://github.com/arize-ai/phoenix) | AI Observability & Evaluation | Python | 12.6k |
 | [brendangregg/flamegraph](https://github.com/brendangregg/flamegraph) | Stack trace visualizer | Perl | 19.9k |
 | [confident-ai/deepeval](https://github.com/confident-ai/deepeval) | The LLM Evaluation Framework | Python | 20.2k |
@@ -635,6 +639,7 @@ Research tools, documentation, and learning resources.
 | [d3xvn/pawn](https://github.com/d3xvn/pawn) | A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark | Python | 358 |
 | [dbreunig/nesformer](https://github.com/dbreunig/nesformer) | An NES CPU compiled into the weights of a stock Qwen3.5 model | Python | 308 |
 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. | Python | 380k |
+| [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) | Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS | Jupyter Notebook | 1.1k |
 | [freecodecamp/freecodecamp](https://github.com/freecodecamp/freecodecamp) | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | TypeScript | 460.2k |
 | [fursoy/fursoy-cpu](https://github.com/fursoy/fursoy-cpu) | 64-bit out-of-order superscalar RISC-V processor (RV64IMAFDV + Zba/Zbb) in SystemVerilog. Boots Linux 6.6.50 + BusyBox under Sv39 virtual m… | C++ | 70 |
 | [gildas-lormeau/singlefile](https://github.com/gildas-lormeau/singlefile) | Web Extension for saving a faithful copy of a complete web page in a single HTML file | JavaScript | 23.1k |

@@ -2,11 +2,23 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-11T05:36:45+05:30",
+ "metadata_refreshed": "2026-12-11T05:38:12+05:30",
  "category": "🔍 Observability, testing, and debugging",
  "category_id": "13-observability-testing-and-debugging",
- "repo_count": 23,
+ "repo_count": 24,
  "repositories": [
+  {
+   "name": "anomalyco/tear",
+   "url": "https://github.com/anomalyco/tear",
+   "category": "🔍 Observability, testing, and debugging",
+   "category_id": "13-observability-testing-and-debugging",
+   "description": "Deterministic simulation and model-based testing. Verify your code.",
+   "description_source": "github",
+   "language": "TypeScript",
+   "stars": 699,
+   "archived": false,
+   "metadata_status": "live"
+  },
   {
    "name": "arize-ai/phoenix",
    "url": "https://github.com/arize-ai/phoenix",
