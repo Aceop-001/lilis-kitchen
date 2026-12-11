@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-09T05:40:04+05:30",
+ "metadata_refreshed": "2026-12-11T05:36:45+05:30",
  "category": "🤖 AI agents and agent frameworks",
  "category_id": "01-ai-agents-and-agent-frameworks",
  "repo_count": 38,
@@ -15,7 +15,7 @@
    "description": "The self-managing agent platform",
    "description_source": "github",
    "language": "Python",
-   "stars": 43400,
+   "stars": 43500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -27,7 +27,7 @@
    "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
    "description_source": "github",
    "language": "Python",
-   "stars": 123100,
+   "stars": 123200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -39,7 +39,7 @@
    "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
    "description_source": "github",
    "language": "Go",
-   "stars": 266,
+   "stars": 268,
    "archived": false,
    "metadata_status": "live"
   },
@@ -51,7 +51,7 @@
    "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
    "description_source": "github",
    "language": "Python",
-   "stars": 61600,
+   "stars": 61700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -63,7 +63,7 @@
    "description": "Towards a More Autonomous Agent System",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 25300,
+   "stars": 25400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -75,7 +75,7 @@
    "description": "MacOS & iOS simulators for AI agents, on Linux VMs (No GPU).",
    "description_source": "github",
    "language": "Rust",
-   "stars": 706,
+   "stars": 721,
    "archived": false,
    "metadata_status": "live"
   },
@@ -87,7 +87,7 @@
    "description": "An open-source, faster Devin alternative",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 2000,
+   "stars": 2100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -147,7 +147,7 @@
    "description": "🤗 smolagents: a barebones library for agents that think in code.",
    "description_source": "github",
    "language": "Python",
-   "stars": 30700,
+   "stars": 30800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -164,16 +164,16 @@
    "metadata_status": "live"
   },
   {
-   "name": "openartifactsai/open-artifacts",
-   "url": "https://github.com/openartifactsai/open-artifacts",
+   "name": "JimLiu/open-artifact",
+   "url": "https://github.com/JimLiu/open-artifact",
    "category": "🤖 AI agents and agent frameworks",
    "category_id": "01-ai-agents-and-agent-frameworks",
-   "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-   "description_source": "github",
-   "language": "TypeScript",
-   "stars": 1300,
-   "archived": false,
-   "metadata_status": "live"
+   "description": "Agent- and model-agnostic local Artifacts: coding agents write plain-file slides, UIs, dashboards, docs or whiteboards that open in a local editor for editing, comments and export, with feedback sent back to the agent.",
+   "description_source": "vault_note",
+   "language": null,
+   "stars": null,
+   "archived": null,
+   "metadata_status": "unavailable"
   },
   {
    "name": "josssphzhou/poki",
@@ -207,7 +207,7 @@
    "description": "Build resilient agents.",
    "description_source": "github",
    "language": "Python",
-   "stars": 46000,
+   "stars": 46100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -231,7 +231,7 @@
    "description": "Open-source generalist game agent claimed to complete full-length AAA games in real time, with model weights, dataset and technical report.",
    "description_source": "vault_note",
    "language": "Python",
-   "stars": 1700,
+   "stars": 2000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -255,7 +255,7 @@
    "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
    "description_source": "github",
    "language": "Python",
-   "stars": 70200,
+   "stars": 70300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -315,7 +315,7 @@
    "description": "🙌 OpenHands: AI-Driven Development",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 95200,
+   "stars": 95300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -327,7 +327,7 @@
    "description": "The harness of Open Math OS, infrastructure for Math 2.0. Built for everyday math research.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 270,
+   "stars": 272,
    "archived": false,
    "metadata_status": "live"
   },
@@ -351,7 +351,7 @@
    "description": "A browser built for agents - no focus stealing, a tiny footprint, all tabs in one view.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 311,
+   "stars": 312,
    "archived": false,
    "metadata_status": "live"
   },
@@ -399,7 +399,7 @@
    "description": "DSPy: The framework for programming—not prompting—language models",
    "description_source": "github",
    "language": "Python",
-   "stars": 39400,
+   "stars": 39500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -411,7 +411,7 @@
    "description": "SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024]",
    "description_source": "github",
    "language": "Python",
-   "stars": 20900,
+   "stars": 21000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -423,7 +423,7 @@
    "description": "Computer use CLI for AI agents",
    "description_source": "github",
    "language": "Rust",
-   "stars": 28500,
+   "stars": 28700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -435,7 +435,7 @@
    "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
    "description_source": "github",
    "language": "Kotlin",
-   "stars": 11000,
+   "stars": 11200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -459,7 +459,7 @@
    "description": "OPAL: a reactive optimizer. A coding agent rewrites the optimizer while your model trains.",
    "description_source": "github",
    "language": "Python",
-   "stars": 490,
+   "stars": 491,
    "archived": false,
    "metadata_status": "live"
   }
