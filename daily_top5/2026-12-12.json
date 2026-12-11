@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-12",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "ACE-Music/ACE-Music-V1-Flash",
+   "category": "Generative AI models and local inference",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "one_liner": "Local text-to-full-song music generation (looped 2B LM + DiT + audio decoder) streaming faster than real time on MLX, PyTorch/vLLM and C++.",
+   "created_or_released": "2026-12-11",
+   "date_type": "repo creation date (v0.1.0 released 2026-12-11)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (1 day old, org-backed, HF model + Space published)",
+   "last_activity": "2026-12-11",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "1 day old; SOTA and speed claims not independently verified",
+    "Hardware requirements and model weight license terms not checked separately"
+   ],
+   "metrics": {
+    "stars": 261,
+    "forks": 12,
+    "observed": "2026-12-12 05:04 IST"
+   },
+   "unverified": [
+    "SOTA music quality claim",
+    "faster-than-playback streaming speed"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "BradleyFarquharson/cohere-metal",
+   "category": "Speech recognition and on-device inference",
+   "url": "https://github.com/BradleyFarquharson/cohere-metal",
+   "one_liner": "Unofficial Swift port of Cohere Transcribe 2.0 Nano on hand-written Metal kernels for Mac GPUs, with no PyTorch/Core ML/MLX at runtime.",
+   "created_or_released": "2026-12-08",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active (63 commits in 4 days)",
+   "last_activity": "2026-12-11",
+   "usefulness": 7,
+   "technical_quality": 9,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Apple Silicon/macOS only",
+    "Single-maintainer unofficial port; no tagged release"
+   ],
+   "metrics": {
+    "stars": 187,
+    "forks": 19,
+    "observed": "2026-12-12 05:04 IST"
+   },
+   "unverified": [
+    "397x real time and 1.77% WER on LibriSpeech test-clean (author's M5 Pro benchmark)",
+    "latest_release"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "antfu/sketch-svg-match",
+   "category": "Web development and developer tools",
+   "url": "https://github.com/antfu/sketch-svg-match",
+   "one_liner": "Freehand sketch and visual-similarity matching engine that finds SVG icons from a drawn sketch.",
+   "created_or_released": "2026-12-09",
+   "date_type": "repo creation date (v0.1.1 released 2026-12-11)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (established maintainer, tagged releases)",
+   "last_activity": "2026-12-11",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Early v0.1.x; matching accuracy not evaluated",
+    "Niche use case (icon search)"
+   ],
+   "metrics": {
+    "stars": 321,
+    "forks": 15,
+    "observed": "2026-12-12 05:04 IST"
+   },
+   "unverified": [
+    "matching accuracy"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "lxe/inference-optimization",
+   "category": "LLM inference, local AI, and model serving",
+   "url": "https://github.com/lxe/inference-optimization",
+   "one_liner": "Markdown-first library of LLM inference optimization techniques with ranked search and a read-only API.",
+   "created_or_released": "2026-12-09",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "CC0-1.0",
+   "maintenance_status": "newer/promising (21 commits)",
+   "last_activity": "2026-12-10",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Knowledge base, not a tool; content accuracy depends on curation",
+    "Single maintainer; no release"
+   ],
+   "metrics": {
+    "stars": 259,
+    "forks": 31,
+    "observed": "2026-12-12 05:04 IST"
+   },
+   "unverified": [
+    "coverage/accuracy of technique entries",
+    "latest_release"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "warpdotdev/open-factory-spec",
+   "category": "AI agents and developer workflow",
+   "url": "https://github.com/warpdotdev/open-factory-spec",
+   "one_liner": "Open declarative Markdown/YAML specification for defining team-wide 'software factories' of agents, workflows, triggers, governance and eval loops as code.",
+   "created_or_released": "2026-12-09",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (vendor-backed, very few commits)",
+   "last_activity": "2026-12-11",
+   "usefulness": 6,
+   "technical_quality": 6,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Spec only (2 commits); adoption beyond Warp unproven",
+    "Vendor-driven spec may be tied to Warp's product"
+   ],
+   "metrics": {
+    "stars": 669,
+    "forks": 38,
+    "observed": "2026-12-12 05:04 IST"
+   },
+   "unverified": [
+    "third-party implementations",
+    "latest_release"
+   ]
+  }
+ ]
+}
