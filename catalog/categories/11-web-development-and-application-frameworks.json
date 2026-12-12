@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-11T05:38:12+05:30",
+ "metadata_refreshed": "2026-12-12T05:36:17+05:30",
  "category": "🌐 Web development and application frameworks",
  "category_id": "11-web-development-and-application-frameworks",
- "repo_count": 27,
+ "repo_count": 28,
  "repositories": [
   {
    "name": "antfu/img-auto-parallax",
@@ -15,7 +15,19 @@
    "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 1000,
+   "stars": 1100,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "antfu/sketch-svg-match",
+   "url": "https://github.com/antfu/sketch-svg-match",
+   "category": "🌐 Web development and application frameworks",
+   "category_id": "11-web-development-and-application-frameworks",
+   "description": "Freehand sketch and visual similarity matching engine for SVG icons",
+   "description_source": "github",
+   "language": "TypeScript",
+   "stars": 321,
    "archived": false,
    "metadata_status": "live"
   },
@@ -51,7 +63,7 @@
    "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
    "description_source": "github",
    "language": "C++",
-   "stars": 124400,
+   "stars": 124300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -99,19 +111,19 @@
    "description": "Web framework built on Web Standards",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 33500,
+   "stars": 33400,
    "archived": false,
    "metadata_status": "live"
   },
   {
-   "name": "humpalumps/ultra-water",
-   "url": "https://github.com/humpalumps/ultra-water",
+   "name": "IanCadle/Ultra-Water",
+   "url": "https://github.com/IanCadle/Ultra-Water",
    "category": "🌐 Web development and application frameworks",
    "category_id": "11-web-development-and-application-frameworks",
    "description": "Real-time FFT ocean renderer for three.js (WebGL2): shore breakers, foam, caustics, underwater rendering and buoyancy at 170–300 fps",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 704,
+   "stars": 705,
    "archived": false,
    "metadata_status": "live"
   },
@@ -147,7 +159,7 @@
    "description": "The native runtime for three.js: three.js, down to the metal. 45× smaller than Electron, on a Sony PS3, and path-traced at 60 fps on ray-tracing GPUs.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 845,
+   "stars": 850,
    "archived": false,
    "metadata_status": "live"
   },
@@ -159,7 +171,7 @@
    "description": "The open-source Dynamic Island for React, installed with shadcn.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 903,
+   "stars": 905,
    "archived": false,
    "metadata_status": "live"
   },
@@ -171,7 +183,7 @@
    "description": "Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view.",
    "description_source": "github",
    "language": "Python",
-   "stars": 437,
+   "stars": 438,
    "archived": false,
    "metadata_status": "live"
   },
@@ -219,7 +231,7 @@
    "description": "web development for the rest of us",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 90300,
+   "stars": 90200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -267,7 +279,7 @@
    "description": "The React Framework",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 144100,
+   "stars": 144000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -279,7 +291,7 @@
    "description": "Next generation frontend tooling. It's fast!",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 84600,
+   "stars": 84500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -327,7 +339,7 @@
    "description": "The web framework for content-driven websites.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 64700,
+   "stars": 64600,
    "archived": false,
    "metadata_status": "live"
   }
