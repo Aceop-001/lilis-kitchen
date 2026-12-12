@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-13",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "Azzurriii/egron",
+   "category": "Security and privacy (macOS)",
+   "url": "https://github.com/Azzurriii/egron",
+   "one_liner": "Open-source application firewall and network monitor for macOS that shows every outbound connection and lets you allow or block it.",
+   "created_or_released": "2026-12-08",
+   "date_type": "latest release date (v1.6.1; repo created 2026-11-26)",
+   "discovery_case": "significant new release of an existing project",
+   "license": "AGPL-3.0",
+   "maintenance_status": "active (frequent releases v1.6.0 2026-12-06, v1.6.1 2026-12-08; CI badge)",
+   "last_activity": "2026-12-12",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "macOS 15+ only",
+    "Young project (created 2026-11-26); alternatives LuLu (free) and Little Snitch (paid) are more mature",
+    "Security robustness not independently audited"
+   ],
+   "metrics": {
+    "stars": 183,
+    "forks": 6,
+    "observed": "2026-12-13 05:06 IST"
+   },
+   "unverified": [
+    "filtering reliability vs Little Snitch/LuLu"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "portable-markdown/pmd-rs",
+   "category": "Document formats and developer tools",
+   "url": "https://github.com/portable-markdown/pmd-rs",
+   "one_liner": "Rust reference implementation of Portable Markdown (PMD): parser/checker, layout engine, PDF/SVG export, Markdown compiler, CLI and WASM module.",
+   "created_or_released": "2026-12-11",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (83 commits in first 2 days, separate spec repo)",
+   "last_activity": "2026-12-12",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Brand-new format with no ecosystem adoption yet",
+    "No tagged release; alternatives Typst and Pandoc are far more established"
+   ],
+   "metrics": {
+    "stars": 166,
+    "forks": 6,
+    "observed": "2026-12-13 05:06 IST"
+   },
+   "unverified": [
+    "spec stability"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "plainprince/pwb",
+   "category": "Decentralized networking (P2P)",
+   "url": "https://github.com/plainprince/pwb",
+   "one_liner": "PlainWeb: a Rust serverless web stack with onion-routed domains, decentralized search, CRDT gossip merge and a browser for compressed .pwb site bundles.",
+   "created_or_released": "2026-10-16",
+   "date_type": "repo creation date (Show HN 2026-12-12, ~200 points)",
+   "discovery_case": "older project with exceptional value",
+   "license": "GPL-3.0",
+   "maintenance_status": "active, experimental (last push 2026-12-12)",
+   "last_activity": "2026-12-12",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Experimental; public network currently lists a single seed node",
+    "Privacy/security claims unaudited; alternatives IPFS, Freenet/Hyphanet, I2P"
+   ],
+   "metrics": {
+    "stars": 118,
+    "forks": 11,
+    "observed": "2026-12-13 05:06 IST"
+   },
+   "unverified": [
+    "privacy guarantees",
+    "scalability"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "tuct/alpstuga-esphome",
+   "category": "Hardware hacking and home automation",
+   "url": "https://github.com/tuct/alpstuga-esphome",
+   "one_liner": "ESPHome mod for the IKEA ALPSTUGA air monitor: an ESP32-C3 on the sensor's I²C bus adds a temperature offset and exposes all readings over Wi-Fi to Home Assistant.",
+   "created_or_released": "2026-12-12",
+   "date_type": "repo creation date (v1.0.0 released 2026-12-12)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (documented site, v1.0.0)",
+   "last_activity": "2026-12-12",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Requires opening the device and soldering; voids warranty",
+    "Niche: one IKEA model only"
+   ],
+   "metrics": {
+    "stars": 10,
+    "forks": 0,
+    "observed": "2026-12-13 05:06 IST"
+   },
+   "unverified": []
+  }
+ ]
+}
