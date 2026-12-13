@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-13T05:34:49+05:30",
+ "metadata_refreshed": "2026-12-13T05:36:02+05:30",
  "category": "🧰 Programming languages, compilers, and developer tooling",
  "category_id": "10-programming-languages-compilers-and-developer-tooling",
- "repo_count": 44,
+ "repo_count": 45,
  "repositories": [
   {
    "name": "afk-surf/xnulinux",
@@ -364,6 +364,18 @@
    "description_source": "github",
    "language": "TypeScript",
    "stars": 7300,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "portable-markdown/pmd-rs",
+   "url": "https://github.com/portable-markdown/pmd-rs",
+   "category": "🧰 Programming languages, compilers, and developer tooling",
+   "category_id": "10-programming-languages-compilers-and-developer-tooling",
+   "description": "The reference implementation of Portable Markdown (PMD) in Rust",
+   "description_source": "github",
+   "language": "Rust",
+   "stars": 166,
    "archived": false,
    "metadata_status": "live"
   },

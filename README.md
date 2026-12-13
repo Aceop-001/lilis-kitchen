@@ -2,7 +2,7 @@
 
 A curated, categorized catalog of open-source GitHub projects, refreshed daily and published as a browsable index, a machine-readable JSON dataset, and an installable Agent Skill.
 
-**523 repositories** across **17 categories**. Metadata last refreshed **2026-12-13 05:34 IST**.
+**527 repositories** across **17 categories**. Metadata last refreshed **2026-12-13 05:36 IST**.
 
 [Categories](#categories) | [Catalog](#catalog) | [Agent Skill](#agent-skill) | [JSON data](#machine-readable-catalog) | [Contributing](#contributing)
 
@@ -31,10 +31,10 @@ Coverage includes AI agents and agent skills, local model inference, retrieval a
 | 6 | [Automation, workflows, and scripting](#automation-workflows-and-scripting) | 14 | Workflow automation, task runners, and scripting tools. |
 | 7 | [APIs, MCP servers, and integrations](#apis-mcp-servers-and-integrations) | 17 | API tooling, Model Context Protocol (MCP) servers, and service integrations. |
 | 8 | [Databases, storage, backups, and synchronization](#databases-storage-backups-and-synchronization) | 23 | Databases, storage engines, backup tools, and file synchronization. |
-| 9 | [Security, privacy, and reverse engineering](#security-privacy-and-reverse-engineering) | 59 | Security, privacy, and reverse-engineering tools. |
-| 10 | [Programming languages, compilers, and developer tooling](#programming-languages-compilers-and-developer-tooling) | 44 | Programming languages, compilers, and developer tooling. |
+| 9 | [Security, privacy, and reverse engineering](#security-privacy-and-reverse-engineering) | 60 | Security, privacy, and reverse-engineering tools. |
+| 10 | [Programming languages, compilers, and developer tooling](#programming-languages-compilers-and-developer-tooling) | 45 | Programming languages, compilers, and developer tooling. |
 | 11 | [Web development and application frameworks](#web-development-and-application-frameworks) | 28 | Web development and application frameworks. |
-| 12 | [Self-hosted applications and infrastructure](#self-hosted-applications-and-infrastructure) | 43 | Self-hosted applications and infrastructure you can run yourself. |
+| 12 | [Self-hosted applications and infrastructure](#self-hosted-applications-and-infrastructure) | 45 | Self-hosted applications and infrastructure you can run yourself. |
 | 13 | [Observability, testing, and debugging](#observability-testing-and-debugging) | 24 | Observability, testing, and debugging tools. |
 | 14 | [Data engineering and analytics](#data-engineering-and-analytics) | 20 | Data engineering, pipelines, and analytics. |
 | 15 | [Research tools, documentation, and learning resources](#research-tools-documentation-and-learning-resources) | 36 | Research tools, documentation, and learning resources. |
@@ -369,6 +369,7 @@ Security, privacy, and reverse-engineering tools.
 | [aditya1404sal/wasmdroid](https://github.com/aditya1404sal/wasmdroid) | Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: op… | JavaScript | 1.5k |
 | [aggib/stroq](https://github.com/aggib/stroq) | Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local hooks that trace risky… | TypeScript | 264 |
 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more | Go | 40.2k |
+| [azzurriii/egron](https://github.com/azzurriii/egron) | An open source application firewall and network monitor for macOS. | Swift | 186 |
 | [bitwarden/server](https://github.com/bitwarden/server) | Bitwarden infrastructure/backend (API, database, Docker, etc). | C# | 20.8k |
 | [cybedefend/cybedefend](https://github.com/cybedefend/cybedefend) | Agentic ASPM, the open source Snyk alternative. A full security audit in one command | TypeScript | 550 |
 | [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs | Rust | 72.5k |
@@ -463,6 +464,7 @@ Programming languages, compilers, and developer tooling.
 | [nodejs/node](https://github.com/nodejs/node) | Node.js JavaScript runtime | JavaScript | 123.7k |
 | [oven-sh/bun](https://github.com/oven-sh/bun) | Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one | Rust | 97.3k |
 | [pithings/unkernel](https://github.com/pithings/unkernel) | A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second. | TypeScript | 7.3k |
+| [portable-markdown/pmd-rs](https://github.com/portable-markdown/pmd-rs) | The reference implementation of Portable Markdown (PMD) in Rust | Rust | 166 |
 | [praveenperera/warpspec](https://github.com/praveenperera/warpspec) | Beta GPU and multi-core CPU explicit-state model checker for TLA+, compiled from spec to Rust and PTX | Rust | 84 |
 | [python/cpython](https://github.com/python/cpython) | The Python programming language | Python | 77.9k |
 | [rauchg/xeet](https://github.com/rauchg/xeet) | X posts rendered to PNG without a browser, in safe Rust and WebAssembly. | JavaScript | 162 |
@@ -559,6 +561,7 @@ Self-hosted applications and infrastructure you can run yourself.
 | [oxydizer/rediwm](https://github.com/oxydizer/rediwm) | An independent Wayland desktop environment for Linux and FreeBSD. | Zig | 272 |
 | [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | A community-supported supercharged document management system: scan, index and archive all your documents | Python | 49.2k |
 | [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) | A black hole for Internet advertisements | Shell | 62.7k |
+| [plainprince/pwb](https://github.com/plainprince/pwb) | PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CR… | Rust | 119 |
 | [portainer/portainer](https://github.com/portainer/portainer) | Making Docker and Kubernetes management easy. | TypeScript | 39k |
 | [prusa3d/prusa-connect](https://github.com/prusa3d/prusa-connect) | Prusa Connect: a local server for your printers | Go | 375 |
 | [reason-machines/aspen](https://github.com/reason-machines/aspen) | A self-hostable Git server for agent-scale traffic: packs in object storage, per-branch history in Postgres. Pre-alpha. | Rust | 141 |
@@ -567,6 +570,7 @@ Self-hosted applications and infrastructure you can run yourself.
 | [sol1560/captae](https://github.com/sol1560/captae) | Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants | Rust | 2.4k |
 | [sqlpxc/airhand](https://github.com/sqlpxc/airhand) | High-performance, low-latency remote desktop QUIC transport · hardware encoding and decoding · up to 120 fps Windows · macOS · Linux · Andr… | Rust | 2.5k |
 | [traefik/traefik](https://github.com/traefik/traefik) | The Cloud Native Application Proxy | Go | 66k |
+| [tuct/alpstuga-esphome](https://github.com/tuct/alpstuga-esphome) | IKEA ALPSTUGA air quality sensor: settable temperature offset and all values over Wi-Fi via ESPHome, with a XIAO ESP32-C3 on the SEN63C I²C… | C++ | 10 |
 
 [Back to categories](#categories)
 

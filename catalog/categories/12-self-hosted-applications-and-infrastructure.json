@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-13T05:34:49+05:30",
+ "metadata_refreshed": "2026-12-13T05:36:02+05:30",
  "category": "🏠 Self-hosted applications and infrastructure",
  "category_id": "12-self-hosted-applications-and-infrastructure",
- "repo_count": 43,
+ "repo_count": 45,
  "repositories": [
   {
    "name": "adguardteam/adguardhome",
@@ -416,6 +416,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "plainprince/pwb",
+   "url": "https://github.com/plainprince/pwb",
+   "category": "🏠 Self-hosted applications and infrastructure",
+   "category_id": "12-self-hosted-applications-and-infrastructure",
+   "description": "PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom compressed .pwb bundles",
+   "description_source": "github",
+   "language": "Rust",
+   "stars": 119,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "portainer/portainer",
    "url": "https://github.com/portainer/portainer",
    "category": "🏠 Self-hosted applications and infrastructure",
@@ -520,6 +532,18 @@
    "description_source": "github",
    "language": "Go",
    "stars": 66000,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "tuct/alpstuga-esphome",
+   "url": "https://github.com/tuct/alpstuga-esphome",
+   "category": "🏠 Self-hosted applications and infrastructure",
+   "category_id": "12-self-hosted-applications-and-infrastructure",
+   "description": "IKEA ALPSTUGA air quality sensor: settable temperature offset and all values over Wi-Fi via ESPHome, with a XIAO ESP32-C3 on the SEN63C I²C bus",
+   "description_source": "github",
+   "language": "C++",
+   "stars": 10,
    "archived": false,
    "metadata_status": "live"
   }

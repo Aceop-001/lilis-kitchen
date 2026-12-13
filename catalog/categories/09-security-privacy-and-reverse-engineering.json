@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-13T05:34:49+05:30",
+ "metadata_refreshed": "2026-12-13T05:36:02+05:30",
  "category": "🔐 Security, privacy, and reverse engineering",
  "category_id": "09-security-privacy-and-reverse-engineering",
- "repo_count": 59,
+ "repo_count": 60,
  "repositories": [
   {
    "name": "Snapintosh/Snapintosh",
@@ -52,6 +52,18 @@
    "description_source": "github",
    "language": "Go",
    "stars": 40200,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "azzurriii/egron",
+   "url": "https://github.com/azzurriii/egron",
+   "category": "🔐 Security, privacy, and reverse engineering",
+   "category_id": "09-security-privacy-and-reverse-engineering",
+   "description": "An open source application firewall and network monitor for macOS.",
+   "description_source": "github",
+   "language": "Swift",
+   "stars": 186,
    "archived": false,
    "metadata_status": "live"
   },
