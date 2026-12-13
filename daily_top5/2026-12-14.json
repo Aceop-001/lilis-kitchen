@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-14",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "openface-ai/openface",
+   "category": "AI infrastructure and model distribution",
+   "url": "https://github.com/openface-ai/openface",
+   "one_liner": "Archival protocol, Go CLI, BitTorrent v2 seeder network and drop-in HF_ENDPOINT proxy that keeps open-weight models and datasets verifiable and downloadable if central hubs go down or delist them.",
+   "created_or_released": "2026-12-10",
+   "date_type": "repo creation date (latest release v0.4.0 published 2026-12-14 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (56 commits, 4 contributors, v0.4.0 within 4 days, changelog and protocol spec)",
+   "last_activity": "2026-12-14",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Days old; swarm and seeder availability unproven",
+    "Relies on community seeders for long-term permanence",
+    "Alternatives: Hugging Face mirrors, AcademicTorrents, IPFS pinning"
+   ],
+   "metrics": {
+    "stars": 413,
+    "forks": 49,
+    "observed": "2026-12-14 05:04 IST"
+   },
+   "unverified": [
+    "long-term seeder network size",
+    "censorship-resistance claims"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "ProtonLumo/lumo-code",
+   "category": "AI coding agents and developer tools",
+   "url": "https://github.com/ProtonLumo/lumo-code",
+   "one_liner": "Proton's privacy-first terminal coding agent built on Lumo: end-to-end encrypted requests, a PII-masking privacy mode, diff review, hash-chained signed session traces and MCP/plugin support.",
+   "created_or_released": "2026-12-10",
+   "date_type": "repo creation date (announced on Proton blog 2026-12-11)",
+   "discovery_case": "genuinely new repository",
+   "license": "GPL-3.0",
+   "maintenance_status": "active (official Proton org repo, pushes through 2026-12-14 IST)",
+   "last_activity": "2026-12-14",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Inference tied to Proton Lumo service; privacy relies on Proton's infrastructure claims",
+    "Only 3 commits visible (code drop); external contribution process unclear",
+    "Alternatives: OpenCode, Aider, Codex CLI, Claude Code"
+   ],
+   "metrics": {
+    "stars": 210,
+    "forks": 16,
+    "observed": "2026-12-14 05:04 IST"
+   },
+   "unverified": [
+    "no-logs and encryption claims (not independently audited)"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "ch-bas/rocketbox-threejs",
+   "category": "3D graphics and web game assets",
+   "url": "https://github.com/ch-bas/rocketbox-threejs",
+   "one_liner": "Microsoft's 115 MIT-licensed rigged Rocketbox avatars converted to optimised lightweight glTF for three.js, with a small loader.",
+   "created_or_released": "2026-12-12",
+   "date_type": "repo creation date",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (Show HN 2026-12-13, pushed 2026-12-14 IST)",
+   "last_activity": "2026-12-14",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Asset conversion/packaging project rather than new tech",
+    "Niche: three.js/WebXR developers",
+    "Alternatives: original microsoft/Microsoft-Rocketbox (FBX), Ready Player Me"
+   ],
+   "metrics": {
+    "stars": 21,
+    "forks": 12,
+    "observed": "2026-12-14 05:04 IST"
+   },
+   "unverified": [
+    "file-size/performance improvements vs originals"
+   ]
+  }
+ ]
+}
