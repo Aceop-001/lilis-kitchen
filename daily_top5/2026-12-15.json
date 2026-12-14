@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-15",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "ds-kimi/keytremor",
+   "category": "Security research and privacy",
+   "url": "https://github.com/ds-kimi/keytremor",
+   "one_liner": "Research tool + browser game showing Apple Silicon MacBook motion sensors (accelerometer/gyroscope), readable without a permission prompt, can leak typed keystrokes via a small neural network; includes evaluation and defenses.",
+   "created_or_released": "2026-12-14",
+   "date_type": "repo creation date (v1.0.0 released 2026-12-14)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-12-14",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Claimed 87.9% character recovery is the author's own evaluation, not independently reproduced",
+    "Apple Silicon MacBooks only",
+    "1 day old"
+   ],
+   "metrics": {
+    "stars": 109,
+    "forks": 14,
+    "observed": "2026-12-15 05:09 IST"
+   },
+   "unverified": [
+    "87.9% recovery claim",
+    "whether macOS later restricts sensor access"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "typenoon/tsn",
+   "category": "Programming languages and compilers",
+   "url": "https://github.com/typenoon/tsn",
+   "one_liner": "Ahead-of-time compiler (written in Rust) for a static subset of TypeScript that emits C and builds native executables without a JS VM.",
+   "created_or_released": "2026-12-13",
+   "date_type": "repo creation date (latest release v0.4.1 on 2026-12-14)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-12-14",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Supports only a static TypeScript subset, so existing npm code may not compile",
+    "Benchmarks are self-reported",
+    "2 days old as a public repo"
+   ],
+   "metrics": {
+    "stars": 107,
+    "forks": 1,
+    "observed": "2026-12-15 05:09 IST"
+   },
+   "unverified": [
+    "benchmark claims",
+    "subset coverage"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "sahenjp/RustXNG",
+   "category": "Search, self-hosting and AI agent tooling",
+   "url": "https://github.com/sahenjp/RustXNG",
+   "one_liner": "Self-hosted metasearch + web-extraction engine in Rust (inspired by SearXNG) that merges provider results, extracts pages to structured text, and serves HTTP and MCP for AI agents as a single binary.",
+   "created_or_released": "2026-12-13",
+   "date_type": "repo creation date (release v0.40.1 on 2026-12-13)",
+   "discovery_case": "new repository",
+   "license": "AGPL-3.0",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-12-14",
+   "usefulness": 8,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "AGPL-3.0 copyleft for network use",
+    "Depends on upstream search providers, which may rate-limit or block it",
+    "Repo is new while the version numbering (v0.40.1) points to earlier history not visible here"
+   ],
+   "metrics": {
+    "stars": 247,
+    "forks": 16,
+    "observed": "2026-12-15 05:09 IST"
+   },
+   "unverified": [
+    "relationship to SearXNG code (port vs reimplementation)",
+    "performance claims"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "jaytel0/direct-screen-sharing",
+   "category": "Desktop utilities (macOS)",
+   "url": "https://github.com/jaytel0/direct-screen-sharing",
+   "one_liner": "macOS app for low-latency screen sharing between two Macs over a direct Thunderbolt cable; the second Mac shows up as a 5K desktop in Mission Control, so you can use both with one display, keyboard and mouse.",
+   "created_or_released": "2026-12-13",
+   "date_type": "repo creation date (latest release v0.7.0 on 2026-12-14)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-12-14",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Apple silicon, macOS 14+ and a direct Thunderbolt cable required",
+    "Niche use case",
+    "2 days old"
+   ],
+   "metrics": {
+    "stars": 112,
+    "forks": 3,
+    "observed": "2026-12-15 05:09 IST"
+   },
+   "unverified": [
+    "latency figures"
+   ]
+  }
+ ]
+}
