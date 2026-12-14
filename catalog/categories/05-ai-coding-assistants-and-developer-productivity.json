@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-13T05:36:02+05:30",
+ "metadata_refreshed": "2026-12-14T05:42:52+05:30",
  "category": "💻 AI coding assistants and developer productivity",
  "category_id": "05-ai-coding-assistants-and-developer-productivity",
- "repo_count": 24,
+ "repo_count": 25,
  "repositories": [
   {
    "name": "aider-ai/aider",
@@ -26,8 +26,8 @@
    "category_id": "05-ai-coding-assistants-and-developer-productivity",
    "description": "The open source coding agent.",
    "description_source": "github",
-   "language": "TypeScript",
-   "stars": 232700,
+   "language": "Rust",
+   "stars": 232900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -99,7 +99,7 @@
    "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 8100,
+   "stars": 8200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -147,7 +147,7 @@
    "description": "Real-time analytics dashboard for coding agents in your terminal: Claude Code, OpenAI Codex and Google Antigravity together. Every agent and subagent live, history, API-equivalent spend, weekly limits per project, worktrees, a login vault. Local only, read-only, one static binary.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 140,
+   "stars": 142,
    "archived": false,
    "metadata_status": "live"
   },
@@ -159,7 +159,7 @@
    "description": "Visual Studio Code",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 195500,
+   "stars": 195600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -188,6 +188,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "protonlumo/lumo-code",
+   "url": "https://github.com/protonlumo/lumo-code",
+   "category": "💻 AI coding assistants and developer productivity",
+   "category_id": "05-ai-coding-assistants-and-developer-productivity",
+   "description": "Lumo Code | Your Private Coding Environment",
+   "description_source": "github",
+   "language": "Rust",
+   "stars": 211,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "raine/draftmux",
    "url": "https://github.com/raine/draftmux",
    "category": "💻 AI coding assistants and developer productivity",
@@ -195,7 +207,7 @@
    "description": "Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview",
    "description_source": "github",
    "language": "Rust",
-   "stars": 214,
+   "stars": 215,
    "archived": false,
    "metadata_status": "live"
   },
@@ -291,7 +303,7 @@
    "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 96700,
+   "stars": 96800,
    "archived": false,
    "metadata_status": "live"
   }
