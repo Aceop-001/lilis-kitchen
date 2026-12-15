@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-16",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "tenderlove/zruby",
+   "category": "Programming languages and compilers",
+   "url": "https://github.com/tenderlove/zruby",
+   "one_liner": "Ruby implementation written in Zig on the Prism parser and MMTk GC, with an optimizing SSA compiler, register VM, green threads, Ractors and enforced RBS type annotations, targeting Ruby 4.1.",
+   "created_or_released": "2026-10-07",
+   "date_type": "repo creation date (no GitHub releases; newly relevant via Hacker News front page 2026-12-15/16)",
+   "discovery_case": "older project with exceptional value",
+   "license": "Apache-2.0",
+   "maintenance_status": "actively maintained",
+   "last_activity": "2026-12-16",
+   "usefulness": 7,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "Slower than CRuby today per its README",
+    "Deliberately not 100% CRuby-compatible",
+    "C extension support is experimental"
+   ],
+   "metrics": {
+    "stars": 263,
+    "forks": 11,
+    "observed": "2026-12-16 05:11 IST"
+   },
+   "unverified": [
+    "ruby/spec coverage figures (~2,970 of ~3,790 files) are self-reported"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "inspatio/InSpatio-R2S2R",
+   "category": "Robotics and simulation",
+   "url": "https://github.com/inspatio/InSpatio-R2S2R",
+   "one_liner": "Open-source real-to-sim-to-real pipeline for robot manipulation: reconstructs a real workcell in simulation, generates simulated demos, and trains/evaluates policies (pi0.5, INTACT, Code-as-Policy) on a dual-arm PiPER without real-robot demos of the target task.",
+   "created_or_released": "2026-12-14",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-12-15",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Needs robot hardware/GPU to reproduce real-world results",
+    "Results come from the authors' own technical report",
+    "2 days old"
+   ],
+   "metrics": {
+    "stars": 130,
+    "forks": 2,
+    "observed": "2026-12-16 05:11 IST"
+   },
+   "unverified": [
+    "success rates in the technical report"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "danieldaeschle/rusty-teams",
+   "category": "Desktop apps and communication",
+   "url": "https://github.com/danieldaeschle/rusty-teams",
+   "one_liner": "Unofficial native Microsoft Teams client in Rust for Windows, Linux and macOS with chats, channels, offline full-text search and a local cache that syncs over the Teams realtime socket.",
+   "created_or_released": "2026-10-07",
+   "date_type": "repo creation date (latest pre-release v0.11.0-nightly.202612152152 on 2026-12-16 IST)",
+   "discovery_case": "older project with exceptional value",
+   "license": "MIT",
+   "maintenance_status": "actively maintained",
+   "last_activity": "2026-12-16",
+   "usefulness": 8,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Unofficial; relies on Teams web APIs that can change at any time",
+    "Tenant policies may block unofficial clients",
+    "Latest builds are nightlies"
+   ],
+   "metrics": {
+    "stars": 1838,
+    "forks": 217,
+    "observed": "2026-12-16 05:11 IST"
+   },
+   "unverified": [
+    "feature parity claims",
+    "whether tenant admins can or will block it"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "rfgplk/fibmalloc",
+   "category": "Systems programming and performance",
+   "url": "https://github.com/rfgplk/fibmalloc",
+   "one_liner": "Header-only C++23 malloc built on Fibonacci buddy blocks, fixed-stride runs, per-worker arenas and guard pages, usable as a libc drop-in or via its own C++ API, with freestanding support on amd64/i386/ARMv7/AArch64.",
+   "created_or_released": "2026-12-15",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-12-15",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Under 1 day old as a public repo, 0 forks",
+    "Linux toolchain focus (C++23, GCC, binutils)",
+    "Depends on the author's micron core library"
+   ],
+   "metrics": {
+    "stars": 96,
+    "forks": 0,
+    "observed": "2026-12-16 05:11 IST"
+   },
+   "unverified": [
+    "'fastest general-purpose allocator' claim from HN title; no independent benchmarks"
+   ]
+  }
+ ]
+}
