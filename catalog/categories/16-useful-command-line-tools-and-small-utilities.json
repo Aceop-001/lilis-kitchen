@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-14T05:42:52+05:30",
+ "metadata_refreshed": "2026-12-15T05:40:26+05:30",
  "category": "🐚 Useful command-line tools and small utilities",
  "category_id": "16-useful-command-line-tools-and-small-utilities",
- "repo_count": 49,
+ "repo_count": 50,
  "repositories": [
   {
    "name": "ajeetdsouza/zoxide",
@@ -15,7 +15,7 @@
    "description": "A smarter cd command. Supports all major shells.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 41100,
+   "stars": 41000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -27,7 +27,7 @@
    "description": "Local voice dictation for mac, windows and linux",
    "description_source": "github",
    "language": "Rust",
-   "stars": 10500,
+   "stars": 10700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -39,7 +39,7 @@
    "description": "Notifications for Wayland that look like they belong on a computer from this decade. Drawn with Rune.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 267,
+   "stars": 268,
    "archived": false,
    "metadata_status": "live"
   },
@@ -63,7 +63,7 @@
    "description": "Install Linux next to Windows without a USB stick",
    "description_source": "github",
    "language": "PowerShell",
-   "stars": 2400,
+   "stars": 2500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -87,7 +87,7 @@
    "description": "Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 2800,
+   "stars": 2900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -108,10 +108,10 @@
    "url": "https://github.com/brmmm3/zar-rs",
    "category": "🐚 Useful command-line tools and small utilities",
    "category_id": "16-useful-command-line-tools-and-small-utilities",
-   "description": "High-performance archive(r) written in Rust with lanuage bindings for C, C++, C#, Go, Java, Python, Lua and node.js",
+   "description": "High-performance archive(r) written in Rust with language bindings for C, C++, C#, Go, Java, Python, Lua, Swift and node.js",
    "description_source": "github",
    "language": "Rust",
-   "stars": 97,
+   "stars": 98,
    "archived": false,
    "metadata_status": "live"
   },
@@ -135,7 +135,7 @@
    "description": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
    "description_source": "github",
    "language": "C++",
-   "stars": 1100,
+   "stars": 1200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -147,7 +147,7 @@
    "description": "A tool for glamorous shell scripts 🎀",
    "description_source": "github",
    "language": "Go",
-   "stars": 24900,
+   "stars": 24800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -159,7 +159,7 @@
    "description": "Yet another cross-platform graphical process/system monitor.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 14500,
+   "stars": 14400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -171,7 +171,7 @@
    "description": "A cross-platform digital audio workstation with a real-time C++ engine and a GPU-drawn Rust interface.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 324,
+   "stars": 326,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +183,7 @@
    "description": "A lightweight Calibre alternative",
    "description_source": "github",
    "language": "Go",
-   "stars": 451,
+   "stars": 453,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +195,7 @@
    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 787,
+   "stars": 800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -219,7 +219,7 @@
    "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
    "description_source": "github",
    "language": "C",
-   "stars": 69400,
+   "stars": 69500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -284,6 +284,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "jaytel0/direct-screen-sharing",
+   "url": "https://github.com/jaytel0/direct-screen-sharing",
+   "category": "🐚 Useful command-line tools and small utilities",
+   "category_id": "16-useful-command-line-tools-and-small-utilities",
+   "description": "Real-time, low-latency screen sharing over a direct Thunderbolt connection. Swipe between Macs in Mission Control with one display, keyboard, and mouse.",
+   "description_source": "github",
+   "language": "Swift",
+   "stars": 112,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "johncassil/dontallow",
    "url": "https://github.com/johncassil/dontallow",
    "category": "🐚 Useful command-line tools and small utilities",
@@ -315,7 +327,7 @@
    "description": ":cherry_blossom: A command-line fuzzy finder",
    "description_source": "github",
    "language": "Go",
-   "stars": 85000,
+   "stars": 84900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -351,7 +363,7 @@
    "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
    "description_source": "github",
    "language": "C++",
-   "stars": 7300,
+   "stars": 7500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -363,7 +375,7 @@
    "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 4700,
+   "stars": 5100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -411,7 +423,7 @@
    "description": "OBS Studio - Free and open source software for live streaming and screen recording",
    "description_source": "github",
    "language": "C",
-   "stars": 80900,
+   "stars": 81000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -459,7 +471,7 @@
    "description": "A command-line benchmarking tool",
    "description_source": "github",
    "language": "Rust",
-   "stars": 29600,
+   "stars": 29500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -471,7 +483,7 @@
    "description": "Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create designs with AI agents via MCP.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 1400,
+   "stars": 1500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -519,7 +531,7 @@
    "description": "tmux source code",
    "description_source": "github",
    "language": "C",
-   "stars": 51000,
+   "stars": 50900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -543,7 +555,7 @@
    "description": "Count your code, quickly.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 15300,
+   "stars": 15200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -555,7 +567,7 @@
    "description": "A feature-rich command-line audio/video downloader",
    "description_source": "github",
    "language": "Python",
-   "stars": 215300,
+   "stars": 215600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -567,7 +579,7 @@
    "description": "A terminal workspace with batteries included",
    "description_source": "github",
    "language": "Rust",
-   "stars": 36700,
+   "stars": 36600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -579,7 +591,7 @@
    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
    "description_source": "github",
    "language": "Python",
-   "stars": 24100,
+   "stars": 24200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -591,7 +603,7 @@
    "description": "Feels great. Weighs nothing. The lightweight browser for Mac.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 431,
+   "stars": 433,
    "archived": false,
    "metadata_status": "live"
   }
