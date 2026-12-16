@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-17",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "cleett/amda",
+   "category": "GPU computing / AI infrastructure",
+   "url": "https://github.com/cleett/amda",
+   "one_liner": "Clean-room, std-only Rust runtime that runs unmodified CUDA/cuBLAS/NCCL binaries on AMD GPUs via LD_LIBRARY_PATH shims, talking directly to /dev/kfd with no ROCm install.",
+   "created_or_released": "2026-12-16",
+   "date_type": "release date (release 261216.42; repo created 2026-11-20; Show HN 194 points within 48h)",
+   "discovery_case": "significant new release of an existing project",
+   "license": "Apache-2.0",
+   "maintenance_status": "actively maintained",
+   "last_activity": "2026-12-16",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Linux-only (/dev/kfd)",
+    "Performance numbers vs ROCm are self-reported",
+    "Very young project (58 commits); alternatives ZLUDA and SCALE are more established"
+   ],
+   "metrics": {
+    "stars": 181,
+    "forks": 11,
+    "observed": "2026-12-17 05:09 IST"
+   },
+   "unverified": [
+    "benchmark claims vs ROCm",
+    "breadth of CUDA binary compatibility"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "azakhary/humanoit",
+   "category": "3D graphics / creative tools",
+   "url": "https://github.com/azakhary/humanoit",
+   "one_liner": "Browser-based (Three.js) open-source 3D character editor combining body/face sculpting, strand-based hair grooming, pattern-based garment simulation and animation, with GLB/OBJ export.",
+   "created_or_released": "2026-12-15",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT (code)",
+   "maintenance_status": "actively maintained",
+   "last_activity": "2026-12-16",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Desktop Chrome/Edge only per README",
+    "Two days old; long-term maintenance unproven",
+    "Asset/content licensing may differ from MIT code license"
+   ],
+   "metrics": {
+    "stars": 559,
+    "forks": 88,
+    "observed": "2026-12-17 05:09 IST"
+   },
+   "unverified": [
+    "license of bundled assets"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "lovisdotio/cloud-lab",
+   "category": "Graphics / WebGL",
+   "url": "https://github.com/lovisdotio/cloud-lab",
+   "one_liner": "Dependency-free WebGL 2 volumetric cloud renderer with seeded cloud families, lighting rigs and animated wind/shear/lift inputs, droppable into a static site.",
+   "created_or_released": "2026-12-12",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "recently active",
+   "last_activity": "2026-12-14",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Niche (web visuals/motion graphics)",
+    "Only 5 commits",
+    "No releases or package distribution"
+   ],
+   "metrics": {
+    "stars": 829,
+    "forks": 88,
+    "observed": "2026-12-17 05:09 IST"
+   },
+   "unverified": []
+  }
+ ]
+}
