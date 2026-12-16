@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-15T05:40:26+05:30",
+ "metadata_refreshed": "2026-12-16T05:37:22+05:30",
  "category": "🧠 LLM inference, local AI, and model serving",
  "category_id": "03-llm-inference-local-ai-and-model-serving",
  "repo_count": 41,
@@ -15,7 +15,7 @@
    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
    "description_source": "github",
    "language": "Python",
-   "stars": 2400,
+   "stars": 2700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -27,7 +27,7 @@
    "description": "Open full-duplex voice models that hear your tone and speak with one. One GPU with vLLM-Omni, or fully offline on a Mac with MLX. Zero-shot voice cloning, OpenAI Realtime / GPT-Live compatible, free hosted API trial. Apache-2.0.",
    "description_source": "github",
    "language": "Python",
-   "stars": 833,
+   "stars": 846,
    "archived": false,
    "metadata_status": "live"
   },
@@ -39,7 +39,7 @@
    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
    "description_source": "github",
    "language": "Assembly",
-   "stars": 8200,
+   "stars": 8500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -51,7 +51,7 @@
    "description": "Live, multi-camera object tracking with SAM3, SAM 2 and EdgeTAM, on one GPU or many. One model per GPU serves every camera: faster than the original code, about 4x less GPU memory, the same accuracy.",
    "description_source": "github",
    "language": "Python",
-   "stars": 307,
+   "stars": 309,
    "archived": false,
    "metadata_status": "live"
   },
@@ -63,7 +63,7 @@
    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
    "description_source": "github",
    "language": "Python",
-   "stars": 65000,
+   "stars": 65100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -75,7 +75,7 @@
    "description": "Cohere Transcribe 2.0 Nano on hand-written Metal kernels: about 400x real time on an M5 Pro, the same accuracy as Cohere's own code, word timestamps, and an optional 200 MB model.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 196,
+   "stars": 197,
    "archived": false,
    "metadata_status": "live"
   },
@@ -87,7 +87,7 @@
    "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
    "description_source": "github",
    "language": "Python",
-   "stars": 151300,
+   "stars": 151500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -135,7 +135,7 @@
    "description": "LLM inference in C/C++",
    "description_source": "github",
    "language": "C++",
-   "stars": 139200,
+   "stars": 139300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +183,7 @@
    "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
    "description_source": "github",
    "language": "Python",
-   "stars": 169800,
+   "stars": 169900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -231,7 +231,7 @@
    "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
    "description_source": "github",
    "language": "C",
-   "stars": 56400,
+   "stars": 56600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -243,7 +243,7 @@
    "description": "A Markdown-first library of inference optimization techniques, with ranked search and a read-only API.",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 281,
+   "stars": 284,
    "archived": false,
    "metadata_status": "live"
   },
@@ -255,7 +255,7 @@
    "description": "See inside any GGUF: where two quantizations part ways, token by token, and what each sampler cuts. Live in your browser, powered by llama.cpp (CUDA or Vulkan).",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 157,
+   "stars": 158,
    "archived": false,
    "metadata_status": "live"
   },
@@ -267,7 +267,7 @@
    "description": "C++17 library letting GPU (CUDA SM90+) and Ascend 950 kernels read/write 4 KiB NVMe SSD blocks directly via per-link queue pairs, aimed at KV-cache offload.",
    "description_source": "vault_note",
    "language": "C++",
-   "stars": 3200,
+   "stars": 3300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -327,7 +327,7 @@
    "description": "Local LLM inference server for NVIDIA SM120/SM121 GPUs (incl. DGX Spark) that compiles models with PyTorch at build time and serves them from a Rust runtime without Python.",
    "description_source": "vault_note",
    "language": "Rust",
-   "stars": 989,
+   "stars": 1000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -351,7 +351,7 @@
    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
    "description_source": "github",
    "language": "Go",
-   "stars": 190200,
+   "stars": 190300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -363,7 +363,7 @@
    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
    "description_source": "github",
    "language": "Svelte",
-   "stars": 161100,
+   "stars": 161200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -387,7 +387,7 @@
    "description": "Archival protocol, Go CLI, BitTorrent v2 seeder network and drop-in HF_ENDPOINT proxy that keeps open-weight models and datasets verifiable and downloadable if central hubs go down or delist them.",
    "description_source": "vault_note",
    "language": "Go",
-   "stars": 456,
+   "stars": 476,
    "archived": false,
    "metadata_status": "live"
   },
@@ -399,7 +399,7 @@
    "description": "Inference library for the Apple Neural Engine (ANE).",
    "description_source": "github",
    "language": "C++",
-   "stars": 246,
+   "stars": 247,
    "archived": false,
    "metadata_status": "live"
   },
@@ -423,7 +423,7 @@
    "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
    "description_source": "github",
    "language": "Python",
-   "stars": 39800,
+   "stars": 39900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -435,7 +435,7 @@
    "description": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
    "description_source": "github",
    "language": "Python",
-   "stars": 736,
+   "stars": 742,
    "archived": false,
    "metadata_status": "live"
   },
@@ -456,10 +456,10 @@
    "url": "https://github.com/unslothai/unsloth",
    "category": "🧠 LLM inference, local AI, and model serving",
    "category_id": "03-llm-inference-local-ai-and-model-serving",
-   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
    "description_source": "github",
    "language": "Python",
-   "stars": 84000,
+   "stars": 84200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -483,7 +483,7 @@
    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
    "description_source": "github",
    "language": "Python",
-   "stars": 98800,
+   "stars": 98900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -495,7 +495,7 @@
    "description": "Theta - a foundation model of neural networks",
    "description_source": "github",
    "language": "Python",
-   "stars": 763,
+   "stars": 780,
    "archived": false,
    "metadata_status": "live"
   }

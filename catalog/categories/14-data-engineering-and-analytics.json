@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-15T05:40:26+05:30",
+ "metadata_refreshed": "2026-12-16T05:37:22+05:30",
  "category": "📊 Data engineering and analytics",
  "category_id": "14-data-engineering-and-analytics",
  "repo_count": 20,
@@ -87,7 +87,7 @@
    "description": "An orchestration platform for the development, production, and observation of data assets.",
    "description_source": "github",
    "language": "Python",
-   "stars": 16500,
+   "stars": 16600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -159,7 +159,7 @@
    "description": "The data transformation tool the open-source community deserves. Build visual DuckDB pipelines in SQL or Python and trace a result cell back to the rows behind it.",
    "description_source": "github",
    "language": "Python",
-   "stars": 313,
+   "stars": 315,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +195,7 @@
    "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
    "description_source": "github",
    "language": "Clojure",
-   "stars": 50900,
+   "stars": 51000,
    "archived": false,
    "metadata_status": "live"
   },
