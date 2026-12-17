@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-18",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "LadybirdBrowser/ladybird",
+   "category": "Web browsers / systems",
+   "url": "https://github.com/LadybirdBrowser/ladybird",
+   "one_liner": "Independent, multi-process open-source web browser built from scratch in Rust and C++ that now ships browser extensions (with Mozilla signature verification), service workers, and DNS over HTTPS.",
+   "created_or_released": "2026-12-17",
+   "date_type": "release date (release 2026.51.1 following 2026.51.0 on 2026-12-16; repo created 2024-05-30; 134 points on HN)",
+   "discovery_case": "significant new release",
+   "license": "BSD-2-Clause",
+   "maintenance_status": "actively maintained",
+   "last_activity": "2026-12-18",
+   "usefulness": 8,
+   "technical_quality": 9,
+   "originality": "Established project",
+   "limitations": [
+    "Alpha software; some websites break or crash",
+    "WebExtension API is still incomplete",
+    "No official Windows build yet (macOS and Linux focus); alternatives Firefox and Chromium are production-ready"
+   ],
+   "metrics": {
+    "stars": 72085,
+    "forks": 3486,
+    "observed": "2026-12-18 05:06 IST"
+   },
+   "unverified": [
+    "breadth of real-world browser extension compatibility"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "Zaneris/passenger",
+   "category": "Developer tools / IDE",
+   "url": "https://github.com/Zaneris/passenger",
+   "one_liner": "Cross-platform open-source C# and .NET IDE (Windows, macOS, Linux) with step-back debugging, Hot Reload, built-in CPU/memory profiler, database tools, XAML live preview, and MCP coding-agent integration.",
+   "created_or_released": "2026-12-16",
+   "date_type": "release date (release v0.5.7 security update following v0.5.6 on 2026-12-15; repo created 2026-10-11; GitHub Trending)",
+   "discovery_case": "significant new release",
+   "license": "MIT",
+   "maintenance_status": "actively maintained",
+   "last_activity": "2026-12-18",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Young project (~2 months old) at v0.5.x with 181 open issues",
+    "Heavy reliance on a single primary maintainer (8,873 commits by Zaneris)",
+    "Targets .NET 11 / C# 15; JetBrains Rider and VS Code C# Dev Kit are more battle-tested alternatives"
+   ],
+   "metrics": {
+    "stars": 2150,
+    "forks": 151,
+    "observed": "2026-12-18 05:06 IST"
+   },
+   "unverified": [
+    "stability of step-back debugging and profiling on large enterprise solutions"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "lymvista/DeskDive",
+   "category": "AI agents / desktop automation",
+   "url": "https://github.com/lymvista/DeskDive",
+   "one_liner": "Lightweight (~17 MB) native Rust cross-platform desktop agent (Linux Wayland/X11, Windows, macOS ScreenCaptureKit) for local low-latency screen capture and model-agnostic voice/GUI control.",
+   "created_or_released": "2026-12-15",
+   "date_type": "repo creation date (v0.3.0 released 2026-12-17)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0 (dual-licensed with MIT)",
+   "maintenance_status": "actively maintained",
+   "last_activity": "2026-12-17",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Three days old; fast-moving v0.3.x APIs and long-term maintenance unproven",
+    "Desktop GUI control carries inherent safety risks if paired with unguarded models",
+    "Crowded wave of OpenAI Skydive alternatives (e.g., walidboulanouar/freefall, saadkamal/opensky)"
+   ],
+   "metrics": {
+    "stars": 2234,
+    "forks": 254,
+    "observed": "2026-12-18 05:06 IST"
+   },
+   "unverified": [
+    "self-reported <6 ms capture latency and ~17 MB binary size across all OS builds"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "naklecha/caramel-2",
+   "category": "AI / speech synthesis (TTS)",
+   "url": "https://github.com/naklecha/caramel-2",
+   "one_liner": "Open-weights 1.1B-parameter MLX text-to-speech voice model (safetensors on Hugging Face) that runs offline on Apple Silicon with human-like prosody including laughter, hesitation, and stuttering.",
+   "created_or_released": "2026-12-16",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "recently active",
+   "last_activity": "2026-12-16",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Apple Silicon / MLX only; no CUDA or CPU runtime included in the repo",
+    "English only with two voices (one male, one female)",
+    "Single-commit inference repo (weights hosted separately on Hugging Face); alternatives like Kokoro and Orpheus have broader runtime support"
+   ],
+   "metrics": {
+    "stars": 673,
+    "forks": 54,
+    "observed": "2026-12-18 05:06 IST"
+   },
+   "unverified": [
+    "subjective SOTA audio quality claim",
+    "training dataset composition and provenance"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "os6/nocamera",
+   "category": "Hardware hacking / macOS utilities",
+   "url": "https://github.com/os6/nocamera",
+   "one_liner": "Swift CLI tool that reads the RGB/hex color of physical objects held against a MacBook screen with the camera off by flashing the display white/black and sampling reflected light via the True Tone ambient light sensor.",
+   "created_or_released": "2026-12-15",
+   "date_type": "repo creation date (v1.0 released 2026-12-15)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "recently active",
+   "last_activity": "2026-12-15",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "macOS MacBook-only hardware trick requiring the True Tone ambient light sensor and >=50% screen brightness",
+    "Works best on matte surfaces; niche utility compared to dedicated colorimeters or phone camera color pickers",
+    "Single commit so far; relies on undocumented/private macOS sensor behavior that OS updates could break"
+   ],
+   "metrics": {
+    "stars": 461,
+    "forks": 26,
+    "observed": "2026-12-18 05:06 IST"
+   },
+   "unverified": [
+    "color accuracy across MacBook generations and lighting conditions"
+   ]
+  }
+ ]
+}
