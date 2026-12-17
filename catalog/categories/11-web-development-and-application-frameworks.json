@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-16T05:37:22+05:30",
+ "metadata_refreshed": "2026-12-17T05:42:21+05:30",
  "category": "🌐 Web development and application frameworks",
  "category_id": "11-web-development-and-application-frameworks",
- "repo_count": 29,
+ "repo_count": 31,
  "repositories": [
   {
    "name": "antfu/img-auto-parallax",
@@ -27,7 +27,19 @@
    "description": "Freehand sketch and visual similarity matching engine for SVG icons",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 391,
+   "stars": 395,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "azakhary/humanoit",
+   "url": "https://github.com/azakhary/humanoit",
+   "category": "🌐 Web development and application frameworks",
+   "category_id": "11-web-development-and-application-frameworks",
+   "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+   "description_source": "github",
+   "language": "JavaScript",
+   "stars": 587,
    "archived": false,
    "metadata_status": "live"
   },
@@ -51,7 +63,7 @@
    "description": "The Microsoft Rocketbox avatars (115 rigged humans, MIT) as optimised glTF for three.js, with a small loader",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 55,
+   "stars": 83,
    "archived": false,
    "metadata_status": "live"
   },
@@ -63,7 +75,7 @@
    "description": "The Web framework for perfectionists with deadlines.",
    "description_source": "github",
    "language": "Python",
-   "stars": 90100,
+   "stars": 90200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -87,7 +99,7 @@
    "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
    "description_source": "github",
    "language": "Python",
-   "stars": 105400,
+   "stars": 105500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -135,7 +147,7 @@
    "description": "Real-time FFT ocean renderer for three.js (WebGL2): shore breakers, foam, caustics, underwater rendering and buoyancy at 170–300 fps",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 710,
+   "stars": 712,
    "archived": false,
    "metadata_status": "live"
   },
@@ -164,6 +176,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "lovisdotio/cloud-lab",
+   "url": "https://github.com/lovisdotio/cloud-lab",
+   "category": "🌐 Web development and application frameworks",
+   "category_id": "11-web-development-and-application-frameworks",
+   "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+   "description_source": "github",
+   "language": "JavaScript",
+   "stars": 832,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "meshy-dev/threert",
    "url": "https://github.com/meshy-dev/threert",
    "category": "🌐 Web development and application frameworks",
@@ -171,7 +195,7 @@
    "description": "The native runtime for three.js: three.js, down to the metal. 45× smaller than Electron, on a Sony PS3, and path-traced at 60 fps on ray-tracing GPUs.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 864,
+   "stars": 868,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +207,7 @@
    "description": "The open-source Dynamic Island for React, installed with shadcn.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 909,
+   "stars": 910,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +219,7 @@
    "description": "Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view.",
    "description_source": "github",
    "language": "Python",
-   "stars": 453,
+   "stars": 456,
    "archived": false,
    "metadata_status": "live"
   },
@@ -231,7 +255,7 @@
    "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 130700,
+   "stars": 130800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -291,7 +315,7 @@
    "description": "The React Framework",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 144000,
+   "stars": 144100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -327,7 +351,7 @@
    "description": "Capture iPhone LiDAR and photos, reconstruct editable Three.js rooms, and explore them in a browser.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 3500,
+   "stars": 3600,
    "archived": false,
    "metadata_status": "live"
   },
