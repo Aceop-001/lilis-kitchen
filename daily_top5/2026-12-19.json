@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-19",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "mw00/project-maya",
+   "category": "LLM inference, local AI, and model serving",
+   "url": "https://github.com/mw00/project-maya",
+   "one_liner": "C++/CUDA and Python local MoE inference engine that runs 26B–748B models (GLM-5.3, DeepSeek-V4.1-Flash, Mistral 5 Nano, Qwen4) from 8 GB VRAM across NVIDIA, AMD, and Intel Arc GPUs by tiering experts across VRAM, RAM, and NVMe SSD, with OpenAI- and Anthropic-compatible APIs.",
+   "created_or_released": "2026-12-18",
+   "date_type": "release date (release v1.2.29 adding Mistral 5 Nano sizing and per-GPU VRAM residency monitor; repo created 2026-10-06)",
+   "discovery_case": "significant new release",
+   "license": "MIT",
+   "maintenance_status": "actively maintained",
+   "last_activity": "2026-12-18",
+   "usefulness": 9,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "419 open issues and rapid release cadence (v1.2.27–v1.2.29 in a single day) indicate fast-moving internals",
+    "Uses dedicated per-model engines and custom GGUF builds rather than universal drop-in model compatibility; llama.cpp and vLLM are more established general-purpose alternatives",
+    "Bundled model engines carry separate upstream model/attribution license files alongside the MIT repo license"
+   ],
+   "metrics": {
+    "stars": 4223,
+    "forks": 632,
+    "observed": "2026-12-19 05:08 IST"
+   },
+   "unverified": [
+    "self-reported token/s throughput benchmarks across multi-GPU and NVMe-offload setups"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "anthropics/rattle",
+   "category": "Programming languages / formal verification",
+   "url": "https://github.com/anthropics/rattle",
+   "one_liner": "Rust-like, dependently-typed systems programming language from Anthropic featuring the AnTT proof assistant, a formal x86/Linux model, and a verified self-hosted O3 compiler backend for end-to-end correctness down to machine bytes.",
+   "created_or_released": "2026-12-17",
+   "date_type": "repo creation date (521 points on HN)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "research preview (not maintained; not accepting contributions)",
+   "last_activity": "2026-12-17",
+   "usefulness": 7,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "Explicitly marked as an unmaintained research preview not accepting contributions (single initial release commit)",
+    "Not security audited; README warns against using it for deployment or verification of untrusted or malicious code",
+    "Alternatives like Verus, Lean 4, and Coq/Rocq have active communities and production tooling"
+   ],
+   "metrics": {
+    "stars": 7755,
+    "forks": 371,
+    "observed": "2026-12-19 05:08 IST"
+   },
+   "unverified": [
+    "self-reported 10x faster debug builds than Rust, <100 ms incremental builds, and LLVM O3 competitiveness"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "jonathanmuller/NoModem",
+   "category": "Embedded systems / SDR / telecommunications",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "one_liner": "Turns a $5 ESP32-S3's Wi-Fi radio into a software-defined 4G LTE phone with no modem chip and no physical SIM card (using raw I/Q SDR, parts of srsRAN_4G, and onomondo-uicc SoftSIM), exposing standard ESP-IDF IP/UDP/TCP sockets and a receive-only cell scanner.",
+   "created_or_released": "2026-12-17",
+   "date_type": "repo creation date (655 points on HN)",
+   "discovery_case": "new repository",
+   "license": "AGPL-3.0",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-12-17",
+   "usefulness": 7,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "20 MHz bandwidth is experimental; real-world RF regulatory compliance, band coverage, and carrier behavior are constrained compared to certified LTE modems (e.g., SIM7600 or Quectel modules)",
+    "Requires an ESP-IDF 6.1.1 setup and a SoftSIM profile",
+    "Very new repo (2 commits) under copyleft AGPL-3.0 license"
+   ],
+   "metrics": {
+    "stars": 2250,
+    "forks": 192,
+    "observed": "2026-12-19 05:08 IST"
+   },
+   "unverified": [
+    "live carrier attachment stability and RF spectral compliance across ESP32-S3 board revisions"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "facebookincubator/origami-oss",
+   "category": "Design tools / interactive prototyping",
+   "url": "https://github.com/facebookincubator/origami-oss",
+   "one_liner": "Meta's open-source release of Origami Studio—the macOS interactive interface prototyping app with node-based patch editor, Core Animation renderer, and cross-platform C++ engine—alongside the Origami Viewer iOS companion app.",
+   "created_or_released": "2026-12-16",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "recently active",
+   "last_activity": "2026-12-18",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Established project",
+   "limitations": [
+    "Requires an Apple Silicon Mac running recent macOS and the latest Xcode; no Linux or Windows editor support",
+    "First-time source build downloads ~1 GB of pinned third-party dependencies and takes ~15 minutes",
+    "Newly open-sourced repository (3 commits so far); Figma and Penpot are more widely used cross-platform design alternatives"
+   ],
+   "metrics": {
+    "stars": 518,
+    "forks": 38,
+    "observed": "2026-12-19 05:08 IST"
+   },
+   "unverified": [
+    "long-term community governance and external PR review cadence"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "RemiFM/USB-LiDAR-VL53L9",
+   "category": "Open-source hardware / robotics and sensors",
+   "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+   "one_liner": "Open-source KiCad 10 PCB design, validated firmware, and browser point-cloud visualization app packaging STMicroelectronics' VL53L9 direct Time-of-Flight (dToF) matrix 3D LiDAR and a 6-axis IMU into a plug-and-play USB-C node for robotics and SLAM.",
+   "created_or_released": "2026-06-26",
+   "date_type": "repo creation date (firmware validated 2026-11-12; 233 points on HN on 2026-12-18)",
+   "discovery_case": "older project with exceptional value",
+   "license": "MIT",
+   "maintenance_status": "recently active",
+   "last_activity": "2026-12-18",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Requires DIY PCB fabrication/assembly until the author's planned ready-to-use hardware units ship",
+    "Short-range matrix dToF sensor suits close-range robotics/micro-UAVs rather than long-range automotive or outdoor 2D/3D LiDAR (e.g., RPLIDAR or Livox)",
+    "Single primary maintainer; no tagged GitHub releases yet"
+   ],
+   "metrics": {
+    "stars": 2201,
+    "forks": 170,
+    "observed": "2026-12-19 05:08 IST"
+   },
+   "unverified": [
+    "point-cloud range, frame rate, and IMU synchronization accuracy under real-world SLAM workloads",
+    "BOM cost and VL53L9 component availability for individual hobbyists"
+   ]
+  }
+ ]
+}
