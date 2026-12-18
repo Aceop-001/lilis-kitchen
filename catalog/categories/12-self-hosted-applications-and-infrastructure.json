@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-17T05:42:21+05:30",
+ "metadata_refreshed": "2026-12-18T05:37:30+05:30",
  "category": "🏠 Self-hosted applications and infrastructure",
  "category_id": "12-self-hosted-applications-and-infrastructure",
  "repo_count": 46,
@@ -15,7 +15,7 @@
    "description": "Network-wide ads & trackers blocking DNS server",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 39300,
+   "stars": 39400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -171,7 +171,7 @@
    "description": "A native macOS project management tool",
    "description_source": "github",
    "language": "Rust",
-   "stars": 504,
+   "stars": 512,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +183,7 @@
    "description": "High performance self-hosted photo and video management solution.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 121600,
+   "stars": 121700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -219,7 +219,7 @@
    "description": "Low-latency LAN remote desktop for Windows and macOS",
    "description_source": "github",
    "language": "Rust",
-   "stars": 372,
+   "stars": 390,
    "archived": false,
    "metadata_status": "live"
   },
@@ -255,7 +255,7 @@
    "description": "Production-Grade Container Scheduling and Management",
    "description_source": "github",
    "language": "Go",
-   "stars": 127700,
+   "stars": 127800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -267,7 +267,7 @@
    "description": "XMPP with teeth 🐺",
    "description_source": "github",
    "language": "Rust",
-   "stars": 131,
+   "stars": 132,
    "archived": false,
    "metadata_status": "live"
   },
@@ -279,7 +279,7 @@
    "description": "A fancy self-hosted monitoring tool",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 95600,
+   "stars": 95700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -291,7 +291,7 @@
    "description": "A world geocoder in a single Rust binary. Nearly 10x smaller than Photon, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 415,
+   "stars": 422,
    "archived": false,
    "metadata_status": "live"
   },
@@ -387,7 +387,7 @@
    "description": "An independent Wayland desktop environment for Linux and FreeBSD.",
    "description_source": "github",
    "language": "Zig",
-   "stars": 275,
+   "stars": 276,
    "archived": false,
    "metadata_status": "live"
   },
@@ -423,7 +423,7 @@
    "description": "PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom compressed .pwb bundles",
    "description_source": "github",
    "language": "Rust",
-   "stars": 192,
+   "stars": 193,
    "archived": false,
    "metadata_status": "live"
   },
@@ -447,7 +447,7 @@
    "description": "Prusa Connect: a local server for your printers",
    "description_source": "github",
    "language": "Go",
-   "stars": 385,
+   "stars": 390,
    "archived": false,
    "metadata_status": "live"
   },
@@ -480,12 +480,12 @@
    "url": "https://github.com/sahenjp/rustxng",
    "category": "🏠 Self-hosted applications and infrastructure",
    "category_id": "12-self-hosted-applications-and-infrastructure",
-   "description": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.",
-   "description_source": "github",
-   "language": "Rust",
-   "stars": 306,
-   "archived": false,
-   "metadata_status": "live"
+   "description": "Self-hosted metasearch + web-extraction engine in Rust (inspired by SearXNG) that merges provider results, extracts pages to structured text, and serves HTTP and MCP for AI agents as a single binary.",
+   "description_source": "vault_note",
+   "language": null,
+   "stars": null,
+   "archived": null,
+   "metadata_status": "unavailable"
   },
   {
    "name": "seearms/keystone",
@@ -555,7 +555,7 @@
    "description": "IKEA ALPSTUGA air quality sensor: settable temperature offset and all values over Wi-Fi via ESPHome, with a XIAO ESP32-C3 on the SEN63C I²C bus",
    "description_source": "github",
    "language": "C++",
-   "stars": 83,
+   "stars": 84,
    "archived": false,
    "metadata_status": "live"
   }

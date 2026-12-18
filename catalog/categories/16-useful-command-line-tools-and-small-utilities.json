@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-17T05:42:21+05:30",
+ "metadata_refreshed": "2026-12-18T05:37:30+05:30",
  "category": "🐚 Useful command-line tools and small utilities",
  "category_id": "16-useful-command-line-tools-and-small-utilities",
- "repo_count": 51,
+ "repo_count": 53,
  "repositories": [
   {
    "name": "ajeetdsouza/zoxide",
@@ -27,7 +27,7 @@
    "description": "Local voice dictation for mac, windows and linux",
    "description_source": "github",
    "language": "Rust",
-   "stars": 10900,
+   "stars": 11000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -123,7 +123,7 @@
    "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
    "description_source": "github",
    "language": "Rust",
-   "stars": 71000,
+   "stars": 71100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -132,7 +132,7 @@
    "url": "https://github.com/chanke17/kurocat",
    "category": "🐚 Useful command-line tools and small utilities",
    "category_id": "16-useful-command-line-tools-and-small-utilities",
-   "description": "KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (Swift/C++17, 1.7 MB)｜开源免费纯原生敲键盘猫咪桌宠（macOS·Win·Linux·统信UOS / 2.5D转头 / OBS透明绿幕 / 在线皮肤工坊与插件市场）",
+   "description": "KuroCat 官网 kurocat.cc — 开源免费纯原生 2.5D 敲键盘猫咪桌宠 & OBS 透明直播挂件（macOS·Win·Linux·统信UOS，1.7 MB，皮肤工坊与插件市场）｜Free open-source native desktop typing cat (Swift/C++17)",
    "description_source": "github",
    "language": "C++",
    "stars": 1200,
@@ -171,7 +171,7 @@
    "description": "A fast, native Microsoft Teams chat client.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 2600,
+   "stars": 3100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +183,7 @@
    "description": "A cross-platform digital audio workstation with a real-time C++ engine and a GPU-drawn Rust interface.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 333,
+   "stars": 335,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +195,7 @@
    "description": "A lightweight Calibre alternative",
    "description_source": "github",
    "language": "Go",
-   "stars": 473,
+   "stars": 474,
    "archived": false,
    "metadata_status": "live"
   },
@@ -207,7 +207,7 @@
    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 811,
+   "stars": 860,
    "archived": false,
    "metadata_status": "live"
   },
@@ -231,7 +231,7 @@
    "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
    "description_source": "github",
    "language": "C",
-   "stars": 69600,
+   "stars": 69700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -279,7 +279,7 @@
    "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
    "description_source": "github",
    "language": "Python",
-   "stars": 3600,
+   "stars": 3700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -303,7 +303,7 @@
    "description": "Real-time, low-latency screen sharing over a direct Thunderbolt connection. Swipe between Macs in Mission Control with one display, keyboard, and mouse.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 128,
+   "stars": 130,
    "archived": false,
    "metadata_status": "live"
   },
@@ -380,6 +380,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "ladybirdbrowser/ladybird",
+   "url": "https://github.com/ladybirdbrowser/ladybird",
+   "category": "🐚 Useful command-line tools and small utilities",
+   "category_id": "16-useful-command-line-tools-and-small-utilities",
+   "description": "Truly independent web browser",
+   "description_source": "github",
+   "language": "Rust",
+   "stars": 72100,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "lemxy/winrust",
    "url": "https://github.com/lemxy/winrust",
    "category": "🐚 Useful command-line tools and small utilities",
@@ -387,7 +399,7 @@
    "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 5800,
+   "stars": 6000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -399,7 +411,7 @@
    "description": "Per-app volume mixer for macOS — no driver, no account. Built on Core Audio Process Tap.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 375,
+   "stars": 376,
    "archived": false,
    "metadata_status": "live"
   },
@@ -436,6 +448,18 @@
    "description_source": "github",
    "language": "C",
    "stars": 81100,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "os6/nocamera",
+   "url": "https://github.com/os6/nocamera",
+   "category": "🐚 Useful command-line tools and small utilities",
+   "category_id": "16-useful-command-line-tools-and-small-utilities",
+   "description": "read the color of anything you hold to your macbook's screen, with the camera off",
+   "description_source": "github",
+   "language": "Swift",
+   "stars": 461,
    "archived": false,
    "metadata_status": "live"
   },
@@ -579,7 +603,7 @@
    "description": "A feature-rich command-line audio/video downloader",
    "description_source": "github",
    "language": "Python",
-   "stars": 216100,
+   "stars": 216300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -591,7 +615,7 @@
    "description": "A terminal workspace with batteries included",
    "description_source": "github",
    "language": "Rust",
-   "stars": 36600,
+   "stars": 36700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -615,7 +639,7 @@
    "description": "Feels great. Weighs nothing. The lightweight browser for Mac.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 434,
+   "stars": 435,
    "archived": false,
    "metadata_status": "live"
   }
