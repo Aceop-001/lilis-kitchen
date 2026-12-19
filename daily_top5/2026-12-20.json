@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-20",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "wesbos/freshbos",
+   "category": "Self-hosted apps / invoicing and accounting",
+   "url": "https://github.com/wesbos/freshbos",
+   "one_liner": "Open-source, self-hosted invoicing and accounting for freelancers and small businesses that runs on your own Cloudflare account (Workers, SQLite-backed Durable Object, R2), with invoices, estimates, e-signed agreements, recurring billing, expenses, time tracking, reports, bank reconciliation, an MCP connector, and optional FreshBooks import.",
+   "created_or_released": "2026-12-17",
+   "date_type": "repo creation date (2026-12-16 19:32 UTC = 2026-12-17 IST; latest release v0.7.4 on 2026-12-20)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "actively maintained (beta; frequent releases)",
+   "last_activity": "2026-12-20",
+   "usefulness": 9,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "README labels it beta software: keep backups and check figures before relying on it for real books",
+    "Tied to Cloudflare (Workers, Durable Objects, R2); R2 setup asks for a payment card even though the free tier covers most small businesses",
+    "Email, Stripe, PayPal and bank feeds (Plaid/SimpleFIN) stay off until configured with your own accounts"
+   ],
+   "metrics": {
+    "stars": 394,
+    "forks": 59,
+    "observed": "2026-12-20 05:12 IST"
+   },
+   "unverified": [
+    "feature parity with FreshBooks as listed in docs/freshbooks-parity.md",
+    "tax and compliance correctness across jurisdictions"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "Bndrwe/bob",
+   "category": "3D modeling and rendering / tools for AI agents",
+   "url": "https://github.com/Bndrwe/bob",
+   "one_liner": "A 3D modeling, lighting and CPU path-tracing engine for AI agents, shipped as one ~1.08 MB dependency-free binary with a compact scripting language, per-part geometry checks agents can read, and an MCP server; outputs GLB, STL, images and video.",
+   "created_or_released": "2026-12-19",
+   "date_type": "repo creation date (2026-12-18 20:56 UTC = 2026-12-19 IST; latest release v0.1.7 on 2026-12-20)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (days old, rapid releases)",
+   "last_activity": "2026-12-20",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Native binary targets 64-bit x86-64 Linux; macOS and Windows run it via Docker/WSL, and Apple Silicon needs QEMU inside Docker",
+    "Script language follows Sculta-Pipe and lacks some Sculta features (deform curve, gear, thread), so some larger Sculta scenes do not run",
+    "Pre-1.0 (v0.1.x) with very fast release cadence; single small team"
+   ],
+   "metrics": {
+    "stars": 1182,
+    "forks": 104,
+    "observed": "2026-12-20 05:12 IST"
+   },
+   "unverified": [
+    "self-reported benchmarks: up to 407x faster than Blender and 1.9x faster on average than Sculta on its 31-part benchmark set",
+    "photoreal quality claims for the CPU path tracer"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "HyunSeob/droidpod",
+   "category": "AI agents / mobile automation and MCP servers",
+   "url": "https://github.com/HyunSeob/droidpod",
+   "one_liner": "Turns a spare Android phone into a remote MCP server with one APK (no PC, no root), letting an AI agent open native apps, read the screen, summarize and reply to notifications over HTTPS with OAuth via Tailscale.",
+   "created_or_released": "2026-12-10",
+   "date_type": "repo creation date (latest release v0.10.0 on 2026-12-19)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "actively maintained (early release)",
+   "last_activity": "2026-12-20",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Early release; requires Accessibility and notification access on the phone, so review what an agent can access before pairing",
+    "Depends on a Tailscale account (Funnel for cloud connectors) and an MCP client supporting remote Streamable HTTP with OAuth",
+    "ADB-based desktop automation and other phone-control agent tools are alternatives"
+   ],
+   "metrics": {
+    "stars": 589,
+    "forks": 99,
+    "observed": "2026-12-20 05:12 IST"
+   },
+   "unverified": [
+    "reliability across Android OEMs and versions beyond the project's tested device list"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "rustyardorg/rustyard",
+   "category": "Developer tools / package managers and app stores",
+   "url": "https://github.com/rustyardorg/rustyard",
+   "one_liner": "Free, open-source cross-platform app store and package manager for applications written in Rust: search Rust alternatives to programs you use, install with checksum verification, update, and replace commands, with a GPU-drawn GUI, CLI, MCP servers, REST API and open registry.",
+   "created_or_released": "2026-12-14",
+   "date_type": "repo creation date (latest release v0.38.11 on 2026-12-20)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "actively maintained (rapid releases)",
+   "last_activity": "2026-12-20",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Only covers applications written in Rust; general package managers (Homebrew, Scoop, winget, cargo) remain broader",
+    "Not yet in WinGet or the AUR per the README",
+    "Pre-1.0 with a high release number cadence (v0.38.x); registry curation quality not independently checked"
+   ],
+   "metrics": {
+    "stars": 652,
+    "forks": 53,
+    "observed": "2026-12-20 05:12 IST"
+   },
+   "unverified": [
+    "registry size and accuracy of 'direct vs partial replacement' labels"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "V3sr/chonk.cpp",
+   "category": "LLM inference, local AI, and model serving",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "one_liner": "CUDA extensions for llama.cpp that run sparse mixture-of-experts models larger than GPU memory by caching frequently used experts in VRAM, overlapping PCIe expert fills with compute, and using MTP-2 speculative decoding.",
+   "created_or_released": "2026-12-18",
+   "date_type": "repo creation date (409 points on HN Show HN; latest release v1.2.1 on 2026-12-20)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (days old)",
+   "last_activity": "2026-12-20",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Benchmarks center on a specific model (NemoChonk-Nano-95B-A7B) and NVIDIA CUDA GPUs; breadth of supported MoE models unverified",
+    "Low-VRAM tiers rely on large host RAM (64 GB+ recommended for 12 GB GPUs)",
+    "Overlaps with yesterday's pick mw00/project-maya and established llama.cpp/ik_llama offload options"
+   ],
+   "metrics": {
+    "stars": 228,
+    "forks": 17,
+    "observed": "2026-12-20 05:12 IST"
+   },
+   "unverified": [
+    "self-reported 108.2 tok/s on RTX 3090 for NemoChonk-Nano-95B-A7B",
+    "quality and fidelity impact of expert caching and speculative decoding"
+   ]
+  }
+ ]
+}
