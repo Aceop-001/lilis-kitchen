@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-18T05:37:30+05:30",
+ "metadata_refreshed": "2026-12-19T05:38:16+05:30",
  "category": "🏠 Self-hosted applications and infrastructure",
  "category_id": "12-self-hosted-applications-and-infrastructure",
  "repo_count": 46,
@@ -27,7 +27,7 @@
    "description": "Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK.",
    "description_source": "github",
    "language": "Python",
-   "stars": 361,
+   "stars": 362,
    "archived": false,
    "metadata_status": "live"
   },
@@ -111,7 +111,7 @@
    "description": "A Kubernetes cluster whose nodes are browser tabs",
    "description_source": "github",
    "language": "Go",
-   "stars": 395,
+   "stars": 396,
    "archived": false,
    "metadata_status": "live"
   },
@@ -144,10 +144,10 @@
    "url": "https://github.com/holyarrs/holyarrs",
    "category": "🏠 Self-hosted applications and infrastructure",
    "category_id": "12-self-hosted-applications-and-infrastructure",
-   "description": "One self-hosted app for your shows, movies and music.",
+   "description": "One self-hosted app replaces your entire media stack: shows, movies, music, subtitles, requests and downloads in one container.",
    "description_source": "github",
    "language": "Go",
-   "stars": 3700,
+   "stars": 3800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -168,10 +168,10 @@
    "url": "https://github.com/igorsyrbu/openboard",
    "category": "🏠 Self-hosted applications and infrastructure",
    "category_id": "12-self-hosted-applications-and-infrastructure",
-   "description": "A native macOS project management tool",
+   "description": "A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 512,
+   "stars": 568,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +183,7 @@
    "description": "High performance self-hosted photo and video management solution.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 121700,
+   "stars": 121900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -207,7 +207,7 @@
    "description": "The Free Software Media System - Server Backend & API",
    "description_source": "github",
    "language": "C#",
-   "stars": 60600,
+   "stars": 60700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -219,7 +219,7 @@
    "description": "Low-latency LAN remote desktop for Windows and macOS",
    "description_source": "github",
    "language": "Rust",
-   "stars": 390,
+   "stars": 403,
    "archived": false,
    "metadata_status": "live"
   },
@@ -351,7 +351,7 @@
    "description": "The open-source Amazon SES replacement. Built in Rust.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 127,
+   "stars": 128,
    "archived": false,
    "metadata_status": "live"
   },
@@ -363,7 +363,7 @@
    "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 1600,
+   "stars": 1700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -387,7 +387,7 @@
    "description": "An independent Wayland desktop environment for Linux and FreeBSD.",
    "description_source": "github",
    "language": "Zig",
-   "stars": 276,
+   "stars": 275,
    "archived": false,
    "metadata_status": "live"
   },
@@ -423,7 +423,7 @@
    "description": "PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom compressed .pwb bundles",
    "description_source": "github",
    "language": "Rust",
-   "stars": 193,
+   "stars": 200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -447,7 +447,7 @@
    "description": "Prusa Connect: a local server for your printers",
    "description_source": "github",
    "language": "Go",
-   "stars": 390,
+   "stars": 393,
    "archived": false,
    "metadata_status": "live"
   },
@@ -476,16 +476,16 @@
    "metadata_status": "live"
   },
   {
-   "name": "sahenjp/rustxng",
-   "url": "https://github.com/sahenjp/rustxng",
+   "name": "sahenjp/RustXNG-old",
+   "url": "https://github.com/sahenjp/RustXNG-old",
    "category": "🏠 Self-hosted applications and infrastructure",
    "category_id": "12-self-hosted-applications-and-infrastructure",
-   "description": "Self-hosted metasearch + web-extraction engine in Rust (inspired by SearXNG) that merges provider results, extracts pages to structured text, and serves HTTP and MCP for AI agents as a single binary.",
-   "description_source": "vault_note",
-   "language": null,
-   "stars": null,
-   "archived": null,
-   "metadata_status": "unavailable"
+   "description": "Archived RustXNG mirror. Development continues at https://github.com/RustXNG/RustXNG.",
+   "description_source": "github",
+   "language": "Rust",
+   "stars": 0,
+   "archived": true,
+   "metadata_status": "live"
   },
   {
    "name": "seearms/keystone",
@@ -555,7 +555,7 @@
    "description": "IKEA ALPSTUGA air quality sensor: settable temperature offset and all values over Wi-Fi via ESPHome, with a XIAO ESP32-C3 on the SEN63C I²C bus",
    "description_source": "github",
    "language": "C++",
-   "stars": 84,
+   "stars": 88,
    "archived": false,
    "metadata_status": "live"
   }

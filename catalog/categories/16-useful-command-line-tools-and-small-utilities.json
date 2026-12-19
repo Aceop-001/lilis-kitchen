@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-18T05:37:30+05:30",
+ "metadata_refreshed": "2026-12-19T05:38:16+05:30",
  "category": "🐚 Useful command-line tools and small utilities",
  "category_id": "16-useful-command-line-tools-and-small-utilities",
- "repo_count": 53,
+ "repo_count": 56,
  "repositories": [
   {
    "name": "ajeetdsouza/zoxide",
@@ -27,7 +27,7 @@
    "description": "Local voice dictation for mac, windows and linux",
    "description_source": "github",
    "language": "Rust",
-   "stars": 11000,
+   "stars": 11100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -132,7 +132,7 @@
    "url": "https://github.com/chanke17/kurocat",
    "category": "🐚 Useful command-line tools and small utilities",
    "category_id": "16-useful-command-line-tools-and-small-utilities",
-   "description": "KuroCat 官网 kurocat.cc — 开源免费纯原生 2.5D 敲键盘猫咪桌宠 & OBS 透明直播挂件（macOS·Win·Linux·统信UOS，1.7 MB，皮肤工坊与插件市场）｜Free open-source native desktop typing cat (Swift/C++17)",
+   "description": "KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊",
    "description_source": "github",
    "language": "C++",
    "stars": 1200,
@@ -171,7 +171,7 @@
    "description": "A fast, native Microsoft Teams chat client.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 3100,
+   "stars": 3300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +195,7 @@
    "description": "A lightweight Calibre alternative",
    "description_source": "github",
    "language": "Go",
-   "stars": 474,
+   "stars": 477,
    "archived": false,
    "metadata_status": "live"
   },
@@ -207,7 +207,7 @@
    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 860,
+   "stars": 928,
    "archived": false,
    "metadata_status": "live"
   },
@@ -224,6 +224,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "facebookincubator/origami-oss",
+   "url": "https://github.com/facebookincubator/origami-oss",
+   "category": "🐚 Useful command-line tools and small utilities",
+   "category_id": "16-useful-command-line-tools-and-small-utilities",
+   "description": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device.",
+   "description_source": "github",
+   "language": "Objective-C++",
+   "stars": 520,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "ffmpeg/ffmpeg",
    "url": "https://github.com/ffmpeg/ffmpeg",
    "category": "🐚 Useful command-line tools and small utilities",
@@ -231,7 +243,7 @@
    "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
    "description_source": "github",
    "language": "C",
-   "stars": 69700,
+   "stars": 69800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -243,7 +255,7 @@
    "description": "Smaller images, same picture. Compress PNGs to PNG or WebP with automatic quality. PNG output is 8–12% smaller than TinyPNG at equal quality on the median image. Command line and browser.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 613,
+   "stars": 615,
    "archived": false,
    "metadata_status": "live"
   },
@@ -267,7 +279,7 @@
    "description": "A tool to generate normal maps from any sprite and animated sprite sheet.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 911,
+   "stars": 913,
    "archived": false,
    "metadata_status": "live"
   },
@@ -320,6 +332,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "jonathanmuller/nomodem",
+   "url": "https://github.com/jonathanmuller/nomodem",
+   "category": "🐚 Useful command-line tools and small utilities",
+   "category_id": "16-useful-command-line-tools-and-small-utilities",
+   "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+   "description_source": "github",
+   "language": "C",
+   "stars": 2300,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "jqlang/jq",
    "url": "https://github.com/jqlang/jq",
    "category": "🐚 Useful command-line tools and small utilities",
@@ -351,7 +375,7 @@
    "description": "A ⌘Space launcher for the Mac, drawn by nanoui: apps, math, Google suggestions with results in the panel, Grok and X",
    "description_source": "github",
    "language": "Zig",
-   "stars": 420,
+   "stars": 421,
    "archived": false,
    "metadata_status": "live"
   },
@@ -375,7 +399,7 @@
    "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
    "description_source": "github",
    "language": "C++",
-   "stars": 7700,
+   "stars": 7800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -387,7 +411,7 @@
    "description": "Truly independent web browser",
    "description_source": "github",
    "language": "Rust",
-   "stars": 72100,
+   "stars": 72200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -399,7 +423,7 @@
    "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 6000,
+   "stars": 6300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -411,7 +435,7 @@
    "description": "Per-app volume mixer for macOS — no driver, no account. Built on Core Audio Process Tap.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 376,
+   "stars": 377,
    "archived": false,
    "metadata_status": "live"
   },
@@ -447,7 +471,7 @@
    "description": "OBS Studio - Free and open source software for live streaming and screen recording",
    "description_source": "github",
    "language": "C",
-   "stars": 81100,
+   "stars": 81200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -459,7 +483,7 @@
    "description": "read the color of anything you hold to your macbook's screen, with the camera off",
    "description_source": "github",
    "language": "Swift",
-   "stars": 461,
+   "stars": 500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -476,6 +500,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "remifm/usb-lidar-vl53l9",
+   "url": "https://github.com/remifm/usb-lidar-vl53l9",
+   "category": "🐚 Useful command-line tools and small utilities",
+   "category_id": "16-useful-command-line-tools-and-small-utilities",
+   "description": "USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU",
+   "description_source": "github",
+   "language": "C",
+   "stars": 2200,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "sharkdp/bat",
    "url": "https://github.com/sharkdp/bat",
    "category": "🐚 Useful command-line tools and small utilities",
@@ -483,7 +519,7 @@
    "description": "A cat(1) clone with wings.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 61800,
+   "stars": 61900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -567,7 +603,7 @@
    "description": "tmux source code",
    "description_source": "github",
    "language": "C",
-   "stars": 50900,
+   "stars": 51000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -603,7 +639,7 @@
    "description": "A feature-rich command-line audio/video downloader",
    "description_source": "github",
    "language": "Python",
-   "stars": 216300,
+   "stars": 216500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -627,7 +663,7 @@
    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
    "description_source": "github",
    "language": "Python",
-   "stars": 24400,
+   "stars": 24500,
    "archived": false,
    "metadata_status": "live"
   },
