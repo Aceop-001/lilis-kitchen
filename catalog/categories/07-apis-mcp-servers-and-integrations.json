@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-19T05:38:16+05:30",
+ "metadata_refreshed": "2026-12-20T05:41:58+05:30",
  "category": "🔌 APIs, MCP servers, and integrations",
  "category_id": "07-apis-mcp-servers-and-integrations",
- "repo_count": 17,
+ "repo_count": 19,
  "repositories": [
   {
    "name": "4yk5/ghostman",
@@ -16,6 +16,18 @@
    "description_source": "github",
    "language": "Python",
    "stars": 202,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "bndrwe/bob",
+   "url": "https://github.com/bndrwe/bob",
+   "category": "🔌 APIs, MCP servers, and integrations",
+   "category_id": "07-apis-mcp-servers-and-integrations",
+   "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+   "description_source": "github",
+   "language": "Python",
+   "stars": 1200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -51,7 +63,7 @@
    "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 81100,
+   "stars": 81200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -63,7 +75,19 @@
    "description": "MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. Asks before it pays.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 495,
+   "stars": 496,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "hyunseob/droidpod",
+   "url": "https://github.com/hyunseob/droidpod",
+   "category": "🔌 APIs, MCP servers, and integrations",
+   "category_id": "07-apis-mcp-servers-and-integrations",
+   "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+   "description_source": "github",
+   "language": "Java",
+   "stars": 589,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +207,7 @@
    "description": "A collection of MCP servers.",
    "description_source": "github",
    "language": null,
-   "stars": 99300,
+   "stars": 99400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -207,7 +231,7 @@
    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "description_source": "github",
    "language": "Rust",
-   "stars": 32300,
+   "stars": 33200,
    "archived": false,
    "metadata_status": "live"
   }

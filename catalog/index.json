@@ -2,8 +2,8 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-19T05:38:16+05:30",
- "repo_count": 551,
+ "metadata_refreshed": "2026-12-20T05:41:58+05:30",
+ "repo_count": 556,
  "category_count": 17,
  "categories": [
   {
@@ -24,7 +24,7 @@
    "id": "03-llm-inference-local-ai-and-model-serving",
    "title": "🧠 LLM inference, local AI, and model serving",
    "description": "Tools for running, serving, and optimizing AI models locally or on your own infrastructure.",
-   "count": 44,
+   "count": 45,
    "file": "catalog/categories/03-llm-inference-local-ai-and-model-serving.json"
   },
   {
@@ -52,7 +52,7 @@
    "id": "07-apis-mcp-servers-and-integrations",
    "title": "🔌 APIs, MCP servers, and integrations",
    "description": "API tooling, Model Context Protocol (MCP) servers, and service integrations.",
-   "count": 17,
+   "count": 19,
    "file": "catalog/categories/07-apis-mcp-servers-and-integrations.json"
   },
   {
@@ -73,7 +73,7 @@
    "id": "10-programming-languages-compilers-and-developer-tooling",
    "title": "🧰 Programming languages, compilers, and developer tooling",
    "description": "Programming languages, compilers, and developer tooling.",
-   "count": 50,
+   "count": 51,
    "file": "catalog/categories/10-programming-languages-compilers-and-developer-tooling.json"
   },
   {
@@ -87,7 +87,7 @@
    "id": "12-self-hosted-applications-and-infrastructure",
    "title": "🏠 Self-hosted applications and infrastructure",
    "description": "Self-hosted applications and infrastructure you can run yourself.",
-   "count": 46,
+   "count": 47,
    "file": "catalog/categories/12-self-hosted-applications-and-infrastructure.json"
   },
   {
