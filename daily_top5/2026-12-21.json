@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-21",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "ESP-DECT/esp-dect",
+   "category": "Hardware, embedded, and radio / SDR and telephony",
+   "url": "https://github.com/ESP-DECT/esp-dect",
+   "one_liner": "Turns a ~$5 ESP32-S3 into a DECT base station with no DECT chip by driving its Wi-Fi radio as a software-defined radio retuned to the DECT band, so an ordinary GAP cordless handset can register and make calls that a PC bridge routes to an echo test, internet radio, Home Assistant Assist or SIP.",
+   "created_or_released": "2026-12-20",
+   "date_type": "repo creation date (2026-12-20 02:32 UTC = 08:02 IST; 148 points on HN Show HN)",
+   "discovery_case": "new repository",
+   "license": "AGPL-3.0",
+   "maintenance_status": "newer/promising (one day old, active commits)",
+   "last_activity": "2026-12-20",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Experimental and not type-approved for DECT: the README warns that transmitting in the DECT band may not be legal where you are",
+    "Tested on one setup only (M5Stamp S3 / Cardputer ADV with a Gigaset A415 handset, EU band, Linux); range was 5-10 m at lowest TX gain",
+    "One handset at a time; incoming SIP audio and spoken menus partly tested; ESP-as-handset mode barely works",
+    "README says most code was written by LLM coding agents under human direction"
+   ],
+   "metrics": {
+    "stars": 144,
+    "forks": 8,
+    "observed": "2026-12-21 05:09 IST"
+   },
+   "unverified": [
+    "compatibility with other ESP32-S3 boards and GAP handsets",
+    "US DECT 6.0 band support (never transmitted per README)"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "3merillon/mote",
+   "category": "3D graphics and rendering / WebGPU",
+   "url": "https://github.com/3merillon/mote",
+   "one_liner": "A WebGPU engine that draws whole worlds as Gaussian splats generated on the GPU straight from a density field, with no capture or training, letting you fly from orbit of an Earth-sized planet down to millimetre-scale pebbles in one continuous scene.",
+   "created_or_released": "2026-12-19",
+   "date_type": "repo creation date (2026-12-19 16:39 UTC = 22:09 IST)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (days old, active commits)",
+   "last_activity": "2026-12-21",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Runs only in desktop Chrome or Edge 157+ with WebGPU; Firefox, Safari and phones are not supported",
+    "Heavy GPU memory use: about 5 GB at 1920x1080 per the README, and WebGPU workgroup-memory limits above the default are required",
+    "A rendering demo/engine rather than a general-purpose tool; no tagged releases yet"
+   ],
+   "metrics": {
+    "stars": 272,
+    "forks": 24,
+    "observed": "2026-12-21 05:09 IST"
+   },
+   "unverified": [
+    "frame-rate and visual-quality claims shown in the author's X video",
+    "live demo mote.gs performance on lower-end GPUs"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "GloriousEggroll/openbnet",
+   "category": "Gaming / Linux launchers and compatibility",
+   "url": "https://github.com/GloriousEggroll/openbnet",
+   "one_liner": "An open-source Rust launcher for Battle.net games on Linux that talks to Blizzard's public content-delivery protocols directly and runs the Windows builds through umu-launcher and Proton, without the official desktop app.",
+   "created_or_released": "2026-12-19",
+   "date_type": "repo creation date (2026-12-19 00:49 UTC = 06:19 IST)",
+   "discovery_case": "new repository",
+   "license": "GPL-3.0",
+   "maintenance_status": "newer/promising (early; active commits)",
+   "last_activity": "2026-12-21",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Early: installing/updating without the official client, sign-in and library features are new and have had little testing",
+    "Linux only; depends on umu-launcher and Proton; Battle.net social services are off until enabled",
+    "Independent project not affiliated with Blizzard; overlaps with Lutris/Heroic-style launchers that run the official client under Wine"
+   ],
+   "metrics": {
+    "stars": 165,
+    "forks": 8,
+    "observed": "2026-12-21 05:09 IST"
+   },
+   "unverified": [
+    "which Battle.net titles launch and play reliably",
+    "anti-cheat compatibility for online titles"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "google/GNM",
+   "category": "Computer vision and 3D human modeling",
+   "url": "https://github.com/google/GNM",
+   "one_liner": "Google's open ecosystem of parametric 3D human models, whose new GNM Prediction release (Dec 17) adds a landmarks regressor, a mesh regressor and a JAX fitter that turn ordinary RGB images and monocular video into expressive 3D GNM Head meshes, with OpenXR character conversion.",
+   "created_or_released": "2026-12-17",
+   "date_type": "release date of GNM Prediction (commit 2026-12-17 17:29 UTC = 22:59 IST; repo created 2026-03-23); trending on GitHub on 2026-12-21",
+   "discovery_case": "significant new release",
+   "license": "Apache-2.0",
+   "maintenance_status": "actively maintained (Google; 16 contributors)",
+   "last_activity": "2026-12-20",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Established project",
+   "limitations": [
+    "Current release covers the head only; full-body models are roadmap items",
+    "Prediction technical report marked 'Coming Soon'",
+    "Model weight/data terms beyond the Apache-2.0 code license not separately checked"
+   ],
+   "metrics": {
+    "stars": 4169,
+    "forks": 384,
+    "observed": "2026-12-21 05:09 IST"
+   },
+   "unverified": [
+    "accuracy versus other 3D head/face reconstruction models (FLAME-based pipelines etc.)"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "manifold-security/chicane",
+   "category": "Security / defensive deception and web protection",
+   "url": "https://github.com/manifold-security/chicane",
+   "one_liner": "An open-source Go reverse proxy that sits in front of a web app and diverts AI attack agents and automated scanners into decoy files, fake per-session credentials and simulated writes, while real users reach the application.",
+   "created_or_released": "2026-12-17",
+   "date_type": "repo creation date (release v0.1.0 on 2026-12-17)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (early release, active commits)",
+   "last_activity": "2026-12-20",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "An extra layer, not a replacement for authentication, WAF, rate limiting or patching",
+    "A badly placed decoy can catch legitimate clients; attackers staying on normal paths may never touch a decoy, and capable agents may recognize synthetic responses",
+    "ForwardAuth mode (NGINX, Traefik, Caddy, HAProxy) sees headers only and cannot serve decoy bodies"
+   ],
+   "metrics": {
+    "stars": 162,
+    "forks": 10,
+    "observed": "2026-12-21 05:09 IST"
+   },
+   "unverified": [
+    "effectiveness against real-world autonomous attack agents beyond the vendor's demo and research post",
+    "false-positive rate on legitimate crawlers in production"
+   ]
+  }
+ ]
+}
