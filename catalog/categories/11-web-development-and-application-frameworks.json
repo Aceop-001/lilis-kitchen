@@ -2,11 +2,23 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-20T05:41:58+05:30",
+ "metadata_refreshed": "2026-12-21T05:43:01+05:30",
  "category": "🌐 Web development and application frameworks",
  "category_id": "11-web-development-and-application-frameworks",
- "repo_count": 31,
+ "repo_count": 32,
  "repositories": [
+  {
+   "name": "3merillon/mote",
+   "url": "https://github.com/3merillon/mote",
+   "category": "🌐 Web development and application frameworks",
+   "category_id": "11-web-development-and-application-frameworks",
+   "description": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
+   "description_source": "github",
+   "language": "TypeScript",
+   "stars": 275,
+   "archived": false,
+   "metadata_status": "live"
+  },
   {
    "name": "made-in-common/img-auto-parallax",
    "url": "https://github.com/made-in-common/img-auto-parallax",
@@ -27,7 +39,7 @@
    "description": "Freehand sketch and visual similarity matching engine for SVG icons",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 402,
+   "stars": 405,
    "archived": false,
    "metadata_status": "live"
   },
@@ -39,7 +51,7 @@
    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 4100,
+   "stars": 5400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -63,7 +75,7 @@
    "description": "The Microsoft Rocketbox avatars (115 rigged humans, MIT) as optimised glTF for three.js, with a small loader",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 90,
+   "stars": 91,
    "archived": false,
    "metadata_status": "live"
   },
@@ -75,7 +87,7 @@
    "description": "The Web framework for perfectionists with deadlines.",
    "description_source": "github",
    "language": "Python",
-   "stars": 90200,
+   "stars": 90300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -147,7 +159,7 @@
    "description": "Real-time FFT ocean renderer for three.js (WebGL2): shore breakers, foam, caustics, underwater rendering and buoyancy at 170–300 fps",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 717,
+   "stars": 719,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +195,7 @@
    "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 935,
+   "stars": 957,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +207,7 @@
    "description": "The native runtime for three.js: three.js, down to the metal. 45× smaller than Electron, on a Sony PS3, and path-traced at 60 fps on ray-tracing GPUs.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 933,
+   "stars": 952,
    "archived": false,
    "metadata_status": "live"
   },
@@ -207,7 +219,7 @@
    "description": "The open-source Dynamic Island for React, installed with shadcn.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 915,
+   "stars": 914,
    "archived": false,
    "metadata_status": "live"
   },
@@ -219,7 +231,7 @@
    "description": "Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view.",
    "description_source": "github",
    "language": "Python",
-   "stars": 459,
+   "stars": 460,
    "archived": false,
    "metadata_status": "live"
   },
@@ -375,7 +387,7 @@
    "description": "The web framework for content-driven websites.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 64700,
+   "stars": 64800,
    "archived": false,
    "metadata_status": "live"
   }

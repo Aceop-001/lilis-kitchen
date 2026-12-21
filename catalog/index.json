@@ -2,8 +2,8 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-20T05:41:58+05:30",
- "repo_count": 556,
+ "metadata_refreshed": "2026-12-21T05:43:01+05:30",
+ "repo_count": 561,
  "category_count": 17,
  "categories": [
   {
@@ -66,7 +66,7 @@
    "id": "09-security-privacy-and-reverse-engineering",
    "title": "🔐 Security, privacy, and reverse engineering",
    "description": "Security, privacy, and reverse-engineering tools.",
-   "count": 61,
+   "count": 62,
    "file": "catalog/categories/09-security-privacy-and-reverse-engineering.json"
   },
   {
@@ -80,7 +80,7 @@
    "id": "11-web-development-and-application-frameworks",
    "title": "🌐 Web development and application frameworks",
    "description": "Web development and application frameworks.",
-   "count": 31,
+   "count": 32,
    "file": "catalog/categories/11-web-development-and-application-frameworks.json"
   },
   {
@@ -108,14 +108,14 @@
    "id": "15-research-tools-documentation-and-learning-resources",
    "title": "🎓 Research tools, documentation, and learning resources",
    "description": "Research tools, documentation, and learning resources.",
-   "count": 36,
+   "count": 37,
    "file": "catalog/categories/15-research-tools-documentation-and-learning-resources.json"
   },
   {
    "id": "16-useful-command-line-tools-and-small-utilities",
    "title": "🐚 Useful command-line tools and small utilities",
    "description": "Handy command-line tools and small utilities.",
-   "count": 56,
+   "count": 58,
    "file": "catalog/categories/16-useful-command-line-tools-and-small-utilities.json"
   },
   {
