@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-21T05:43:01+05:30",
+ "metadata_refreshed": "2026-12-22T05:39:05+05:30",
  "category": "💾 Databases, storage, backups, and synchronization",
  "category_id": "08-databases-storage-backups-and-synchronization",
  "repo_count": 23,
@@ -39,7 +39,7 @@
    "description": "ClickHouse® is a real-time analytics database management system",
    "description_source": "github",
    "language": "C++",
-   "stars": 51600,
+   "stars": 51700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -63,7 +63,7 @@
    "description": "Full-text, vector, hybrid and SQL search over one copy of your data. 2× faster than Lucene. No servers: the index is plain Parquet on S3 or local disk.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 236,
+   "stars": 237,
    "archived": false,
    "metadata_status": "live"
   },
@@ -75,7 +75,7 @@
    "description": "A fast, multi-threaded Redis® and Valkey alternative written in Rust: drop-in compatible, with full-text and vector search built in",
    "description_source": "github",
    "language": "Rust",
-   "stars": 1400,
+   "stars": 1100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -135,7 +135,7 @@
    "description": "Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don't work with pull requests on github. To contribute, please see https://wiki.postgresql.org/wiki/Submitting_a_Patch",
    "description_source": "github",
    "language": "C",
-   "stars": 23200,
+   "stars": 23300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -171,7 +171,7 @@
    "description": "Fast, secure, efficient backup program",
    "description_source": "github",
    "language": "Go",
-   "stars": 38000,
+   "stars": 38100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -219,7 +219,7 @@
    "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 116200,
+   "stars": 116300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -231,7 +231,7 @@
    "description": "Open Source Continuous File Synchronization",
    "description_source": "github",
    "language": "Go",
-   "stars": 91900,
+   "stars": 92000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -267,7 +267,7 @@
    "description": "A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decompression than LZ4 and zstd at equivalent ratios.",
    "description_source": "github",
    "language": "C++",
-   "stars": 548,
+   "stars": 550,
    "archived": false,
    "metadata_status": "live"
   },
@@ -279,7 +279,7 @@
    "description": "Peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 231,
+   "stars": 232,
    "archived": false,
    "metadata_status": "live"
   }

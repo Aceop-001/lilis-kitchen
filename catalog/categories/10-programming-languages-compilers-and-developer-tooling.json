@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-21T05:43:01+05:30",
+ "metadata_refreshed": "2026-12-22T05:39:05+05:30",
  "category": "🧰 Programming languages, compilers, and developer tooling",
  "category_id": "10-programming-languages-compilers-and-developer-tooling",
  "repo_count": 51,
@@ -15,7 +15,7 @@
    "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
    "description_source": "github",
    "language": "C",
-   "stars": 6700,
+   "stars": 6800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -27,7 +27,7 @@
    "description": "Rust-like, dependently-typed systems programming language from Anthropic featuring the AnTT proof assistant, a formal x86/Linux model, and a verified self-hosted O3 compiler backend for end-to-end correctness down to machine bytes.",
    "description_source": "vault_note",
    "language": "Rust",
-   "stars": 25700,
+   "stars": 29700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -111,7 +111,7 @@
    "description": "Import .sql files into TypeScript with full type inference and zero codegen.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 2000,
+   "stars": 2100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -147,7 +147,7 @@
    "description": "One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding",
    "description_source": "github",
    "language": "Go",
-   "stars": 931,
+   "stars": 933,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +183,7 @@
    "description": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 637,
+   "stars": 641,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +195,7 @@
    "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 17700,
+   "stars": 17900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -219,7 +219,7 @@
    "description": "Truss is a programming language designed for agent-written software",
    "description_source": "github",
    "language": "Rust",
-   "stars": 942,
+   "stars": 945,
    "archived": false,
    "metadata_status": "live"
   },
@@ -231,7 +231,7 @@
    "description": "A faster drop-in replacement for the Firebase Local Emulator Suite: keep your firebase.json, SDKs and ports, and get 40× faster writes, 10× less memory, no Java, and data that survives restarts.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 129,
+   "stars": 130,
    "archived": false,
    "metadata_status": "live"
   },
@@ -267,7 +267,7 @@
    "description": "dev tools, env vars, task runner",
    "description_source": "github",
    "language": "Rust",
-   "stars": 37200,
+   "stars": 37300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -279,7 +279,7 @@
    "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers",
    "description_source": "github",
    "language": "Rust",
-   "stars": 18500,
+   "stars": 18600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -303,7 +303,7 @@
    "description": "Relax Rust JIT",
    "description_source": "github",
    "language": "Rust",
-   "stars": 747,
+   "stars": 748,
    "archived": false,
    "metadata_status": "live"
   },
@@ -387,7 +387,7 @@
    "description": "The reference implementation of Portable Markdown (PMD) in Rust",
    "description_source": "github",
    "language": "Rust",
-   "stars": 470,
+   "stars": 479,
    "archived": false,
    "metadata_status": "live"
   },
@@ -435,7 +435,7 @@
    "description": "an ultra low-latency, Fibonacci Forest memory allocator",
    "description_source": "github",
    "language": "C++",
-   "stars": 194,
+   "stars": 196,
    "archived": false,
    "metadata_status": "live"
   },
@@ -471,7 +471,7 @@
    "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 898,
+   "stars": 1100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -507,7 +507,7 @@
    "description": "Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your references.",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 816,
+   "stars": 822,
    "archived": false,
    "metadata_status": "live"
   },
@@ -519,7 +519,7 @@
    "description": "A Ruby implementation in Zig",
    "description_source": "github",
    "language": "Zig",
-   "stars": 394,
+   "stars": 400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -555,7 +555,7 @@
    "description": "A TypeScript subset compiled ahead-of-time to native executables via C",
    "description_source": "github",
    "language": "C",
-   "stars": 133,
+   "stars": 138,
    "archived": false,
    "metadata_status": "live"
   },
@@ -567,7 +567,7 @@
    "description": "Fast terminal apps in TypeScript, compiled to native",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 937,
+   "stars": 941,
    "archived": false,
    "metadata_status": "live"
   },
@@ -579,7 +579,7 @@
    "description": "Voxel sandbox engine in Rust and Vulkan where the base game is itself a mod built only on the public SDK.",
    "description_source": "vault_note",
    "language": "Rust",
-   "stars": 414,
+   "stars": 416,
    "archived": false,
    "metadata_status": "live"
   },

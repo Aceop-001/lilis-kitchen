@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-21T05:43:01+05:30",
+ "metadata_refreshed": "2026-12-22T05:39:05+05:30",
  "category": "📖 RAG, vector search, and knowledge management",
  "category_id": "04-rag-vector-search-and-knowledge-management",
- "repo_count": 19,
+ "repo_count": 20,
  "repositories": [
   {
    "name": "chroma-core/chroma",
@@ -51,7 +51,7 @@
    "description": "Get your documents ready for gen AI",
    "description_source": "github",
    "language": "Python",
-   "stars": 72200,
+   "stars": 72300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -75,7 +75,7 @@
    "description": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation",
    "description_source": "github",
    "language": "Python",
-   "stars": 41200,
+   "stars": 41300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -87,7 +87,7 @@
    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
    "description_source": "github",
    "language": "Go",
-   "stars": 95700,
+   "stars": 95800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -124,6 +124,18 @@
    "description_source": "github",
    "language": "Clojure",
    "stars": 46000,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "luxir-search/luxir",
+   "url": "https://github.com/luxir-search/luxir",
+   "category": "📖 RAG, vector search, and knowledge management",
+   "category_id": "04-rag-vector-search-and-knowledge-management",
+   "description": "search at the speed of light",
+   "description_source": "github",
+   "language": "C++",
+   "stars": 409,
    "archived": false,
    "metadata_status": "live"
   },
