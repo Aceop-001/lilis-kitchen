@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-22T05:39:05+05:30",
+ "metadata_refreshed": "2026-12-23T05:42:59+05:30",
  "category": "🧰 Programming languages, compilers, and developer tooling",
  "category_id": "10-programming-languages-compilers-and-developer-tooling",
- "repo_count": 51,
+ "repo_count": 52,
  "repositories": [
   {
    "name": "afk-surf/xnulinux",
@@ -15,7 +15,19 @@
    "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
    "description_source": "github",
    "language": "C",
-   "stars": 6800,
+   "stars": 6900,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "category": "🧰 Programming languages, compilers, and developer tooling",
+   "category_id": "10-programming-languages-compilers-and-developer-tooling",
+   "description": "A stupidly fast language for building anything.",
+   "description_source": "github",
+   "language": "C",
+   "stars": 3700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -27,7 +39,7 @@
    "description": "Rust-like, dependently-typed systems programming language from Anthropic featuring the AnTT proof assistant, a formal x86/Linux model, and a verified self-hosted O3 compiler backend for end-to-end correctness down to machine bytes.",
    "description_source": "vault_note",
    "language": "Rust",
-   "stars": 29700,
+   "stars": 31500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -75,7 +87,7 @@
    "description": "An extremely fast Python package and project manager, written in Rust.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 93600,
+   "stars": 93700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -87,7 +99,7 @@
    "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 26400,
+   "stars": 26500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -123,7 +135,7 @@
    "description": "A modern runtime for JavaScript and TypeScript.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 109100,
+   "stars": 109200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -135,7 +147,7 @@
    "description": "Bring (back) sanity to your code",
    "description_source": "github",
    "language": "Rust",
-   "stars": 2000,
+   "stars": 2100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -147,7 +159,7 @@
    "description": "One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding",
    "description_source": "github",
    "language": "Go",
-   "stars": 933,
+   "stars": 935,
    "archived": false,
    "metadata_status": "live"
   },
@@ -171,7 +183,7 @@
    "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 8100,
+   "stars": 8200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +195,7 @@
    "description": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 641,
+   "stars": 647,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +207,7 @@
    "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 17900,
+   "stars": 18100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -231,7 +243,7 @@
    "description": "A faster drop-in replacement for the Firebase Local Emulator Suite: keep your firebase.json, SDKs and ports, and get 40× faster writes, 10× less memory, no Java, and data that survives restarts.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 130,
+   "stars": 131,
    "archived": false,
    "metadata_status": "live"
   },
@@ -279,7 +291,7 @@
    "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers",
    "description_source": "github",
    "language": "Rust",
-   "stars": 18600,
+   "stars": 18700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -303,7 +315,7 @@
    "description": "Relax Rust JIT",
    "description_source": "github",
    "language": "Rust",
-   "stars": 748,
+   "stars": 746,
    "archived": false,
    "metadata_status": "live"
   },
@@ -327,7 +339,7 @@
    "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
    "description_source": "github",
    "language": "Go",
-   "stars": 112100,
+   "stars": 112200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -351,7 +363,7 @@
    "description": "Node.js JavaScript runtime ✨🐢🚀✨",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 122600,
+   "stars": 122700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -363,7 +375,7 @@
    "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
    "description_source": "github",
    "language": "Rust",
-   "stars": 97500,
+   "stars": 97600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -375,7 +387,7 @@
    "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 7600,
+   "stars": 7700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -387,7 +399,7 @@
    "description": "The reference implementation of Portable Markdown (PMD) in Rust",
    "description_source": "github",
    "language": "Rust",
-   "stars": 479,
+   "stars": 488,
    "archived": false,
    "metadata_status": "live"
   },
@@ -399,7 +411,7 @@
    "description": "Beta GPU and multi-core CPU explicit-state model checker for TLA+, compiled from spec to Rust and PTX",
    "description_source": "github",
    "language": "Rust",
-   "stars": 88,
+   "stars": 89,
    "archived": false,
    "metadata_status": "live"
   },
@@ -447,7 +459,7 @@
    "description": "Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 976,
+   "stars": 977,
    "archived": false,
    "metadata_status": "live"
   },
@@ -459,7 +471,7 @@
    "description": "Empowering everyone to build reliable and efficient software.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 121900,
+   "stars": 122000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -471,7 +483,7 @@
    "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 1100,
+   "stars": 1200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -483,7 +495,7 @@
    "description": "A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 730,
+   "stars": 733,
    "archived": false,
    "metadata_status": "live"
   },
@@ -519,7 +531,7 @@
    "description": "A Ruby implementation in Zig",
    "description_source": "github",
    "language": "Zig",
-   "stars": 400,
+   "stars": 402,
    "archived": false,
    "metadata_status": "live"
   },
@@ -567,7 +579,7 @@
    "description": "Fast terminal apps in TypeScript, compiled to native",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 941,
+   "stars": 949,
    "archived": false,
    "metadata_status": "live"
   },
@@ -579,7 +591,7 @@
    "description": "Voxel sandbox engine in Rust and Vulkan where the base game is itself a mod built only on the public SDK.",
    "description_source": "vault_note",
    "language": "Rust",
-   "stars": 416,
+   "stars": 415,
    "archived": false,
    "metadata_status": "live"
   },
@@ -603,7 +615,7 @@
    "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
    "description_source": "github",
    "language": "C#",
-   "stars": 2400,
+   "stars": 2500,
    "archived": false,
    "metadata_status": "live"
   },

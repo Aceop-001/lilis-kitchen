@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-22T05:39:05+05:30",
+ "metadata_refreshed": "2026-12-23T05:42:59+05:30",
  "category": "📊 Data engineering and analytics",
  "category_id": "14-data-engineering-and-analytics",
  "repo_count": 20,
@@ -51,7 +51,7 @@
    "description": "Apache Spark - A unified analytics engine for large-scale data processing",
    "description_source": "github",
    "language": "Scala",
-   "stars": 44800,
+   "stars": 44900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -180,7 +180,7 @@
    "url": "https://github.com/marimo-team/marimo",
    "category": "📊 Data engineering and analytics",
    "category_id": "14-data-engineering-and-analytics",
-   "description": "The reactive Python notebook: compute interactively with agents, execute as a script, share as an app, and version with Git.",
+   "description": "The reactive Python notebook: pair program with agents, execute as a script, share as an app, and version with Git.",
    "description_source": "github",
    "language": "Python",
    "stars": 24000,
@@ -195,7 +195,7 @@
    "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
    "description_source": "github",
    "language": "Clojure",
-   "stars": 51000,
+   "stars": 51100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -219,7 +219,7 @@
    "description": "Extremely fast Query Engine for DataFrames, written in Rust",
    "description_source": "github",
    "language": "Rust",
-   "stars": 40800,
+   "stars": 40900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -243,7 +243,7 @@
    "description": "Opensource Revenue-first analytics for indie hackers & solo founders",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 851,
+   "stars": 852,
    "archived": false,
    "metadata_status": "live"
   }
