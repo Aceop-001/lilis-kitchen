@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-24",
+ "source": "Lili daily Top 5 (checked: GitHub search API (repos created 2026-12-20..21 and since 2026-12-22, sorted by stars; repos pushed since 2026-12-23), GitHub trending (daily and weekly), GitHub repo/release/commit/license/readme API, HN Show HN, HN stories linking GitHub and HN front page via Algolia API; failed: Reddit JSON returned 403 for r/opensource, r/LocalLLaMA, r/programming, r/selfhosted, and the combined Reddit RSS returned 404; X and Threads not checked this run)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "erfanzar/inferrax",
+   "category": "LLM inference, local AI, and model serving / Apple Silicon",
+   "url": "https://github.com/erfanzar/inferrax",
+   "one_liner": "Inferrax is an inference-only LLM engine and OpenAI/Anthropic-compatible server written from scratch in Rust and Metal, which memory-maps MLX SafeTensors checkpoints directly without Python, the MLX runtime or llama.cpp and keeps only the routed experts of large mixture-of-experts models in a bounded GPU cache, so a 95B-A7B MoE can run in about 23 GiB of unified memory.",
+   "created_or_released": "2026-12-23",
+   "date_type": "release date: first public release v0.1.0 published 2026-12-23 15:04 UTC (20:34 IST); repository created 2026-12-22 23:17 UTC (2026-12-23 04:47 IST); Show HN on the Hacker News front page 2026-12-23 13:43 UTC (19:13 IST, 292 points, 83 comments)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (single contributor; 13 commits; v0.1.0; frequent commits since creation)",
+   "last_activity": "2026-12-24",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Apple Silicon macOS only; the Metal 4.1 kernels target M5 and fall back on Metal 3+",
+    "Inference only and text only; no training",
+    "Single maintainer, v0.1.0, two days old",
+    "Memory and speed figures (about 23 GiB and 1.55x Apple MLX for the 95B MoE, 275 tok/s with speculative decoding) are the author's own benchmarks on an M5 Max"
+   ],
+   "metrics": {
+    "stars": 329,
+    "forks": 13,
+    "observed": "2026-12-24 05:09 IST"
+   },
+   "unverified": [
+    "benchmark results beyond the author's BENCHMARKS.md runs",
+    "behavior on Macs older than M5 and on 16-24 GiB machines"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "sudo-kw/wasmshake",
+   "category": "Web development / WebAssembly build tooling",
+   "url": "https://github.com/sudo-kw/wasmshake",
+   "one_liner": "wasmshake is a zero-dependency WebAssembly tree-shaker written in Odin, with Vite, Rollup, Rolldown and esbuild plugins, that removes unused code from compiled .wasm binaries without source code or recompiling, using profiling traces, call-graph and relocation-based garbage collection, and can emit TypeScript types from the shaken binary.",
+   "created_or_released": "2026-12-20",
+   "date_type": "repo creation date (2026-12-20 11:28 UTC = 16:58 IST); first release v0.1.0 two minutes later; latest release seen v0.10.0 on 2026-12-21",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (single contributor; 51 commits; reached v0.10.0 within two days)",
+   "last_activity": "2026-12-24",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Shaking is profile-guided: code paths not exercised by the profiling inputs can be removed, so coverage of the traces matters",
+    "The guide says --gc-data-profile is not fail-stop and can silently change results on unseen inputs; verify-shake rejects it",
+    "Deep relocation-based data garbage collection needs binaries linked with --emit-relocs; Wasm GC types are not yet supported",
+    "Size and compile-time reductions (for example 98% for @biomejs/wasm-web) are the author's own measurements"
+   ],
+   "metrics": {
+    "stars": 370,
+    "forks": 10,
+    "observed": "2026-12-24 05:09 IST"
+   },
+   "unverified": [
+    "correctness of shaken binaries on inputs outside the published test cases",
+    "reproduction of the size reductions by other users"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "taehnkim/webxtract",
+   "category": "Data extraction / web article parsing",
+   "url": "https://github.com/taehnkim/webxtract",
+   "one_liner": "Webxtract is a zero-runtime-dependency JavaScript/TypeScript library that extracts article metadata (title, authors, date, confidence scores) and the body as text, Markdown or HTML from raw HTML, in Node or the browser, with bundles under 100 KB gzipped.",
+   "created_or_released": "2026-12-21",
+   "date_type": "repo creation date (2026-12-21 00:55 UTC = 06:25 IST); releases v0.0.4 to v0.0.6 published 2026-12-23",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (single contributor; 76 commits; six 0.0.x releases)",
+   "last_activity": "2026-12-24",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Pre-1.0 (v0.0.6); Python support is announced but unreleased",
+    "Accuracy and speed comparisons with Readability, Trafilatura, Defuddle and Firecrawl are the author's own benchmarks",
+    "The benchmark notes that the holdout pages have since been evaluated, so later runs are regression checks",
+    "Works on supplied HTML only; it does not fetch pages or run scripts"
+   ],
+   "metrics": {
+    "stars": 496,
+    "forks": 30,
+    "observed": "2026-12-24 05:09 IST"
+   },
+   "unverified": [
+    "accuracy on non-English pages and sites outside the published benchmark set"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "xyproto/tinyhat",
+   "category": "Operating systems / lightweight Linux distributions",
+   "url": "https://github.com/xyproto/tinyhat",
+   "one_liner": "Tiny Hat is a Linux distribution based on Arch Linux, archlinux32 and Arch Linux ARM, aimed at retro gaming and getting started with retro game development, that uses about 100 MB of RAM after boot, runs from a 1 GB or larger USB stick, and ships editions from i486 and i686 through x86_64 to aarch64 and Raspberry Pi 3, 4 and 5, with a dwl/Wayland, SDL3 and GTK4 stack.",
+   "created_or_released": "2026-12-23",
+   "date_type": "newly relevant date: Hacker News post 'Tiny Hat Linux - the new distro for old computers' on 2026-12-23 01:16 UTC (06:46 IST, 129 points, 61 comments); repository created 2026-10-06; first release v0.1.0 on 2026-10-08; latest release v1.0.11 on 2026-12-19",
+   "discovery_case": "older project with exceptional value",
+   "license": "BSD-3-Clause",
+   "maintenance_status": "actively maintained (single main author with community fixes credited in release notes; 11+ releases from v0.1.0 to v1.0.11)",
+   "last_activity": "2026-12-23",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Niche focus on retro games and retro game development rather than general desktop use",
+    "Small community (7 forks); some release-note fixes still say they need more testing on specific hardware",
+    "Alternatives for old hardware include other lightweight distros; Tiny Hat's distinction is retro-game tooling plus very old CPU support",
+    "The BSD-3-Clause license covers this repository; bundled packages carry their own licenses"
+   ],
+   "metrics": {
+    "stars": 355,
+    "forks": 7,
+    "observed": "2026-12-24 05:09 IST"
+   },
+   "unverified": [
+    "the roughly 100 MB RAM figure beyond the project's own statement",
+    "hardware compatibility across all listed editions"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "manurueda/dardo",
+   "category": "AI agents / desktop computer-use agents",
+   "url": "https://github.com/manurueda/dardo",
+   "one_liner": "Dardo is an open-source voice and screen agent for Apple silicon Macs, written in Rust as a single 32 MB program, that listens with an on-device speech model, uses the user's existing Claude or ChatGPT plan, an API key or a local model to decide what to do, then clicks, types and checks that the action worked.",
+   "created_or_released": "2026-12-22",
+   "date_type": "repo creation date (2026-12-22 10:15 UTC = 15:45 IST); Show HN on the Hacker News front page 2026-12-22 18:44 UTC (2026-12-23 00:14 IST, 58 points, 21 comments)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (3 contributors; very frequent releases, latest v0.4.58 on 2026-12-23)",
+   "last_activity": "2026-12-24",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Independent Rust rewrite of Freefall by Walid Boulanouar, not an original concept",
+    "The Mac app needs Apple silicon and macOS 14 or later; the README says it has run on one Mac so far (M3 Max)",
+    "Windows and Linux terminal versions have no voice, and the README says nobody has run them on a real desktop yet",
+    "Needs Accessibility, microphone and screen-recording permissions, and downloads a 481 MB speech model"
+   ],
+   "metrics": {
+    "stars": 82,
+    "forks": 5,
+    "observed": "2026-12-24 05:09 IST"
+   },
+   "unverified": [
+    "reliability of computer-use actions beyond the author's testing",
+    "speed claims in the Show HN title"
+   ]
+  }
+ ]
+}
