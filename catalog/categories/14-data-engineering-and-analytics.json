@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-23T05:42:59+05:30",
+ "metadata_refreshed": "2026-12-24T05:41:22+05:30",
  "category": "📊 Data engineering and analytics",
  "category_id": "14-data-engineering-and-analytics",
- "repo_count": 20,
+ "repo_count": 21,
  "repositories": [
   {
    "name": "airbytehq/airbyte",
@@ -159,7 +159,7 @@
    "description": "The data transformation tool the open-source community deserves. Build visual DuckDB pipelines in SQL or Python and trace a result cell back to the rows behind it.",
    "description_source": "github",
    "language": "Python",
-   "stars": 470,
+   "stars": 468,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +183,7 @@
    "description": "The reactive Python notebook: pair program with agents, execute as a script, share as an app, and version with Git.",
    "description_source": "github",
    "language": "Python",
-   "stars": 24000,
+   "stars": 24100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -243,7 +243,19 @@
    "description": "Opensource Revenue-first analytics for indie hackers & solo founders",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 852,
+   "stars": 851,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "taehnkim/webxtract",
+   "url": "https://github.com/taehnkim/webxtract",
+   "category": "📊 Data engineering and analytics",
+   "category_id": "14-data-engineering-and-analytics",
+   "description": "Webxtract is a zero-runtime-dependency JavaScript/TypeScript library that extracts article metadata (title, authors, date, confidence scores) and the body as text, Markdown or HTML from raw HTML, in Node or the browser, with bundles under 100 KB gzipped.",
+   "description_source": "vault_note",
+   "language": "JavaScript",
+   "stars": 496,
    "archived": false,
    "metadata_status": "live"
   }
