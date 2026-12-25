@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-24T05:41:22+05:30",
+ "metadata_refreshed": "2026-12-25T05:39:20+05:30",
  "category": "🧰 Programming languages, compilers, and developer tooling",
  "category_id": "10-programming-languages-compilers-and-developer-tooling",
- "repo_count": 52,
+ "repo_count": 54,
  "repositories": [
   {
    "name": "afk-surf/xnulinux",
@@ -27,7 +27,7 @@
    "description": "A stupidly fast language for building anything.",
    "description_source": "github",
    "language": "C",
-   "stars": 7300,
+   "stars": 9700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -39,7 +39,7 @@
    "description": "Rust-like, dependently-typed systems programming language from Anthropic featuring the AnTT proof assistant, a formal x86/Linux model, and a verified self-hosted O3 compiler backend for end-to-end correctness down to machine bytes.",
    "description_source": "vault_note",
    "language": "Rust",
-   "stars": 32400,
+   "stars": 32900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -51,7 +51,7 @@
    "description": "An extremely fast Python dead code finder, written in Rust.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 205,
+   "stars": 206,
    "archived": false,
    "metadata_status": "live"
   },
@@ -87,7 +87,7 @@
    "description": "An extremely fast Python package and project manager, written in Rust.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 93700,
+   "stars": 93800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -159,7 +159,7 @@
    "description": "One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding",
    "description_source": "github",
    "language": "Go",
-   "stars": 938,
+   "stars": 940,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +195,7 @@
    "description": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 648,
+   "stars": 650,
    "archived": false,
    "metadata_status": "live"
   },
@@ -207,7 +207,7 @@
    "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 18200,
+   "stars": 18300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -219,7 +219,7 @@
    "description": "Compile Linux into eBPF and make it a dynamically composable operating system",
    "description_source": "github",
    "language": "Python",
-   "stars": 422,
+   "stars": 423,
    "archived": false,
    "metadata_status": "live"
   },
@@ -231,7 +231,7 @@
    "description": "Truss is a programming language designed for agent-written software",
    "description_source": "github",
    "language": "Rust",
-   "stars": 946,
+   "stars": 953,
    "archived": false,
    "metadata_status": "live"
   },
@@ -255,7 +255,19 @@
    "description": "The Go programming language",
    "description_source": "github",
    "language": "Go",
-   "stars": 138400,
+   "stars": 138500,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "infinityfactory/nfps",
+   "url": "https://github.com/infinityfactory/nfps",
+   "category": "🧰 Programming languages, compilers, and developer tooling",
+   "category_id": "10-programming-languages-compilers-and-developer-tooling",
+   "description": "A first-person shooter engine for the NES, in 6502 assembly for the MMC5: walls in perspective made of 13,700 tiles, sprites, music, 30 to 60 frames per second. With Steel Fortress, a complete ten-level game.",
+   "description_source": "github",
+   "language": "Python",
+   "stars": 22,
    "archived": false,
    "metadata_status": "live"
   },
@@ -279,7 +291,7 @@
    "description": "dev tools, env vars, task runner",
    "description_source": "github",
    "language": "Rust",
-   "stars": 37300,
+   "stars": 37400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -303,7 +315,7 @@
    "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
    "description_source": "github",
    "language": "LLVM",
-   "stars": 41900,
+   "stars": 42000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -315,7 +327,7 @@
    "description": "Relax Rust JIT",
    "description_source": "github",
    "language": "Rust",
-   "stars": 748,
+   "stars": 749,
    "archived": false,
    "metadata_status": "live"
   },
@@ -363,7 +375,7 @@
    "description": "Node.js JavaScript runtime ✨🐢🚀✨",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 122500,
+   "stars": 122600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -380,6 +392,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "pg83/str",
+   "url": "https://github.com/pg83/str",
+   "category": "🧰 Programming languages, compilers, and developer tooling",
+   "category_id": "10-programming-languages-compilers-and-developer-tooling",
+   "description": "Standalone x86-64 string and memory library in a custom SIMD DSL, pure-Python ELF compiler, SMT/Lean 4 proofs, and ML dispatch",
+   "description_source": "github",
+   "language": "Python",
+   "stars": 102,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "pithings/unkernel",
    "url": "https://github.com/pithings/unkernel",
    "category": "🧰 Programming languages, compilers, and developer tooling",
@@ -387,7 +411,7 @@
    "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 7700,
+   "stars": 7800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -399,7 +423,7 @@
    "description": "The reference implementation of Portable Markdown (PMD) in Rust",
    "description_source": "github",
    "language": "Rust",
-   "stars": 502,
+   "stars": 501,
    "archived": false,
    "metadata_status": "live"
   },
@@ -447,7 +471,7 @@
    "description": "an ultra low-latency, Fibonacci Forest memory allocator",
    "description_source": "github",
    "language": "C++",
-   "stars": 198,
+   "stars": 200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -459,7 +483,7 @@
    "description": "Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 978,
+   "stars": 980,
    "archived": false,
    "metadata_status": "live"
   },
@@ -471,7 +495,7 @@
    "description": "Empowering everyone to build reliable and efficient software.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 121900,
+   "stars": 122000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -483,7 +507,7 @@
    "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 1400,
+   "stars": 1500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -495,7 +519,7 @@
    "description": "A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 739,
+   "stars": 744,
    "archived": false,
    "metadata_status": "live"
   },
@@ -507,7 +531,7 @@
    "description": "An exact B-rep geometry kernel in Rust",
    "description_source": "github",
    "language": "Rust",
-   "stars": 120,
+   "stars": 122,
    "archived": false,
    "metadata_status": "live"
   },
@@ -531,7 +555,7 @@
    "description": "A Ruby implementation in Zig",
    "description_source": "github",
    "language": "Zig",
-   "stars": 408,
+   "stars": 411,
    "archived": false,
    "metadata_status": "live"
   },
@@ -567,7 +591,7 @@
    "description": "A TypeScript subset compiled ahead-of-time to native executables via C",
    "description_source": "github",
    "language": "C",
-   "stars": 145,
+   "stars": 147,
    "archived": false,
    "metadata_status": "live"
   },
@@ -579,7 +603,7 @@
    "description": "Fast terminal apps in TypeScript, compiled to native",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 974,
+   "stars": 978,
    "archived": false,
    "metadata_status": "live"
   },
@@ -591,7 +615,7 @@
    "description": "Voxel sandbox engine in Rust and Vulkan where the base game is itself a mod built only on the public SDK.",
    "description_source": "vault_note",
    "language": "Rust",
-   "stars": 416,
+   "stars": 417,
    "archived": false,
    "metadata_status": "live"
   },

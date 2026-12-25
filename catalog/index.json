@@ -2,8 +2,8 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-24T05:41:22+05:30",
- "repo_count": 576,
+ "metadata_refreshed": "2026-12-25T05:39:20+05:30",
+ "repo_count": 581,
  "category_count": 17,
  "categories": [
   {
@@ -59,7 +59,7 @@
    "id": "08-databases-storage-backups-and-synchronization",
    "title": "💾 Databases, storage, backups, and synchronization",
    "description": "Databases, storage engines, backup tools, and file synchronization.",
-   "count": 23,
+   "count": 24,
    "file": "catalog/categories/08-databases-storage-backups-and-synchronization.json"
   },
   {
@@ -73,7 +73,7 @@
    "id": "10-programming-languages-compilers-and-developer-tooling",
    "title": "🧰 Programming languages, compilers, and developer tooling",
    "description": "Programming languages, compilers, and developer tooling.",
-   "count": 52,
+   "count": 54,
    "file": "catalog/categories/10-programming-languages-compilers-and-developer-tooling.json"
   },
   {
@@ -115,7 +115,7 @@
    "id": "16-useful-command-line-tools-and-small-utilities",
    "title": "🐚 Useful command-line tools and small utilities",
    "description": "Handy command-line tools and small utilities.",
-   "count": 62,
+   "count": 64,
    "file": "catalog/categories/16-useful-command-line-tools-and-small-utilities.json"
   },
   {

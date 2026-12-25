@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-24T05:41:22+05:30",
+ "metadata_refreshed": "2026-12-25T05:39:20+05:30",
  "category": "📊 Data engineering and analytics",
  "category_id": "14-data-engineering-and-analytics",
  "repo_count": 21,
@@ -51,7 +51,7 @@
    "description": "Apache Spark - A unified analytics engine for large-scale data processing",
    "description_source": "github",
    "language": "Scala",
-   "stars": 44900,
+   "stars": 44800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -231,7 +231,7 @@
    "description": "Streamlit — The agent-native framework for data apps and dashboards.",
    "description_source": "github",
    "language": "Python",
-   "stars": 46900,
+   "stars": 47000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -243,7 +243,7 @@
    "description": "Opensource Revenue-first analytics for indie hackers & solo founders",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 851,
+   "stars": 852,
    "archived": false,
    "metadata_status": "live"
   },
@@ -252,10 +252,10 @@
    "url": "https://github.com/taehnkim/webxtract",
    "category": "📊 Data engineering and analytics",
    "category_id": "14-data-engineering-and-analytics",
-   "description": "Webxtract is a zero-runtime-dependency JavaScript/TypeScript library that extracts article metadata (title, authors, date, confidence scores) and the body as text, Markdown or HTML from raw HTML, in Node or the browser, with bundles under 100 KB gzipped.",
-   "description_source": "vault_note",
+   "description": "99KB ML model for extracting fields from HTML",
+   "description_source": "github",
    "language": "JavaScript",
-   "stars": 496,
+   "stars": 772,
    "archived": false,
    "metadata_status": "live"
   }
