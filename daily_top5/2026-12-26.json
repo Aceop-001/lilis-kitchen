@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-26",
+ "source": "Lili daily Top 5 (checked: GitHub search API (repos created 2026-12-22..26 and created since 2026-12-19 with >30 stars, sorted by stars; recently pushed repos with >500 stars), GitHub trending (daily, weekly, Rust weekly), GitHub repo/release/tag/commit/contributor/license/readme API, HN Show HN since 2026-12-24, HN stories linking GitHub since 2026-12-24 12:00 UTC, and HN front page via Algolia API, web search; failed: Reddit JSON returned 403 for r/opensource, r/LocalLLaMA, r/programming, r/selfhosted, old.reddit RSS returned 403, www.reddit RSS returned 403, api.reddit.com returned 403, and the combined Reddit RSS returned 404; X and Threads not checked this run)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "ombrine/ombrine",
+   "category": "Web browsers / independent browser engines",
+   "url": "https://github.com/ombrine/ombrine",
+   "one_liner": "Ombrine is a desktop web browser written from scratch in pure Go, with its own HTML, CSS, layout, JavaScript, WebAssembly, SVG, font, image, PDF, media and WebRTC engines, not built on Blink, WebKit, Gecko or Ladybird, with built-in ad and tracker blocking, DNS over HTTPS, a password manager with passkeys, a terminal text-mode browser and an optional MCP server for AI agents.",
+   "created_or_released": "2026-12-24",
+   "date_type": "repo creation date (2026-12-24 12:31 UTC = 18:01 IST); first release v0.1.0 on 2026-12-24 22:20 UTC (2026-12-25 03:50 IST); Hacker News post on 2026-12-24 22:37 UTC (2026-12-25 04:07 IST, 88 points, 69 comments); CHANGELOG lists 0.1.1 dated 2026-12-25 (tag v0.1.1 exists, no GitHub release published for it)",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (single listed contributor; 72 commits since 2026-12-22; CHANGELOG, ARCHITECTURE.md, security model docs and CI workflows)",
+   "last_activity": "2026-12-25",
+   "usefulness": 7,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "Early release (0.1.x); the README says some sites break because the engines are new",
+    "Web pages share one process without an operating-system sandbox; safety relies on memory-safe parsing and strict limits, with only video codecs and GPU drivers in sandboxed helpers",
+    "JavaScript and WebAssembly run in interpreters without a JIT, and WebGL runs in software by default, so heavy web apps and 3D pages are slow",
+    "No extensions, no DRM (Netflix, Disney+, Prime Video and Spotify do not play) and no sync, by design; no automatic updates",
+    "Desktop builds are unsigned; small community so far (6 forks)"
+   ],
+   "metrics": {
+    "stars": 119,
+    "forks": 6,
+    "observed": "2026-12-26 05:12 IST"
+   },
+   "unverified": [
+    "web compatibility claims (e.g. 99.95% html5lib parser conformance) beyond the project's own release notes",
+    "security of the single-process model under real-world attack"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "fursonek/smooth",
+   "category": "Desktop customization / Windows shell replacement",
+   "url": "https://github.com/fursonek/smooth",
+   "one_liner": "Smooth is a native Rust shell for Windows 11 that replaces the taskbar, Start menu, Alt+Tab and quick settings with a floating bar of glass islands and a central pill that expands into a home panel with media controls, clipboard stash, to-dos, notifications and calendar, with no browser engine, background service or account.",
+   "created_or_released": "2026-12-24",
+   "date_type": "repo creation date (2026-12-24 22:29 UTC = 2026-12-25 03:59 IST); earliest listed release v0.2.0 on 2026-12-25 00:12 UTC (05:42 IST); latest release v0.5.0 on 2026-12-25 22:44 UTC (2026-12-26 04:14 IST)",
+   "discovery_case": "new repository",
+   "license": "GPL-3.0",
+   "maintenance_status": "newer/promising (26 listed contributors, mostly small contributions; 6 releases from v0.2.0 to v0.5.0 within about a day; 213 open issues)",
+   "last_activity": "2026-12-26",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "README marks it 'State: 0.5, early' and warns to expect rough edges; Windows 11 only",
+    "Virtual desktops and Win+Tab stay with Windows; battery, laptop brightness and Wi-Fi joining were tested only with made-up data",
+    "Not tried at all on touch screens, with input method editors, games in exclusive full screen, or ARM64",
+    "Unsigned binary, so Windows may warn on first launch",
+    "Same space as existing Windows taskbar replacements such as StartAllBack, ExplorerPatcher and Windhawk mods"
+   ],
+   "metrics": {
+    "stars": 2646,
+    "forks": 233,
+    "observed": "2026-12-26 05:12 IST"
+   },
+   "unverified": [
+    "stability across Windows 11 builds and third-party shell extensions"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "daedlock/hyperbox",
+   "category": "Desktop apps / email and calendar clients",
+   "url": "https://github.com/daedlock/hyperbox",
+   "one_liner": "Hyperbox is a cross-platform email client written in Rust with Qt 6/QML that puts Gmail, Outlook, Fastmail, iCloud, Proton (via Bridge) and any IMAP or JMAP account in one unified inbox with calendar and booking links, draws HTML mail on the GPU instead of embedding a browser, and keeps mail stored locally.",
+   "created_or_released": "2026-11-29",
+   "date_type": "repo creation date (2026-11-29 16:27 UTC = 21:57 IST); first release v0.1.0 on 2026-11-29 20:33 UTC (2026-11-30 02:03 IST); latest release v0.1.80 on 2026-12-25 00:07 UTC (05:37 IST); Hacker News front page on 2026-12-25 20:26 UTC (2026-12-26 01:56 IST, 83 points, 30 comments)",
+   "discovery_case": "older project with exceptional value",
+   "license": "GPL-3.0 (README badge says GPL-3.0-or-later)",
+   "maintenance_status": "actively maintained (12 contributors; 74 releases from v0.1.0 to v0.1.80 since 2026-11-29; packages for Arch, Nix, AppImage, DMG and Windows)",
+   "last_activity": "2026-12-26",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Pre-1.0 (v0.1.80); Linux aarch64 and Windows ARM64 builds are marked beta",
+    "Performance figures (17 ms from click to open mail) are the project's own benchmark",
+    "Proton Mail requires Proton Mail Bridge; competes with mature clients such as Thunderbird, Betterbird and Geary",
+    "Linux install script is piped from the project website (curl | sh)"
+   ],
+   "metrics": {
+    "stars": 1952,
+    "forks": 98,
+    "observed": "2026-12-26 05:12 IST"
+   },
+   "unverified": [
+    "performance claims beyond the project's own benchmark page"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "cyriltovena/leech",
+   "category": "Developer tools / disk usage explorers",
+   "url": "https://github.com/cyriltovena/leech",
+   "one_liner": "Leech is a native disk explorer written with the Blood language, using Metal on macOS, Vulkan on Linux and Direct3D 12 on Windows, that draws an interactive map of disk usage to find large files, review Git worktrees and clear build caches, with a Homebrew formula and a terminal command.",
+   "created_or_released": "2026-12-23",
+   "date_type": "repo creation date (2026-12-23 23:42 UTC = 2026-12-24 05:12 IST); first release v0.1.0 on 2026-12-24 07:20 UTC (12:50 IST); latest release v0.1.10 on 2026-12-25 22:29 UTC (2026-12-26 03:59 IST)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (6 contributors; 12 releases from v0.1.0 to v0.1.10 between 2026-12-24 and 2026-12-25)",
+   "last_activity": "2026-12-26",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Early 0.1.x; macOS app is ad hoc signed and not notarized, Windows build is an unsigned preview",
+    "Windows preview does not delete files, and sizes there are logical lengths so sparse files and hard links can inflate totals",
+    "Linux desktop features need a Nix build with a patched Blood UI; reflinks can be counted more than once",
+    "Crowded category: alternatives include DaisyDisk, WinDirStat, ncdu, dust and dua"
+   ],
+   "metrics": {
+    "stars": 367,
+    "forks": 30,
+    "observed": "2026-12-26 05:12 IST"
+   },
+   "unverified": [
+    "scan speed compared with existing disk analyzers"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "yetone/alma",
+   "category": "AI agents / coding-agent clients and harnesses",
+   "url": "https://github.com/yetone/alma",
+   "one_liner": "Alma is an AI agent harness and GUI client for herdr on macOS, Windows, Linux, iPhone and Android that shows Claude Code, Codex and pi agent sessions as chats, flags which one needs attention and lets you answer from desktop or phone, and includes its own agent with major model providers, skills, MCP, a built-in browser and local memory.",
+   "created_or_released": "2026-12-24",
+   "date_type": "repo creation date (2026-12-24 12:09 UTC = 17:39 IST); no GitHub releases published; latest tag v0.4.3075; public commit history starts 2026-12-25 13:43 UTC (19:13 IST)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "actively maintained (2 contributors plus automation; frequent version tags; tests, CONTRIBUTING.md and SECURITY.md present)",
+   "last_activity": "2026-12-26",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Tied to the herdr agent setup; most useful if you already run Claude Code, Codex or pi sessions",
+    "Public commit history only starts on 2026-12-25 although the repository was created on 2026-12-24, so earlier development is not visible",
+    "Very rapid version numbering (v0.4.3075) and 188 open issues two days after creation",
+    "Crowded category of agent orchestrators and GUIs; star growth (4,804 in about two days) is unusually fast and not independently explained"
+   ],
+   "metrics": {
+    "stars": 4804,
+    "forks": 784,
+    "observed": "2026-12-26 05:12 IST"
+   },
+   "unverified": [
+    "whether star growth reflects organic adoption",
+    "feature parity across desktop and mobile clients"
+   ]
+  }
+ ]
+}
