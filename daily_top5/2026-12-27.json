@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-27",
+ "source": "Lili daily Top 5 (checked: GitHub search API (repos created since 2026-12-25 with >15 stars; created 2026-12-20..24 with >60 stars; older repos pushed since 2026-12-26 with >800 stars; sorted by stars), GitHub trending (daily, weekly), GitHub repo/release/tag/commit/contributor/license/readme API, HN Show HN and HN stories linking GitHub since 2026-12-25 00:00 UTC via Algolia API; failed: Reddit JSON returned 403 for r/opensource, r/LocalLLaMA, r/programming, r/selfhosted; X and Threads not checked this run)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "everettjf/PocketNT",
+   "category": "Operating systems / compatibility layers and mobile",
+   "url": "https://github.com/everettjf/PocketNT",
+   "one_liner": "PocketNT is a user-mode NT kernel for Android that loads unmodified Windows on ARM64 programs and Microsoft's own DLLs into ordinary Android processes and answers their system calls, with no virtual machine, instruction translation or JIT, and ships its own Start menu, taskbar and window switcher.",
+   "created_or_released": "2026-12-26",
+   "date_type": "repo creation date (2026-12-26 01:02 UTC = 06:32 IST); first release v0.1.0 published 2026-12-26 01:02 UTC (06:32 IST); latest release v0.1.8 published 2026-12-26 22:57 UTC (2026-12-27 04:27 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "GPL-3.0",
+   "maintenance_status": "newer/promising (4 listed contributors; 9 releases from v0.1.0 to v0.1.8 within about a day; 72 open issues; website, Discord and Telegram linked)",
+   "last_activity": "2026-12-27",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "README says it is young, 0.1.0 was the first public version, and many programs will not start yet",
+    "Tested on only one device, a Pixel 10 Pro, with Windows 11 Pro 26H2, in English and Simplified Chinese",
+    "Runs ARM64 Windows programs only by design; x86 and x64 programs are not a goal, and many ARM64 installers are themselves x86",
+    "Windows system files must be downloaded as part of setup; licensing of those files is the user's responsibility",
+    "Direct3D 9 and 12 run on the processor; only Direct3D 11 uses the phone GPU through Vulkan"
+   ],
+   "metrics": {
+    "stars": 565,
+    "forks": 38,
+    "observed": "2026-12-27 05:17 IST"
+   },
+   "unverified": [
+    "compatibility list of Windows programs beyond the project's own docs",
+    "performance compared with Wine/Winlator-style translation layers"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "rysana-os/ftlc",
+   "category": "Programming languages and compilers",
+   "url": "https://github.com/rysana-os/ftlc",
+   "one_liner": "FTLC is a fast, zero-dependency C23 and C++23 compiler with its own runtime and library that optimizes by default, compiles on all cores directly to machine code, gives diagnostics with auto-fixes and built-in lints, and supports native-speed plugins that can add syntax, checks and code generation.",
+   "created_or_released": "2026-12-25",
+   "date_type": "repo creation date (2026-12-25 16:00 UTC = 21:30 IST); earliest listed release 0.4.22 published 2026-12-25 19:19 UTC (2026-12-26 00:49 IST); latest release 0.4.25 published 2026-12-26 20:22 UTC (2026-12-27 01:52 IST); Hacker News post on 2026-12-26 02:35 UTC (08:05 IST, 70 points)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT with a runtime exception (stated in README and LICENSE file; GitHub reports NOASSERTION)",
+   "maintenance_status": "newer/promising (1 listed contributor, Rysana, Inc.; 4 releases from 0.4.22 to 0.4.25 in about a day; docs folder, issue tracker on project site; 167 open issues)",
+   "last_activity": "2026-12-27",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Install script pipes curl to bash",
+    "Released binaries: x86-64 Linux, with arm64 Linux and Apple silicon macOS experimental",
+    "Speed and correctness claims (tested against GCC and Clang on tens of millions of programs) are the project's own",
+    "Crowded space alongside GCC, Clang and newer compilers such as Zig's C compiler mode",
+    "167 open issues about a day after the repository appeared"
+   ],
+   "metrics": {
+    "stars": 855,
+    "forks": 54,
+    "observed": "2026-12-27 05:17 IST"
+   },
+   "unverified": [
+    "compile speed and output performance versus GCC/Clang",
+    "C23/C++23 conformance level"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "danielwh2/dormer",
+   "category": "Developer tools / browser automation and testing",
+   "url": "https://github.com/danielwh2/dormer",
+   "one_liner": "Dormer lets Mac apps, scripts and AI agents open web pages, click buttons, inspect layouts and take screenshots, checks a built site at every width from 320 to 1440 px and reports which element broke, offers a timeline debugger that can rewind and fork page state, and can turn a local HTML animation into an MP4.",
+   "created_or_released": "2026-12-23",
+   "date_type": "repo creation date (2026-12-23 23:44 UTC = 2026-12-24 05:14 IST); no GitHub releases or tags published",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (4 listed contributors; SDK guide, benchmarks file and test targets documented; no releases yet)",
+   "last_activity": "2026-12-27",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "README marks it 'Early alpha' and says APIs may change",
+    "Full SDK needs Apple Silicon Macs with macOS 14 or later; Linux backend (WebKitGTK) is experimental and lacks check, compare, debug, render, Scene and Swift embedding",
+    "Scene, the deterministic Rust engine, is experimental, meant for trusted local HTML and supports a subset of browser APIs",
+    "No published releases yet",
+    "Competes with established browser automation tools such as Playwright and Puppeteer"
+   ],
+   "metrics": {
+    "stars": 447,
+    "forks": 23,
+    "observed": "2026-12-27 05:17 IST"
+   },
+   "unverified": [
+    "benchmark results versus Chromium and FFmpeg beyond the project's own BENCHMARKS.md"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "ashhart/HKV",
+   "category": "LLM inference, local AI, and model serving",
+   "url": "https://github.com/ashhart/HKV",
+   "one_liner": "HorizonKV (HKV) attaches to frozen pretrained Transformers, sparse MoEs, hybrid and MLA models without retraining and keeps the active GPU KV cache bounded by spilling evicted int8 KV blocks to NVMe SSD, retrieving cold blocks with a box-index pruning scheme, with MLX on Apple Silicon and experimental PyTorch/CUDA and vLLM adapters.",
+   "created_or_released": "2026-12-26",
+   "date_type": "repo creation date (2026-12-26 01:12 UTC = 06:42 IST); no GitHub releases or tags published; README states version v0.2.1",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (1 listed contributor; benchmark receipts in reports/ with a verification script; no releases yet)",
+   "last_activity": "2026-12-27",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Memory and accuracy figures (e.g. 51 MiB active GPU KV at 1,048,576 tokens versus 25 GiB stock) are the author's own benchmark receipts",
+    "vLLM v1 KVConnector is experimental; GQA session persistence (re-opening a saved session without re-prefilling) is not yet implemented",
+    "Single contributor, no releases, one day old",
+    "Offloading KV cache to disk trades memory for SSD I/O and latency; effect on decode speed not independently checked"
+   ],
+   "metrics": {
+    "stars": 356,
+    "forks": 35,
+    "observed": "2026-12-27 05:17 IST"
+   },
+   "unverified": [
+    "memory savings and retrieval accuracy claims",
+    "throughput impact of NVMe offloading"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "davynaut/mcp-compat",
+   "category": "AI agents / MCP tooling and testing",
+   "url": "https://github.com/davynaut/mcp-compat",
+   "one_liner": "MCP Compat is a CLI (npm package mcp-bundle-checker) and GitHub Action that checks MCP bundles (.mcpb) before release, catching startup failures, testing tool responses against test files, detecting breaking changes, and optionally fixing missing Unix launcher permissions.",
+   "created_or_released": "2026-12-25",
+   "date_type": "repo creation date (2026-12-25 13:49 UTC = 19:19 IST); first release v0.1.0 published 2026-12-25 13:56 UTC (19:26 IST); latest release v0.4.0 published 2026-12-25 20:46 UTC (2026-12-26 02:16 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (5 listed contributors; 5 releases up to v0.4.0 on its first day; guide and test results documented)",
+   "last_activity": "2026-12-26",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Requires Node.js 22 or later",
+    "Focused on packaged MCP bundles (.mcpb); usefulness for servers distributed other ways not verified",
+    "Running checks against bundles (--run) executes the server, so only trusted bundles should be run",
+    "Small and young project (about two days old)"
+   ],
+   "metrics": {
+    "stars": 185,
+    "forks": 18,
+    "observed": "2026-12-27 05:17 IST"
+   },
+   "unverified": [
+    "coverage of MCP bundle specification versions"
+   ]
+  }
+ ]
+}
