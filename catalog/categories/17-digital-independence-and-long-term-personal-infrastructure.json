@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-25T05:39:20+05:30",
+ "metadata_refreshed": "2026-12-26T05:40:41+05:30",
  "category": "🗽 Digital independence and long-term personal infrastructure",
  "category_id": "17-digital-independence-and-long-term-personal-infrastructure",
- "repo_count": 27,
+ "repo_count": 29,
  "repositories": [
   {
    "name": "anonaddy/anonaddy",
@@ -40,6 +40,18 @@
    "description_source": "github",
    "language": "Java",
    "stars": 13900,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "daedlock/hyperbox",
+   "url": "https://github.com/daedlock/hyperbox",
+   "category": "🗽 Digital independence and long-term personal infrastructure",
+   "category_id": "17-digital-independence-and-long-term-personal-infrastructure",
+   "description": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+   "description_source": "github",
+   "language": "Rust",
+   "stars": 2000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -111,7 +123,7 @@
    "description": "The official source code repository for the calibre ebook manager",
    "description_source": "github",
    "language": "Python",
-   "stars": 26800,
+   "stars": 26900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -176,6 +188,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "ombrine/ombrine",
+   "url": "https://github.com/ombrine/ombrine",
+   "category": "🗽 Digital independence and long-term personal infrastructure",
+   "category_id": "17-digital-independence-and-long-term-personal-infrastructure",
+   "description": "The Ombrine web browser",
+   "description_source": "github",
+   "language": "Go",
+   "stars": 119,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "organicmaps/organicmaps",
    "url": "https://github.com/organicmaps/organicmaps",
    "category": "🗽 Digital independence and long-term personal infrastructure",
@@ -207,7 +231,7 @@
    "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 4600,
+   "stars": 4700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -231,7 +255,7 @@
    "description": "A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",
    "description_source": "github",
    "language": "Java",
-   "stars": 7300,
+   "stars": 7400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -315,7 +339,7 @@
    "description": "Linux distro based on Arch Linux for retro gamedev, for playing DOS, SNES, C64, NES, TIC80, ZX Spectrum, Sega etc. games, for demoscene dev, for old x86 PCs with < 512M RAM. Fits on a 1G USB stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game dev in C, Assembly and Lua.",
    "description_source": "github",
    "language": "C",
-   "stars": 391,
+   "stars": 409,
    "archived": false,
    "metadata_status": "live"
   },
@@ -327,7 +351,7 @@
    "description": "Chrome extension: look back at posts that scrolled past on your X home timeline",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 481,
+   "stars": 482,
    "archived": false,
    "metadata_status": "live"
   }
