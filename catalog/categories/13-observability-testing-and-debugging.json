@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-26T05:40:41+05:30",
+ "metadata_refreshed": "2026-12-27T05:35:37+05:30",
  "category": "🔍 Observability, testing, and debugging",
  "category_id": "13-observability-testing-and-debugging",
- "repo_count": 24,
+ "repo_count": 25,
  "repositories": [
   {
    "name": "anomalyco/tear",
@@ -56,6 +56,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "danielwh2/dormer",
+   "url": "https://github.com/danielwh2/dormer",
+   "category": "🔍 Observability, testing, and debugging",
+   "category_id": "13-observability-testing-and-debugging",
+   "description": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
+   "description_source": "github",
+   "language": "Rust",
+   "stars": 447,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "getsentry/sentry",
    "url": "https://github.com/getsentry/sentry",
    "category": "🔍 Observability, testing, and debugging",
@@ -63,7 +75,7 @@
    "description": "Developer-first error tracking and performance monitoring",
    "description_source": "github",
    "language": "Python",
-   "stars": 46000,
+   "stars": 46100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -171,7 +183,7 @@
    "description": "The Prometheus monitoring system and time series database.",
    "description_source": "github",
    "language": "Go",
-   "stars": 68400,
+   "stars": 68500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +207,7 @@
    "description": "The pytest framework makes it easy to write small tests, yet scales to support complex functional testing",
    "description_source": "github",
    "language": "Python",
-   "stars": 15000,
+   "stars": 15100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -207,7 +219,7 @@
    "description": "Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores data in PostgreSQL or ClickHouse. Accepts OpenTelemetry data.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 760,
+   "stars": 759,
    "archived": false,
    "metadata_status": "live"
   },
