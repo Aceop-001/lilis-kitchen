@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-28",
+ "source": "Lili daily Top 5 (checked: GitHub search API (repos created since 2026-12-26 with >15 stars; created 2026-12-20..25 with >60 stars; older repos pushed since 2026-12-27 with >500 stars; sorted by stars), GitHub trending (daily, weekly), GitHub repo/release/commit/contributor/license/readme API, HN Show HN and HN stories linking GitHub since 2026-12-26 00:00 UTC via Algolia API; failed: Reddit JSON returned 403 and old.reddit RSS returned 302 for r/opensource, r/selfhosted, r/LocalLLaMA, r/programming; X and Threads not checked this run)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "devzeroo/PacketTriage",
+   "category": "Networking / packet capture analysis and DFIR",
+   "url": "https://github.com/devzeroo/PacketTriage",
+   "one_liner": "PacketTriage reads a PCAP file entirely in the browser and explains, in plain language, what is wrong with the network: it applies more than 300 signatures for troubleshooting and DFIR, shows the packets behind each finding with a Wireshark filter to confirm it, and adds an investigation graph, traffic map, asset inventory, incident timeline, topology and before/after comparison.",
+   "created_or_released": "2026-12-23",
+   "date_type": "repo creation date (2026-12-23 17:13 UTC = 22:43 IST); latest release v1.5.0-beta published 2026-12-24 18:50 UTC (2026-12-25 00:20 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "AGPL-3.0",
+   "maintenance_status": "newer/promising (1 listed contributor; beta releases from v1.1.0-beta to v1.5.0-beta within about a day; CI, docs site and accuracy page with per-signature numbers)",
+   "last_activity": "2026-12-27",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "README marks it beta: most signature tests use synthetic traffic plus 62 public real captures, so some wrong or missing diagnoses are expected",
+    "Diagnoses are leads to confirm, not forensic proof; attack signs can look like monitoring agents, updaters or CDNs",
+    "Reads capture files only; does not capture live traffic",
+    "Single contributor; AGPL-3.0 license"
+   ],
+   "metrics": {
+    "stars": 619,
+    "forks": 5,
+    "observed": "2026-12-28 05:13 IST"
+   },
+   "unverified": [
+    "detection accuracy and false-alarm rates beyond the project's own ACCURACY.md",
+    "claim that captures are never uploaded (not independently audited)"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "DoneitP1/DepBisect",
+   "category": "Developer tools / dependency debugging and testing",
+   "url": "https://github.com/DoneitP1/DepBisect",
+   "one_liner": "DepBisect is a Python CLI that finds which combination of dependency updates broke your tests: it compares two pinned dependency snapshots, builds an isolated virtual environment per candidate, runs your own test command, and uses delta debugging to return a locally minimal failing set of upgrades.",
+   "created_or_released": "2026-12-27",
+   "date_type": "repo creation date (2026-12-27 12:51 UTC = 18:21 IST); earliest listed release v0.3.0 published 2026-12-27 21:13 UTC (2026-12-28 02:43 IST); latest release v0.5.0 published 2026-12-27 21:59 UTC (2026-12-28 03:29 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (10 listed contributors; releases v0.3.0 and v0.5.0 on its first day; CI, offline demo and PyPI package depbisect-cli)",
+   "last_activity": "2026-12-28",
+   "usefulness": 8,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Python only; requires Python 3.10+ (3.11+ for uv lockfiles)",
+    "Deliberately rejects platform-specific/native wheels, environment markers, extras, dependency groups, editable/git/URL sources and unknown lock features; those need a flat platform-specific export",
+    "uv support is a restricted name/version subset, not uv sync",
+    "About one day old"
+   ],
+   "metrics": {
+    "stars": 252,
+    "forks": 16,
+    "observed": "2026-12-28 05:13 IST"
+   },
+   "unverified": [
+    "behavior on large real-world dependency sets beyond the included demo"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "MaxGramser/homeassistant_espscreen",
+   "category": "Self-hosted / smart home and embedded displays",
+   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+   "one_liner": "Tessera (formerly ESP Screens) provides firmware and a Home Assistant app/editor for affordable ESP32 touch panels, from the 2.8-inch CYD to 10.1-inch Guition boards, so each room can have a wall or table screen with tiles for lights, climate, blinds, media, weather, energy, alarms, cameras and more.",
+   "created_or_released": "2026-09-12",
+   "date_type": "repo creation date (2026-09-12 08:05 UTC = 13:35 IST); newly relevant via Show HN on 2026-12-26 10:26 UTC (15:56 IST, 252 points); latest release screens-v0.4.134 published 2026-12-27 07:42 UTC (13:12 IST)",
+   "discovery_case": "older project with exceptional value",
+   "license": "AGPL-3.0",
+   "maintenance_status": "active (14 listed contributors; frequent releases, e.g. screens-v0.4.130 to v0.4.134 between 2026-12-25 and 2026-12-27; full manual on project website)",
+   "last_activity": "2026-12-28",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "README carries a funding appeal saying the maintainer lacks time to keep it growing",
+    "Supports five specific ESP32 panels today; colour LCD only, not e-ink",
+    "AGPL-3.0 license"
+   ],
+   "metrics": {
+    "stars": 2061,
+    "forks": 306,
+    "observed": "2026-12-28 05:13 IST"
+   },
+   "unverified": [
+    "long-term maintenance given the funding notice"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "JacksonDam/32Silicon",
+   "category": "Operating systems / compatibility layers and emulation",
+   "url": "https://github.com/JacksonDam/32Silicon",
+   "one_liner": "32Silicon runs 32-bit Intel Mac apps and games on Apple silicon without Rosetta or Wine by rebuilding the 32-bit side of macOS, translating the program's code to arm64 at runtime and drawing its OpenGL with Metal, and can patch Steam games so they start from Steam with a Restore option.",
+   "created_or_released": "2026-12-26",
+   "date_type": "repo creation date (2026-12-26 02:19 UTC = 07:49 IST); first release v0.1.0 published 2026-12-26 02:48 UTC (08:18 IST); latest release v0.1.6.4 published 2026-12-27 17:37 UTC (23:07 IST)",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (4 listed contributors; 11 releases from v0.1.0 to v0.1.6.4 in about two days)",
+   "last_activity": "2026-12-28",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "PowerPC and 64-bit Intel programs do not run; programs needing their own kernel extension (e.g. some copy protection) do not run",
+    "Built and tested on macOS 27 so far; requires macOS 14 or later; Intel Mac build is tested far less",
+    "Controller support is hit and miss; behavior with Valve anti-cheat online play untested",
+    "Early 0.1.x versions; compatibility list is the project's own"
+   ],
+   "metrics": {
+    "stars": 150,
+    "forks": 5,
+    "observed": "2026-12-28 05:13 IST"
+   },
+   "unverified": [
+    "performance and compatibility claims ('breakthrough performance')",
+    "license coverage of any bundled third-party components not checked in depth"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "context-dot-dev/tablextract",
+   "category": "Data extraction / document and table parsing",
+   "url": "https://github.com/context-dot-dev/tablextract",
+   "one_liner": "Tablextract turns messy HTML tables and text-based PDF tables into clean JSON records with a 39 KB model, running offline in Node.js and browsers with no API key, and ships as an npm library and CLI.",
+   "created_or_released": "2026-12-27",
+   "date_type": "repo creation date (2026-12-27 16:12 UTC = 21:42 IST); no GitHub releases published",
+   "discovery_case": "genuinely new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (1 listed contributor; CI with stated coverage floors, output spec and benchmark data in docs; no GitHub releases yet)",
+   "last_activity": "2026-12-28",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "No OCR: scanned PDFs need OCR first",
+    "Benchmarks are the project's own; README notes its PDF region selection favors it and can miss tables, and that dedicated document models can be better at raw cell structure",
+    "Clinical tables and timetables are harder for it",
+    "One day old, single contributor, no GitHub releases"
+   ],
+   "metrics": {
+    "stars": 62,
+    "forks": 5,
+    "observed": "2026-12-28 05:13 IST"
+   },
+   "unverified": [
+    "benchmark results versus LLM and document-parsing services",
+    "39 KB model size claim"
+   ]
+  }
+ ]
+}
