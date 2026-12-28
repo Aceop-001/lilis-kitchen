@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-29",
+ "source": "Lili daily Top 5",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "zhinea/tinydroid",
+   "category": "Emulation and compatibility layers",
+   "url": "https://github.com/zhinea/tinydroid",
+   "one_liner": "Wine-style compatibility layer that runs Android 11 APKs on Windows, Linux and in the browser without a VM or kernel boot.",
+   "created_or_released": "2026-12-28",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "newer/promising (1 day old, v0.11.1 released 2026-12-28)",
+   "last_activity": "2026-12-28",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Experimental; some apps don't work",
+    "README memory figures (6 MB vs 2,962 MB) are self-reported",
+    "Windows binary unsigned"
+   ],
+   "metrics": {
+    "stars": 571,
+    "forks": 75,
+    "observed": "2026-12-29 05:08 IST"
+   },
+   "unverified": [
+    "memory benchmarks",
+    "app compatibility rate"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "alesha-pro/Tundra",
+   "category": "LLM inference, local AI, and model serving",
+   "url": "https://github.com/alesha-pro/Tundra",
+   "one_liner": "GGUF LLM inference engine tuned for NVIDIA Ampere GPUs (RTX 30xx, A6000, A100) with tensor parallelism, RAM/NVMe expert offload and an OpenAI/Anthropic-compatible API.",
+   "created_or_released": "2026-12-26",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active (v0.1.0 2026-12-27, v0.2.0 2026-12-28)",
+   "last_activity": "2026-12-28",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Ampere-only (sm_80/sm_86)",
+    "Throughput claims are self-reported",
+    "Competes with llama.cpp, vLLM, ExLlama"
+   ],
+   "metrics": {
+    "stars": 305,
+    "forks": 32,
+    "observed": "2026-12-29 05:08 IST"
+   },
+   "unverified": [
+    "benchmark numbers"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "raihankhan-rk/bloodwright",
+   "category": "Browser automation and testing",
+   "url": "https://github.com/raihankhan-rk/bloodwright",
+   "one_liner": "Low-resource drop-in Playwright adapter that runs existing Playwright code on any CDP browser, with a CLI, test runner and MCP server.",
+   "created_or_released": "2026-12-26",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (v0.2.0 released 2026-12-28)",
+   "last_activity": "2026-12-28",
+   "usefulness": 7,
+   "technical_quality": 7,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Full Playwright parity not established (per README)",
+    "Optional Blood Browser uses unaudited TLS; not a sandbox"
+   ],
+   "metrics": {
+    "stars": 226,
+    "forks": 8,
+    "observed": "2026-12-29 05:08 IST"
+   },
+   "unverified": [
+    "performance claims"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "NarYuki/Droidmony",
+   "category": "Mobile OS and containers",
+   "url": "https://github.com/NarYuki/Droidmony",
+   "one_liner": "Android app that boots HUAWEI's HarmonyOS in containers on arm64 phones without root or a VM, with GPU graphics, audio and camera.",
+   "created_or_released": "2026-12-28",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "AGPL-3.0",
+   "maintenance_status": "newer/promising (v0.1.0 released 2026-12-28)",
+   "last_activity": "2026-12-28",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Work in progress; Snapdragon/Adreno only",
+    "Relies on HUAWEI's proprietary HarmonyOS images; legal status unclear"
+   ],
+   "metrics": {
+    "stars": 326,
+    "forks": 29,
+    "observed": "2026-12-29 05:08 IST"
+   },
+   "unverified": [
+    "system image sourcing/licensing"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "zhengnanli/round-gauge",
+   "category": "Embedded and hardware",
+   "url": "https://github.com/zhengnanli/round-gauge",
+   "one_liner": "ESP32-S3 round-AMOLED car gauge with 17 faces, live OBD-II data over BLE and an offline map fed by an Android companion app.",
+   "created_or_released": "2026-12-26",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (active commits)",
+   "last_activity": "2026-12-28",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Tied to one Waveshare board and a BLE OBD adapter",
+    "Some features vehicle-specific (e.g. tire pressure for Ford)"
+   ],
+   "metrics": {
+    "stars": 108,
+    "forks": 6,
+    "observed": "2026-12-29 05:08 IST"
+   },
+   "unverified": [
+    "latest_release"
+   ]
+  }
+ ]
+}
