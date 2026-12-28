@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-27T05:35:37+05:30",
+ "metadata_refreshed": "2026-12-28T05:35:53+05:30",
  "category": "🌐 Web development and application frameworks",
  "category_id": "11-web-development-and-application-frameworks",
  "repo_count": 34,
@@ -15,7 +15,7 @@
    "description": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 411,
+   "stars": 416,
    "archived": false,
    "metadata_status": "live"
   },
@@ -39,7 +39,7 @@
    "description": "Freehand sketch and visual similarity matching engine for SVG icons",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 412,
+   "stars": 413,
    "archived": false,
    "metadata_status": "live"
   },
@@ -51,7 +51,7 @@
    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 8100,
+   "stars": 8300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -75,7 +75,7 @@
    "description": "The Microsoft Rocketbox avatars (115 rigged humans, MIT) as optimised glTF for three.js, with a small loader",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 143,
+   "stars": 146,
    "archived": false,
    "metadata_status": "live"
   },
@@ -111,7 +111,7 @@
    "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
    "description_source": "github",
    "language": "Python",
-   "stars": 105700,
+   "stars": 105800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -159,7 +159,7 @@
    "description": "Real-time FFT ocean renderer for three.js (WebGL2): shore breakers, foam, caustics, underwater rendering and buoyancy at 170–300 fps",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 757,
+   "stars": 760,
    "archived": false,
    "metadata_status": "live"
   },
@@ -171,7 +171,7 @@
    "description": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
    "description_source": "github",
    "language": "C++",
-   "stars": 520,
+   "stars": 525,
    "archived": false,
    "metadata_status": "live"
   },
@@ -224,8 +224,8 @@
    "metadata_status": "live"
   },
   {
-   "name": "opencoredev/islandcn",
-   "url": "https://github.com/opencoredev/islandcn",
+   "name": "polishedsh/islandcn",
+   "url": "https://github.com/polishedsh/islandcn",
    "category": "🌐 Web development and application frameworks",
    "category_id": "11-web-development-and-application-frameworks",
    "description": "The open-source Dynamic Island for React, installed with shadcn.",
@@ -243,7 +243,7 @@
    "description": "Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view.",
    "description_source": "github",
    "language": "Python",
-   "stars": 468,
+   "stars": 471,
    "archived": false,
    "metadata_status": "live"
   },
@@ -279,7 +279,7 @@
    "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 131700,
+   "stars": 131800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -291,7 +291,7 @@
    "description": "Zero-dependency WebAssembly tree-shaker in Odin + post-AST TypeScript bundler plugins (Vite/Rollup/Rolldown/esbuild)",
    "description_source": "github",
    "language": "Odin",
-   "stars": 429,
+   "stars": 432,
    "archived": false,
    "metadata_status": "live"
   },
@@ -303,7 +303,7 @@
    "description": "web development for the rest of us",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 90400,
+   "stars": 90500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -339,7 +339,7 @@
    "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 28700,
+   "stars": 28800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -375,7 +375,7 @@
    "description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 55500,
+   "stars": 55600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -411,7 +411,7 @@
    "description": "The web framework for content-driven websites.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 64900,
+   "stars": 65000,
    "archived": false,
    "metadata_status": "live"
   }

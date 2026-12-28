@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-27T05:35:37+05:30",
+ "metadata_refreshed": "2026-12-28T05:35:53+05:30",
  "category": "🔐 Security, privacy, and reverse engineering",
  "category_id": "09-security-privacy-and-reverse-engineering",
- "repo_count": 62,
+ "repo_count": 63,
  "repositories": [
   {
    "name": "Snapintosh/Snapintosh",
@@ -63,7 +63,7 @@
    "description": "Open source firewall and network monitor for macOS.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 321,
+   "stars": 326,
    "archived": false,
    "metadata_status": "live"
   },
@@ -104,6 +104,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "devzeroo/packettriage",
+   "url": "https://github.com/devzeroo/packettriage",
+   "category": "🔐 Security, privacy, and reverse engineering",
+   "category_id": "09-security-privacy-and-reverse-engineering",
+   "description": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your browser.",
+   "description_source": "github",
+   "language": "JavaScript",
+   "stars": 619,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "Eglantine-Community/Eglantine",
    "url": "https://github.com/Eglantine-Community/Eglantine",
    "category": "🔐 Security, privacy, and reverse engineering",
@@ -135,7 +147,7 @@
    "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 950,
+   "stars": 957,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +195,7 @@
    "description": "Main repo for hosting release binaries",
    "description_source": "github",
    "language": "Meson",
-   "stars": 23300,
+   "stars": 23400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +207,7 @@
    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "description_source": "github",
    "language": "Python",
-   "stars": 12100,
+   "stars": 12600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -219,7 +231,7 @@
    "description": "Nintendo Switch userland code execution using Civilization 7 game cartridge",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 811,
+   "stars": 813,
    "archived": false,
    "metadata_status": "live"
   },
@@ -243,7 +255,7 @@
    "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
    "description_source": "github",
    "language": "C++",
-   "stars": 890,
+   "stars": 893,
    "archived": false,
    "metadata_status": "live"
   },
@@ -279,7 +291,7 @@
    "description": "AI-first external attack surface assessment with continuous discovery, evidence-based vulnerability validation, and developer-agent MCP integration.",
    "description_source": "github",
    "language": "Python",
-   "stars": 897,
+   "stars": 899,
    "archived": false,
    "metadata_status": "live"
   },
@@ -339,7 +351,7 @@
    "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
    "description_source": "github",
    "language": "Python",
-   "stars": 22100,
+   "stars": 22300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -387,7 +399,7 @@
    "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
    "description_source": "github",
    "language": "Go",
-   "stars": 260,
+   "stars": 275,
    "archived": false,
    "metadata_status": "live"
   },
@@ -411,7 +423,7 @@
    "description": "Ghidra is a software reverse engineering (SRE) framework",
    "description_source": "github",
    "language": "Java",
-   "stars": 104100,
+   "stars": 104200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -435,7 +447,7 @@
    "description": "the LLM vulnerability scanner",
    "description_source": "github",
    "language": "Python",
-   "stars": 13400,
+   "stars": 13500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -483,7 +495,7 @@
    "description": "Free and open-source web security testing suite: intercepting proxy, Repeater, Intruder, Collaborator and a built-in ZAP scanner. Linux, macOS and Windows. AGPL-3.0.",
    "description_source": "github",
    "language": "Java",
-   "stars": 3300,
+   "stars": 3400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -495,7 +507,7 @@
    "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
    "description_source": "github",
    "language": "Go",
-   "stars": 34000,
+   "stars": 34100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -519,7 +531,7 @@
    "description": "An open-source reimplementation of the phone side of Android Auto",
    "description_source": "github",
    "language": "Kotlin",
-   "stars": 986,
+   "stars": 999,
    "archived": false,
    "metadata_status": "live"
   },
@@ -543,7 +555,7 @@
    "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
    "description_source": "github",
    "language": "Swift",
-   "stars": 5800,
+   "stars": 5900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -579,7 +591,7 @@
    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 6700,
+   "stars": 6900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -591,7 +603,7 @@
    "description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
    "description_source": "github",
    "language": "C",
-   "stars": 18500,
+   "stars": 18600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -615,7 +627,7 @@
    "description": "Craft Anything: understand how any software works, and craft your own.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 56200,
+   "stars": 56400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -627,7 +639,7 @@
    "description": "The easiest, most secure way to use WireGuard and 2FA.",
    "description_source": "github",
    "language": "Go",
-   "stars": 41700,
+   "stars": 41800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -663,7 +675,7 @@
    "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
    "description_source": "github",
    "language": "C++",
-   "stars": 21600,
+   "stars": 22100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -711,7 +723,7 @@
    "description": "The Meta Quest emulator. Play the Quest games you own on PC, Steam Frame, Pimax, Pico, & more.",
    "description_source": "github",
    "language": "C++",
-   "stars": 589,
+   "stars": 594,
    "archived": false,
    "metadata_status": "live"
   },
@@ -747,7 +759,7 @@
    "description": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.",
    "description_source": "github",
    "language": "Kotlin",
-   "stars": 3500,
+   "stars": 3600,
    "archived": false,
    "metadata_status": "live"
   }

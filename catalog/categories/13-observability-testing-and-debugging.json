@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-27T05:35:37+05:30",
+ "metadata_refreshed": "2026-12-28T05:35:53+05:30",
  "category": "🔍 Observability, testing, and debugging",
  "category_id": "13-observability-testing-and-debugging",
- "repo_count": 25,
+ "repo_count": 26,
  "repositories": [
   {
    "name": "anomalyco/tear",
@@ -63,7 +63,19 @@
    "description": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 447,
+   "stars": 469,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "doneitp1/depbisect",
+   "url": "https://github.com/doneitp1/depbisect",
+   "category": "🔍 Observability, testing, and debugging",
+   "category_id": "13-observability-testing-and-debugging",
+   "description": "Find dependency-update combinations that break your tests in reproducible clean Python environments.",
+   "description_source": "github",
+   "language": "Python",
+   "stars": 252,
    "archived": false,
    "metadata_status": "live"
   },
@@ -159,7 +171,7 @@
    "description": "Open one URL in Firefox, Chromium, Epiphany and more side by side, each a real browser in its own Linux VM running in WebAssembly in your tab. A static page, no server.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 189,
+   "stars": 190,
    "archived": false,
    "metadata_status": "live"
   },

@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-27T05:35:37+05:30",
+ "metadata_refreshed": "2026-12-28T05:35:53+05:30",
  "category": "📊 Data engineering and analytics",
  "category_id": "14-data-engineering-and-analytics",
- "repo_count": 21,
+ "repo_count": 22,
  "repositories": [
   {
    "name": "airbytehq/airbyte",
@@ -63,7 +63,7 @@
    "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
    "description_source": "github",
    "language": "Python",
-   "stars": 76100,
+   "stars": 76200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -76,6 +76,18 @@
    "description_source": "github",
    "language": "Rust",
    "stars": 87,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "context-dot-dev/tablextract",
+   "url": "https://github.com/context-dot-dev/tablextract",
+   "category": "📊 Data engineering and analytics",
+   "category_id": "14-data-engineering-and-analytics",
+   "description": "Turn messy HTML and text-based PDF tables into clean JSON with a 39 KB model. Runs offline in Node.js and browsers. No API key required.",
+   "description_source": "github",
+   "language": "TypeScript",
+   "stars": 64,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +207,7 @@
    "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
    "description_source": "github",
    "language": "Clojure",
-   "stars": 51100,
+   "stars": 51200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -243,7 +255,7 @@
    "description": "Opensource Revenue-first analytics for indie hackers & solo founders",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 852,
+   "stars": 851,
    "archived": false,
    "metadata_status": "live"
   },
@@ -255,7 +267,7 @@
    "description": "99KB ML model for extracting fields from HTML",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 958,
+   "stars": 974,
    "archived": false,
    "metadata_status": "live"
   }
