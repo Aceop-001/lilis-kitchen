@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-28T05:35:53+05:30",
+ "metadata_refreshed": "2026-12-29T05:39:50+05:30",
  "category": "🐚 Useful command-line tools and small utilities",
  "category_id": "16-useful-command-line-tools-and-small-utilities",
- "repo_count": 66,
+ "repo_count": 67,
  "repositories": [
   {
    "name": "ajeetdsouza/zoxide",
@@ -27,7 +27,7 @@
    "description": "Local voice dictation for mac, windows and linux",
    "description_source": "github",
    "language": "Rust",
-   "stars": 12200,
+   "stars": 12300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -39,7 +39,7 @@
    "description": "Notifications for Wayland that look like they belong on a computer from this decade. Drawn with Rune.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 275,
+   "stars": 279,
    "archived": false,
    "metadata_status": "live"
   },
@@ -63,7 +63,7 @@
    "description": "Install Linux next to Windows without a USB stick",
    "description_source": "github",
    "language": "PowerShell",
-   "stars": 2600,
+   "stars": 2700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -123,7 +123,7 @@
    "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
    "description_source": "github",
    "language": "Rust",
-   "stars": 71300,
+   "stars": 71400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -171,7 +171,7 @@
    "description": "A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches.",
    "description_source": "github",
    "language": "Shell",
-   "stars": 425,
+   "stars": 438,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +183,7 @@
    "description": "A fast, native Microsoft Teams chat client.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 4000,
+   "stars": 4100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +195,7 @@
    "description": "A cross-platform digital audio workstation with a real-time C++ engine and a GPU-drawn Rust interface.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 353,
+   "stars": 355,
    "archived": false,
    "metadata_status": "live"
   },
@@ -207,7 +207,7 @@
    "description": "A lightweight Calibre alternative",
    "description_source": "github",
    "language": "Go",
-   "stars": 481,
+   "stars": 483,
    "archived": false,
    "metadata_status": "live"
   },
@@ -231,7 +231,7 @@
    "description": "Turns a ~$5 ESP32-S3 into a DECT base station with no DECT chip by driving its Wi-Fi radio as a software-defined radio retuned to the DECT band, so an ordinary GAP cordless handset can register and make calls that a PC bridge routes to an echo test, internet radio, Home Assistant Assist or SIP.",
    "description_source": "vault_note",
    "language": "C",
-   "stars": 242,
+   "stars": 246,
    "archived": false,
    "metadata_status": "live"
   },
@@ -255,7 +255,7 @@
    "description": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device.",
    "description_source": "github",
    "language": "Objective-C++",
-   "stars": 690,
+   "stars": 692,
    "archived": false,
    "metadata_status": "live"
   },
@@ -267,7 +267,7 @@
    "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
    "description_source": "github",
    "language": "C",
-   "stars": 70800,
+   "stars": 71000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -279,7 +279,7 @@
    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
    "description_source": "github",
    "language": "Rust",
-   "stars": 8700,
+   "stars": 10600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -291,7 +291,7 @@
    "description": "Open source battle.net client for Linux. Not affiliated with Blizzard Ent.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 282,
+   "stars": 306,
    "archived": false,
    "metadata_status": "live"
   },
@@ -303,7 +303,7 @@
    "description": "Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem",
    "description_source": "github",
    "language": "Rust",
-   "stars": 553,
+   "stars": 574,
    "archived": false,
    "metadata_status": "live"
   },
@@ -315,7 +315,7 @@
    "description": "Smaller images, same picture. Compress PNGs to PNG or WebP with automatic quality. PNG output is 8–12% smaller than TinyPNG at equal quality on the median image. Command line and browser.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 624,
+   "stars": 625,
    "archived": false,
    "metadata_status": "live"
   },
@@ -327,7 +327,7 @@
    "description": "An ExpressLRS receiver with no radio chip",
    "description_source": "github",
    "language": "C",
-   "stars": 148,
+   "stars": 170,
    "archived": false,
    "metadata_status": "live"
   },
@@ -351,7 +351,7 @@
    "description": "A tool to generate normal maps from any sprite and animated sprite sheet.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 920,
+   "stars": 923,
    "archived": false,
    "metadata_status": "live"
   },
@@ -387,7 +387,7 @@
    "description": "Real-time, low-latency screen sharing over a direct Thunderbolt connection. Swipe between Macs in Mission Control with one display, keyboard, and mouse.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 141,
+   "stars": 143,
    "archived": false,
    "metadata_status": "live"
   },
@@ -411,7 +411,7 @@
    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
    "description_source": "github",
    "language": "C",
-   "stars": 12100,
+   "stars": 12200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -423,7 +423,7 @@
    "description": "Papero’s browser-based scan restoration engine. Straighten pages, correct perspective, soften shadows and match margins in TypeScript.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 160,
+   "stars": 162,
    "archived": false,
    "metadata_status": "live"
   },
@@ -483,7 +483,7 @@
    "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
    "description_source": "github",
    "language": "C++",
-   "stars": 8800,
+   "stars": 8900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -507,7 +507,7 @@
    "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 17900,
+   "stars": 19200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -543,7 +543,7 @@
    "description": "Engines you can drive from your terminal. Every sound is simulated live in C++",
    "description_source": "github",
    "language": "C++",
-   "stars": 498,
+   "stars": 531,
    "archived": false,
    "metadata_status": "live"
   },
@@ -567,7 +567,7 @@
    "description": "OBS Studio - Free and open source software for live streaming and screen recording",
    "description_source": "github",
    "language": "C",
-   "stars": 81800,
+   "stars": 81900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -579,7 +579,7 @@
    "description": "read the color of anything you hold to your macbook's screen, with the camera off",
    "description_source": "github",
    "language": "Swift",
-   "stars": 606,
+   "stars": 610,
    "archived": false,
    "metadata_status": "live"
   },
@@ -615,7 +615,7 @@
    "description": "A cat(1) clone with wings.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 61900,
+   "stars": 62000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -627,7 +627,7 @@
    "description": "A simple, fast and user-friendly alternative to 'find'",
    "description_source": "github",
    "language": "Rust",
-   "stars": 45600,
+   "stars": 45700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -663,7 +663,7 @@
    "description": "☄🌌️ The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
    "description_source": "github",
    "language": "Rust",
-   "stars": 61400,
+   "stars": 61500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -723,7 +723,7 @@
    "description": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 4900,
+   "stars": 5000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -735,7 +735,7 @@
    "description": "IFTTT for creative files: deterministic conversion & pipelines across 90 formats (Rust CLI, WASM, Tauri v2)",
    "description_source": "github",
    "language": "Rust",
-   "stars": 96,
+   "stars": 98,
    "archived": false,
    "metadata_status": "live"
   },
@@ -759,7 +759,7 @@
    "description": "A feature-rich command-line audio/video downloader",
    "description_source": "github",
    "language": "Python",
-   "stars": 218900,
+   "stars": 219200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -776,6 +776,18 @@
    "metadata_status": "live"
   },
   {
+   "name": "zhengnanli/round-gauge",
+   "url": "https://github.com/zhengnanli/round-gauge",
+   "category": "🐚 Useful command-line tools and small utilities",
+   "category_id": "16-useful-command-line-tools-and-small-utilities",
+   "description": "Round car gauge for an ESP32-S3 AMOLED display: sixteen faces, OBD data over Bluetooth LE, and an offline OpenStreetMap map",
+   "description_source": "github",
+   "language": "C",
+   "stars": 108,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
    "name": "zhouxiaoka/autoclip",
    "url": "https://github.com/zhouxiaoka/autoclip",
    "category": "🐚 Useful command-line tools and small utilities",
@@ -783,7 +795,7 @@
    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
    "description_source": "github",
    "language": "Python",
-   "stars": 25400,
+   "stars": 25500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -795,7 +807,7 @@
    "description": "Feels great. Weighs nothing. The lightweight browser for Mac.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 472,
+   "stars": 477,
    "archived": false,
    "metadata_status": "live"
   }

@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-28T05:35:53+05:30",
+ "metadata_refreshed": "2026-12-29T05:39:50+05:30",
  "category": "🧰 Programming languages, compilers, and developer tooling",
  "category_id": "10-programming-languages-compilers-and-developer-tooling",
- "repo_count": 57,
+ "repo_count": 58,
  "repositories": [
   {
    "name": "afk-surf/xnulinux",
@@ -27,7 +27,7 @@
    "description": "A stupidly fast language for building anything.",
    "description_source": "github",
    "language": "C",
-   "stars": 16300,
+   "stars": 20000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -39,7 +39,7 @@
    "description": "Rust-like, dependently-typed systems programming language from Anthropic featuring the AnTT proof assistant, a formal x86/Linux model, and a verified self-hosted O3 compiler backend for end-to-end correctness down to machine bytes.",
    "description_source": "vault_note",
    "language": "Rust",
-   "stars": 33800,
+   "stars": 34100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -51,7 +51,7 @@
    "description": "An extremely fast Python dead code finder, written in Rust.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 209,
+   "stars": 210,
    "archived": false,
    "metadata_status": "live"
   },
@@ -159,7 +159,7 @@
    "description": "One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding",
    "description_source": "github",
    "language": "Go",
-   "stars": 939,
+   "stars": 941,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +195,7 @@
    "description": "Find dead code, unused dependencies and assets across 25 languages. Review the diff, run your tests on a copy and undo changes from the CLI or your AI coding agent. Includes an MCP server.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 662,
+   "stars": 666,
    "archived": false,
    "metadata_status": "live"
   },
@@ -207,7 +207,7 @@
    "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 18600,
+   "stars": 18700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -219,7 +219,7 @@
    "description": "Compile Linux into eBPF and make it a dynamically composable operating system",
    "description_source": "github",
    "language": "Python",
-   "stars": 428,
+   "stars": 433,
    "archived": false,
    "metadata_status": "live"
   },
@@ -228,10 +228,10 @@
    "url": "https://github.com/everettjf/pocketnt",
    "category": "🧰 Programming languages, compilers, and developer tooling",
    "category_id": "10-programming-languages-compilers-and-developer-tooling",
-   "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+   "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
    "description_source": "github",
    "language": "C++",
-   "stars": 1300,
+   "stars": 1700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -243,7 +243,7 @@
    "description": "Truss is a programming language designed for agent-written software",
    "description_source": "github",
    "language": "Rust",
-   "stars": 957,
+   "stars": 958,
    "archived": false,
    "metadata_status": "live"
   },
@@ -255,7 +255,7 @@
    "description": "A faster drop-in replacement for the Firebase Local Emulator Suite: keep your firebase.json, SDKs and ports, and get 40× faster writes, 10× less memory, no Java, and data that survives restarts.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 131,
+   "stars": 132,
    "archived": false,
    "metadata_status": "live"
   },
@@ -276,7 +276,7 @@
    "url": "https://github.com/infinityfactory/nfps",
    "category": "🧰 Programming languages, compilers, and developer tooling",
    "category_id": "10-programming-languages-compilers-and-developer-tooling",
-   "description": "A first-person shooter engine for the NES, in 6502 assembly for the MMC5: walls in perspective made of 13,700 tiles, sprites, music, 30 to 60 frames per second. With Steel Fortress, a complete ten-level game.",
+   "description": "A first-person shooter engine for the NES, in 6502 assembly for the MMC5: walls in perspective made of 13,700 tiles, sprites, music, 30 to 60 frames per second. With Steel Fortress, a proof-of-concept game in alpha.",
    "description_source": "github",
    "language": "Python",
    "stars": 37,
@@ -291,7 +291,7 @@
    "description": "Fast, robust, accurate diffing",
    "description_source": "github",
    "language": "Rust",
-   "stars": 1600,
+   "stars": 1700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -300,10 +300,10 @@
    "url": "https://github.com/jacksondam/32silicon",
    "category": "🧰 Programming languages, compilers, and developer tooling",
    "category_id": "10-programming-languages-compilers-and-developer-tooling",
-   "description": "Run 32-bit Intel Mac apps and games on Apple silicon, without Rosetta. Breakthrough performance and rapidly improving compatibility.",
+   "description": "Run 32-bit Intel Mac apps and games on Apple silicon, without Rosetta. Custom OpenGL-to-Metal layer. Breakthrough performance and rapidly improving compatibility.",
    "description_source": "github",
    "language": "C",
-   "stars": 151,
+   "stars": 169,
    "archived": false,
    "metadata_status": "live"
   },
@@ -324,10 +324,10 @@
    "url": "https://github.com/libracoder/kiri",
    "category": "🧰 Programming languages, compilers, and developer tooling",
    "category_id": "10-programming-languages-compilers-and-developer-tooling",
-   "description": "Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.",
+   "description": "A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 19400,
+   "stars": 19600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -375,7 +375,7 @@
    "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
    "description_source": "github",
    "language": "Go",
-   "stars": 112200,
+   "stars": 112300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -435,7 +435,7 @@
    "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 7800,
+   "stars": 7900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -447,7 +447,7 @@
    "description": "The reference implementation of Portable Markdown (PMD) in Rust",
    "description_source": "github",
    "language": "Rust",
-   "stars": 507,
+   "stars": 508,
    "archived": false,
    "metadata_status": "live"
   },
@@ -495,7 +495,7 @@
    "description": "an ultra low-latency, Fibonacci Forest memory allocator",
    "description_source": "github",
    "language": "C++",
-   "stars": 202,
+   "stars": 206,
    "archived": false,
    "metadata_status": "live"
   },
@@ -507,7 +507,7 @@
    "description": "Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 985,
+   "stars": 986,
    "archived": false,
    "metadata_status": "live"
   },
@@ -519,7 +519,7 @@
    "description": "Empowering everyone to build reliable and efficient software.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 122300,
+   "stars": 122400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -531,7 +531,7 @@
    "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 1800,
+   "stars": 1900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -543,7 +543,7 @@
    "description": "FTLC is a C and C++ compiler",
    "description_source": "github",
    "language": "C++",
-   "stars": 1600,
+   "stars": 1900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -555,7 +555,7 @@
    "description": "A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 751,
+   "stars": 752,
    "archived": false,
    "metadata_status": "live"
   },
@@ -567,7 +567,7 @@
    "description": "An exact B-rep geometry kernel in Rust",
    "description_source": "github",
    "language": "Rust",
-   "stars": 124,
+   "stars": 125,
    "archived": false,
    "metadata_status": "live"
   },
@@ -591,7 +591,7 @@
    "description": "A Ruby implementation in Zig",
    "description_source": "github",
    "language": "Zig",
-   "stars": 414,
+   "stars": 415,
    "archived": false,
    "metadata_status": "live"
   },
@@ -627,7 +627,7 @@
    "description": "A TypeScript subset compiled ahead-of-time to native executables via C",
    "description_source": "github",
    "language": "C",
-   "stars": 159,
+   "stars": 162,
    "archived": false,
    "metadata_status": "live"
   },
@@ -639,7 +639,7 @@
    "description": "Fast terminal apps in TypeScript, compiled to native",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 995,
+   "stars": 998,
    "archived": false,
    "metadata_status": "live"
   },
@@ -676,6 +676,18 @@
    "description_source": "github",
    "language": "C#",
    "stars": 2600,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "zhinea/tinydroid",
+   "url": "https://github.com/zhinea/tinydroid",
+   "category": "🧰 Programming languages, compilers, and developer tooling",
+   "category_id": "10-programming-languages-compilers-and-developer-tooling",
+   "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+   "description_source": "github",
+   "language": "C",
+   "stars": 597,
    "archived": false,
    "metadata_status": "live"
   },
