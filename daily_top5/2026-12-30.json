@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-30",
+ "source": "Lili daily Top 5 (checked: GitHub search API, GitHub repo/commit/release/readme API, HN Show HN via Algolia; not checked this run: GitHub trending page, Reddit, X/Threads)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "kantiai/kanti-tts",
+   "category": "Speech / TTS (edge AI)",
+   "url": "https://github.com/kantiai/kanti-tts",
+   "one_liner": "English neural text-to-speech in 254 KB including the engine, written in plain C99 with no memory allocation and 24 kHz output.",
+   "created_or_released": "2026-12-27",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (15 commits, pushed 2026-12-30 IST)",
+   "last_activity": "2026-12-30",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "English only; voice quality below large TTS models",
+    "Very new, small team",
+    "Alternatives: Piper, Kokoro, espeak-ng"
+   ],
+   "metrics": {
+    "stars": 175,
+    "forks": 13,
+    "observed": "2026-12-30 05:08 IST"
+   },
+   "unverified": [
+    "size/quality trade-off claims"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "facebookresearch/stem-fission",
+   "category": "Audio / music source separation",
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "one_liner": "Meta research model that splits a song into vocals, bass, drums and other stems, with an arXiv paper and Hugging Face weights.",
+   "created_or_released": "2026-12-23",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "active (pushed 2026-12-29)",
+   "last_activity": "2026-12-29",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Research release; only 3 commits",
+    "Weights license may differ from code license",
+    "Alternatives: Demucs, Spleeter, BS-RoFormer"
+   ],
+   "metrics": {
+    "stars": 514,
+    "forks": 39,
+    "observed": "2026-12-30 05:08 IST"
+   },
+   "unverified": [
+    "state-of-the-art separation claims",
+    "weights license"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "WindySha/WinDroid",
+   "category": "Emulation / compatibility",
+   "url": "https://github.com/WindySha/WinDroid",
+   "one_liner": "Runs unmodified Windows 10 Mobile (ARM64) natively on Android inside an ordinary app, no root and no VM.",
+   "created_or_released": "2026-12-28",
+   "date_type": "repo creation date",
+   "discovery_case": "new repository",
+   "license": "GPL-3.0",
+   "maintenance_status": "active (23 commits, pushed 2026-12-30 IST)",
+   "last_activity": "2026-12-30",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Niche use (dead OS); needs your own Windows 10 Mobile image",
+    "Known-issues list; compatibility unproven",
+    "Alternatives: QEMU-based emulators, Limbo"
+   ],
+   "metrics": {
+    "stars": 514,
+    "forks": 22,
+    "observed": "2026-12-30 05:08 IST"
+   },
+   "unverified": [
+    "device/app compatibility"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "every-app/openhawk",
+   "category": "Product analytics (self-hosted)",
+   "url": "https://github.com/every-app/openhawk",
+   "one_liner": "Self-hostable PostHog alternative with events, SQL dashboards, error tracking and session replays, switchable from PostHog by changing two lines.",
+   "created_or_released": "2026-12-28",
+   "date_type": "repo creation date (v0.1.0 released same day)",
+   "discovery_case": "new repository",
+   "license": "MIT",
+   "maintenance_status": "newer/promising (single commit, v0.1.0)",
+   "last_activity": "2026-12-28",
+   "usefulness": 8,
+   "technical_quality": 6,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "One commit only; maintenance cadence unknown",
+    "'10x cheaper/easier' is marketing claim",
+    "Alternatives: PostHog, Plausible, Umami"
+   ],
+   "metrics": {
+    "stars": 477,
+    "forks": 23,
+    "observed": "2026-12-30 05:08 IST"
+   },
+   "unverified": [
+    "10x cost/ease claims",
+    "PostHog SDK compatibility"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "w1lliam1338/devmp",
+   "category": "Reverse engineering",
+   "url": "https://github.com/w1lliam1338/devmp",
+   "one_liner": "VMProtect devirtualizer that turns virtualized x64 functions back into native code and writes a working exe; tested on VMProtect 3.8.1.",
+   "created_or_released": "2026-12-29",
+   "date_type": "repo creation date (v0.2.0 released 2026-12-29)",
+   "discovery_case": "new repository",
+   "license": "GPL-2.0",
+   "maintenance_status": "active (v0.2.0, 4 commits)",
+   "last_activity": "2026-12-29",
+   "usefulness": 6,
+   "technical_quality": 7,
+   "originality": "Original project",
+   "limitations": [
+    "Windows x64 and VMProtect 3.8.1 only",
+    "Very new, single maintainer",
+    "Alternatives: NoVmp, VMPAttack"
+   ],
+   "metrics": {
+    "stars": 144,
+    "forks": 28,
+    "observed": "2026-12-30 05:08 IST"
+   },
+   "unverified": [
+    "devirtualization success rate"
+   ]
+  }
+ ]
+}
