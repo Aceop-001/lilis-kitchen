@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-31",
+ "source": "Lili daily Top 5 (checked: GitHub search API, GitHub daily and weekly trending pages, GitHub repo/commit/release/license/readme API, HN Show HN and stories via Algolia, Reddit r/opensource, r/selfhosted, r/LocalLLaMA and r/programming via partial web pages; failed: Reddit JSON endpoints and public mirrors)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "context-dot-dev/blood-browser",
+   "category": "Browser automation / headless browsers",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "one_liner": "Headless browser written from scratch in Blood, packaged as a single file that runs page JavaScript, extracts HTML and Markdown, takes screenshots, and supports Playwright, Puppeteer, Selenium and MCP.",
+   "created_or_released": "2026-12-26",
+   "date_type": "repo creation date (IST)",
+   "discovery_case": "new_repository",
+   "license": "MIT",
+   "maintenance_status": "active (598 commits, pushed 2026-12-30 IST)",
+   "last_activity": "2026-12-30",
+   "usefulness": 9,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "Early software without a security audit; maintainers warn against opening untrusted pages on machines with secrets",
+    "No audio or video playback; very heavy web apps can be slow",
+    "Alternatives: headless Chromium, Playwright, Lightpanda"
+   ],
+   "metrics": {
+    "stars": 5513,
+    "forks": 433,
+    "observed": "2026-12-31 05:08 IST"
+   },
+   "unverified": [
+    "binary size and performance claims",
+    "full compatibility with browser automation protocols"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "anomalyco/bloodshot",
+   "category": "Motion graphics / code-first film studio",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "one_liner": "Code-first film studio in Blood that combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing and sound mixing, rendering each frame deterministically.",
+   "created_or_released": "2026-12-26",
+   "date_type": "repo creation date (IST)",
+   "discovery_case": "new_repository",
+   "license": "MIT",
+   "maintenance_status": "active (710 commits, pushed 2026-12-31 IST)",
+   "last_activity": "2026-12-31",
+   "usefulness": 9,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "Early 0.1 release with no backward compatibility promised before 1.0; targets Blood 0.0.23",
+    "Stable prebuilt releases are for Apple Silicon macOS and Linux x86_64; Windows is experimental",
+    "Alternatives: Remotion, Blender, Manim"
+   ],
+   "metrics": {
+    "stars": 7704,
+    "forks": 466,
+    "observed": "2026-12-31 05:08 IST"
+   },
+   "unverified": [
+    "compiled binary size",
+    "deterministic rendering across machines"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "anomalyco/bleed",
+   "category": "Design / local-first creative tools",
+   "url": "https://github.com/anomalyco/bleed",
+   "one_liner": "Local-first browser design tool that puts layout, photo editing, live shaders and code on one canvas that people and coding agents can edit together.",
+   "created_or_released": "2026-12-29",
+   "date_type": "repo creation date (IST)",
+   "discovery_case": "new_repository",
+   "license": "MIT",
+   "maintenance_status": "active (87 commits, pushed 2026-12-31 IST)",
+   "last_activity": "2026-12-31",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Desktop builds are alpha",
+    "External pull requests are disabled; written mostly in the new Blood language",
+    "Alternatives: Penpot, Figma, Photopea"
+   ],
+   "metrics": {
+    "stars": 417,
+    "forks": 31,
+    "observed": "2026-12-31 05:08 IST"
+   },
+   "unverified": [
+    "fidelity of Figma and PSD import",
+    "performance on large designs"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "Zefan-Cai/LastKV",
+   "category": "Machine learning / LLM and video inference",
+   "url": "https://github.com/Zefan-Cai/LastKV",
+   "one_liner": "PyTorch and Triton library for training and running generative models that share a single-layer key-value cache across language, video generation and 3D novel-view synthesis.",
+   "created_or_released": "2026-12-30",
+   "date_type": "repo creation date (IST)",
+   "discovery_case": "new_repository",
+   "license": "MIT",
+   "maintenance_status": "active (2 commits, pushed 2026-12-30 IST)",
+   "last_activity": "2026-12-30",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Research release with only 2 commits on the default branch",
+    "Several highlighted workloads and kernels target NVIDIA Hopper data-center GPUs",
+    "Alternatives: standard KV caches in vLLM, cross-layer KV sharing, MLA"
+   ],
+   "metrics": {
+    "stars": 179,
+    "forks": 25,
+    "observed": "2026-12-31 05:08 IST"
+   },
+   "unverified": [
+    "KV cache compression ratios",
+    "output quality after compression",
+    "checkpoint licenses"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "ai-forever/Kandinsky3D",
+   "category": "3D generation / image-to-3D",
+   "url": "https://github.com/ai-forever/Kandinsky3D",
+   "one_liner": "Generates a triangle mesh from a single image, adds physically based textures, and exports the result as a GLB, with a ComfyUI integration.",
+   "created_or_released": "2026-12-30",
+   "date_type": "repo creation date (IST)",
+   "discovery_case": "new_repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (5 commits, pushed 2026-12-30 IST)",
+   "last_activity": "2026-12-30",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "High GPU memory needs; the README says a 16 GB GPU is not guaranteed to fit every input",
+    "Model weights and third-party components have separate licenses; texture pipeline uses Blender",
+    "Alternatives: TRELLIS, Hunyuan3D, TripoSR"
+   ],
+   "metrics": {
+    "stars": 174,
+    "forks": 10,
+    "observed": "2026-12-31 05:08 IST"
+   },
+   "unverified": [
+    "benchmark results on the authors' internal dataset",
+    "individual model weight licenses"
+   ]
+  }
+ ]
+}
