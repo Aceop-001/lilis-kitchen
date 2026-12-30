@@ -2,8 +2,8 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-29T05:39:50+05:30",
- "repo_count": 601,
+ "metadata_refreshed": "2026-12-30T05:41:30+05:30",
+ "repo_count": 606,
  "category_count": 17,
  "categories": [
   {
@@ -24,7 +24,7 @@
    "id": "03-llm-inference-local-ai-and-model-serving",
    "title": "🧠 LLM inference, local AI, and model serving",
    "description": "Tools for running, serving, and optimizing AI models locally or on your own infrastructure.",
-   "count": 50,
+   "count": 52,
    "file": "catalog/categories/03-llm-inference-local-ai-and-model-serving.json"
   },
   {
@@ -66,14 +66,14 @@
    "id": "09-security-privacy-and-reverse-engineering",
    "title": "🔐 Security, privacy, and reverse engineering",
    "description": "Security, privacy, and reverse-engineering tools.",
-   "count": 64,
+   "count": 65,
    "file": "catalog/categories/09-security-privacy-and-reverse-engineering.json"
   },
   {
    "id": "10-programming-languages-compilers-and-developer-tooling",
    "title": "🧰 Programming languages, compilers, and developer tooling",
    "description": "Programming languages, compilers, and developer tooling.",
-   "count": 58,
+   "count": 59,
    "file": "catalog/categories/10-programming-languages-compilers-and-developer-tooling.json"
   },
   {
@@ -101,7 +101,7 @@
    "id": "14-data-engineering-and-analytics",
    "title": "📊 Data engineering and analytics",
    "description": "Data engineering, pipelines, and analytics.",
-   "count": 22,
+   "count": 23,
    "file": "catalog/categories/14-data-engineering-and-analytics.json"
   },
   {

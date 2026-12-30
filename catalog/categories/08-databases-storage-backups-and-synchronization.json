@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-29T05:39:50+05:30",
+ "metadata_refreshed": "2026-12-30T05:41:30+05:30",
  "category": "💾 Databases, storage, backups, and synchronization",
  "category_id": "08-databases-storage-backups-and-synchronization",
  "repo_count": 24,
@@ -63,7 +63,7 @@
    "description": "Cross-platform userspace block device framework (Linux ublk / macOS DiskImages / Windows Virtual Disk API / BSD vnode disks + NBD + iSCSI)",
    "description_source": "github",
    "language": "Rust",
-   "stars": 87,
+   "stars": 88,
    "archived": false,
    "metadata_status": "live"
   },
@@ -135,7 +135,7 @@
    "description": "Open Source realtime backend in 1 file",
    "description_source": "github",
    "language": "Go",
-   "stars": 61600,
+   "stars": 61700,
    "archived": true,
    "metadata_status": "live"
   },
@@ -183,7 +183,7 @@
    "description": "Fast, secure, efficient backup program",
    "description_source": "github",
    "language": "Go",
-   "stars": 38300,
+   "stars": 38400,
    "archived": false,
    "metadata_status": "live"
   },
