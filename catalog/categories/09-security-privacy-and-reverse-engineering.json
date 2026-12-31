@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-30T05:41:30+05:30",
+ "metadata_refreshed": "2026-12-31T05:37:03+05:30",
  "category": "🔐 Security, privacy, and reverse engineering",
  "category_id": "09-security-privacy-and-reverse-engineering",
  "repo_count": 65,
@@ -27,7 +27,7 @@
    "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
    "description_source": "github",
    "language": "Go",
-   "stars": 2800,
+   "stars": 2900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -63,7 +63,7 @@
    "description": "Open source firewall and network monitor for macOS.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 350,
+   "stars": 360,
    "archived": false,
    "metadata_status": "live"
   },
@@ -87,7 +87,7 @@
    "description": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 608,
+   "stars": 611,
    "archived": false,
    "metadata_status": "live"
   },
@@ -99,7 +99,7 @@
    "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
    "description_source": "github",
    "language": "Rust",
-   "stars": 73500,
+   "stars": 73600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -135,7 +135,7 @@
    "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
    "description_source": "github",
    "language": "Python",
-   "stars": 825,
+   "stars": 829,
    "archived": false,
    "metadata_status": "live"
   },
@@ -146,8 +146,8 @@
    "category_id": "09-security-privacy-and-reverse-engineering",
    "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
    "description_source": "github",
-   "language": "JavaScript",
-   "stars": 971,
+   "language": "TypeScript",
+   "stars": 977,
    "archived": false,
    "metadata_status": "live"
   },
@@ -207,7 +207,7 @@
    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "description_source": "github",
    "language": "Python",
-   "stars": 14400,
+   "stars": 14600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -243,7 +243,7 @@
    "description": "Find secrets with Gitleaks 🔑",
    "description_source": "github",
    "language": "Go",
-   "stars": 32200,
+   "stars": 32300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -255,7 +255,7 @@
    "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
    "description_source": "github",
    "language": "C++",
-   "stars": 901,
+   "stars": 904,
    "archived": false,
    "metadata_status": "live"
   },
@@ -291,7 +291,7 @@
    "description": "AI-first external attack surface assessment with continuous discovery, evidence-based vulnerability validation, and developer-agent MCP integration.",
    "description_source": "github",
    "language": "Python",
-   "stars": 944,
+   "stars": 966,
    "archived": false,
    "metadata_status": "live"
   },
@@ -339,7 +339,7 @@
    "description": "An open source, self-hosted implementation of the Tailscale control server",
    "description_source": "github",
    "language": "Go",
-   "stars": 47500,
+   "stars": 47600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -351,7 +351,7 @@
    "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
    "description_source": "github",
    "language": "Python",
-   "stars": 22800,
+   "stars": 23100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -375,7 +375,7 @@
    "description": "KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.",
    "description_source": "github",
    "language": "C++",
-   "stars": 30900,
+   "stars": 31000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -387,7 +387,7 @@
    "description": "See and operate an unmodified iPhone from a Linux PC: AirPlay mirror in, Bluetooth HID mouse/keyboard out, plus a CLI and skill for agents.",
    "description_source": "github",
    "language": "Python",
-   "stars": 760,
+   "stars": 762,
    "archived": false,
    "metadata_status": "live"
   },
@@ -399,7 +399,7 @@
    "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
    "description_source": "github",
    "language": "Go",
-   "stars": 282,
+   "stars": 284,
    "archived": false,
    "metadata_status": "live"
   },
@@ -423,7 +423,7 @@
    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
    "description_source": "github",
    "language": "Kotlin",
-   "stars": 1500,
+   "stars": 2700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -435,7 +435,7 @@
    "description": "Ghidra is a software reverse engineering (SRE) framework",
    "description_source": "github",
    "language": "Java",
-   "stars": 104300,
+   "stars": 104400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -459,7 +459,7 @@
    "description": "the LLM vulnerability scanner",
    "description_source": "github",
    "language": "Python",
-   "stars": 13700,
+   "stars": 13800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -519,7 +519,7 @@
    "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
    "description_source": "github",
    "language": "Go",
-   "stars": 34100,
+   "stars": 34200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -603,7 +603,7 @@
    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 7200,
+   "stars": 7400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -639,7 +639,7 @@
    "description": "Craft Anything: understand how any software works, and craft your own.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 57200,
+   "stars": 57600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -651,7 +651,7 @@
    "description": "The easiest, most secure way to use WireGuard and 2FA.",
    "description_source": "github",
    "language": "Go",
-   "stars": 42000,
+   "stars": 42100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -687,7 +687,7 @@
    "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
    "description_source": "github",
    "language": "C++",
-   "stars": 23300,
+   "stars": 24100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -711,7 +711,7 @@
    "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
    "description_source": "github",
    "language": "C",
-   "stars": 9500,
+   "stars": 9600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -735,7 +735,7 @@
    "description": "The Meta Quest emulator. Play the Quest games you own on PC, Steam Frame, Pimax, Pico, & more.",
    "description_source": "github",
    "language": "C++",
-   "stars": 603,
+   "stars": 605,
    "archived": false,
    "metadata_status": "live"
   },
@@ -747,7 +747,7 @@
    "description": "VMProtect devirtualizer: turns virtualized functions of x64 programs back into native code and writes a working exe. Tested on VMProtect 3.8.1.",
    "description_source": "github",
    "language": "C++",
-   "stars": 145,
+   "stars": 202,
    "archived": false,
    "metadata_status": "live"
   },
@@ -759,7 +759,7 @@
    "description": "Read-only mirror of Wireshark's Git repository at https://gitlab.com/wireshark/wireshark. You're welcome to submit pull requests there.",
    "description_source": "github",
    "language": "C",
-   "stars": 10700,
+   "stars": 10800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -771,7 +771,7 @@
    "description": "An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.",
    "description_source": "github",
    "language": "C++",
-   "stars": 50700,
+   "stars": 50800,
    "archived": false,
    "metadata_status": "live"
   },

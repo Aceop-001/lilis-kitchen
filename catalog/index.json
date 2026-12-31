@@ -2,8 +2,8 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-30T05:41:30+05:30",
- "repo_count": 606,
+ "metadata_refreshed": "2026-12-31T05:37:03+05:30",
+ "repo_count": 611,
  "category_count": 17,
  "categories": [
   {
@@ -24,7 +24,7 @@
    "id": "03-llm-inference-local-ai-and-model-serving",
    "title": "🧠 LLM inference, local AI, and model serving",
    "description": "Tools for running, serving, and optimizing AI models locally or on your own infrastructure.",
-   "count": 52,
+   "count": 54,
    "file": "catalog/categories/03-llm-inference-local-ai-and-model-serving.json"
   },
   {
@@ -45,7 +45,7 @@
    "id": "06-automation-workflows-and-scripting",
    "title": "⚡ Automation, workflows, and scripting",
    "description": "Workflow automation, task runners, and scripting tools.",
-   "count": 14,
+   "count": 15,
    "file": "catalog/categories/06-automation-workflows-and-scripting.json"
   },
   {
@@ -115,7 +115,7 @@
    "id": "16-useful-command-line-tools-and-small-utilities",
    "title": "🐚 Useful command-line tools and small utilities",
    "description": "Handy command-line tools and small utilities.",
-   "count": 67,
+   "count": 69,
    "file": "catalog/categories/16-useful-command-line-tools-and-small-utilities.json"
   },
   {
