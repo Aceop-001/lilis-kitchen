@@ -1,0 +1,152 @@
+{
+ "date": "2027-01-01",
+ "source": "Lili daily Top 5 (checked: GitHub search API, GitHub daily and weekly trending pages, GitHub self-hosted topic search, GitHub repo/commit/release/license/readme API, HN Show HN and stories via Algolia, web search for Reddit, X and project sites; failed: Reddit JSON endpoints and RSS, Reddit public mirror; no usable posts: Threads public search page)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "sunmodza/picgrep",
+   "category": "Developer tools / local image search",
+   "url": "https://github.com/sunmodza/picgrep",
+   "one_liner": "Local Rust command-line tool that searches images by detected objects, object counts, spatial layout, OCR text and CLIP similarity, for terminals, CI and coding agents.",
+   "created_or_released": "2026-12-30",
+   "date_type": "repo creation date (IST)",
+   "discovery_case": "new_repository",
+   "license": "MIT",
+   "maintenance_status": "active (85 commits, pushed 2026-12-31 IST)",
+   "last_activity": "2026-12-31",
+   "usefulness": 9,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Very young project; publicly launched on Show HN on 2026-12-31 IST",
+    "Some optional model packs are non-commercial or restricted; the MIT license covers the code",
+    "Alternatives: rclip, Immich, Tesseract"
+   ],
+   "metrics": {
+    "stars": 299,
+    "forks": 9,
+    "observed": "2027-01-01 05:08 IST"
+   },
+   "unverified": [
+    "author-reported accuracy, speed and token-saving benchmarks"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "RoanBrand/espix",
+   "category": "Operating systems / embedded systems",
+   "url": "https://github.com/RoanBrand/espix",
+   "one_liner": "Small Unix-like operating system for ESP32 microcontrollers, built on ESP-IDF, with SSH, processes, file sharing and a remote desktop.",
+   "created_or_released": "2026-08-20",
+   "date_type": "repo creation date (IST)",
+   "discovery_case": "exceptional_older_project",
+   "license": "MIT",
+   "maintenance_status": "active (1320 commits, pushed 2026-12-30 IST)",
+   "last_activity": "2026-12-30",
+   "usefulness": 8,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "Young system running only on ESP32-S3 and ESP32-S31; many features are limited on smaller boards",
+    "No firewall yet and the SSH server has not been audited",
+    "Alternatives: ESP-IDF, Zephyr, NuttX, Linux on ESP32"
+   ],
+   "metrics": {
+    "stars": 152,
+    "forks": 18,
+    "observed": "2027-01-01 05:09 IST"
+   },
+   "unverified": [
+    "compatibility of recompiled Linux programs across supported boards"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "chuanqisun/warp-stt",
+   "category": "Speech recognition / WebAssembly",
+   "url": "https://github.com/chuanqisun/warp-stt",
+   "one_liner": "Runs local multilingual speech recognition in the browser with a small runtime written directly in WebAssembly text format.",
+   "created_or_released": "2026-12-31",
+   "date_type": "repo creation date (IST)",
+   "discovery_case": "new_repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (25 commits, pushed 2027-01-01 IST)",
+   "last_activity": "2027-01-01",
+   "usefulness": 8,
+   "technical_quality": 9,
+   "originality": "Original project",
+   "limitations": [
+    "Bundled Whistle model supports seven European languages only",
+    "Early project with little adoption so far and no tagged releases",
+    "Alternatives: whisper.cpp, Transformers.js, moonshine"
+   ],
+   "metrics": {
+    "stars": 5,
+    "forks": 1,
+    "observed": "2027-01-01 05:08 IST"
+   },
+   "unverified": [
+    "transcription speed and accuracy",
+    "equivalence claims between half-duplex and batch modes"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "exoharness/firecracker-macos",
+   "category": "Virtualization / microVMs",
+   "url": "https://github.com/exoharness/firecracker-macos",
+   "one_liner": "Runs Firecracker microVMs natively on Apple Silicon Macs through Hypervisor.framework, without an enclosing Linux VM.",
+   "created_or_released": "2027-01-01",
+   "date_type": "repo creation date (IST)",
+   "discovery_case": "new_repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (7 commits, pushed 2027-01-01 IST)",
+   "last_activity": "2027-01-01",
+   "usefulness": 7,
+   "technical_quality": 9,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Adaptation of upstream Firecracker for local development only; no jailer or seccomp filters",
+    "Requires Apple Silicon and macOS 15 or newer; snapshots are not portable between Mac and Linux",
+    "Alternatives: Firecracker inside a Linux VM, Lima, QEMU, Apple container"
+   ],
+   "metrics": {
+    "stars": 10,
+    "forks": 1,
+    "observed": "2027-01-01 05:09 IST"
+   },
+   "unverified": [
+    "compatibility with Firecracker workloads beyond those used by Exo"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "minimaxir/qoolr",
+   "category": "Data encoding / visual codes",
+   "url": "https://github.com/minimaxir/qoolr",
+   "one_liner": "High-capacity color visual codes with Rust, Python, JavaScript and command-line libraries, designed to remain readable after distortion or damage.",
+   "created_or_released": "2026-12-31",
+   "date_type": "release date of v0.1.0 (IST)",
+   "discovery_case": "significant_release",
+   "license": "MIT",
+   "maintenance_status": "active (29 commits, pushed 2026-12-31 IST)",
+   "last_activity": "2026-12-31",
+   "usefulness": 6,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Cannot be decoded by normal QR code readers",
+    "Initial 0.1 release; bundled Font Awesome icons use separate OFL licenses",
+    "Alternatives: QR codes, Data Matrix, Aztec codes"
+   ],
+   "metrics": {
+    "stars": 32,
+    "forks": 1,
+    "observed": "2027-01-01 05:08 IST"
+   },
+   "unverified": [
+    "capacity and distortion-resistance claims in real-world printing and scanning"
+   ]
+  }
+ ]
+}
