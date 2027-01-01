@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-31T05:37:03+05:30",
+ "metadata_refreshed": "2027-01-01T05:41:54+05:30",
  "category": "🔌 APIs, MCP servers, and integrations",
  "category_id": "07-apis-mcp-servers-and-integrations",
  "repo_count": 20,
@@ -15,7 +15,7 @@
    "description": "A fast, keyboard-driven TUI API client & webhook inspector. No cloud, no Electron, 100% local-first.",
    "description_source": "github",
    "language": "Python",
-   "stars": 202,
+   "stars": 203,
    "archived": false,
    "metadata_status": "live"
   },
@@ -27,7 +27,7 @@
    "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
    "description_source": "github",
    "language": "Python",
-   "stars": 5200,
+   "stars": 5400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -48,7 +48,7 @@
    "url": "https://github.com/enterpilot/gomodel",
    "category": "🔌 APIs, MCP servers, and integrations",
    "category_id": "07-apis-mcp-servers-and-integrations",
-   "description": "AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemni-, and Anthropic-compatible API for OpenAI, Anthropic, Gemini, SpaceXSI, Ollama, vLLM and more. A LiteLLM alternative with observability, guardrails, streaming, intelligent routing, sticky sessions, failover, real-time logs, cost and usage tracking. Production ready.",
+   "description": "AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemini-, and Anthropic-compatible API for OpenAI, Anthropic, Gemini, SpaceXSI, Ollama, vLLM and more. A LiteLLM alternative with observability, guardrails, streaming, intelligent routing, sticky sessions, failover, real-time logs, cost and usage tracking. Production ready.",
    "description_source": "github",
    "language": "Go",
    "stars": 1500,
@@ -159,7 +159,7 @@
    "description": "The official Python SDK for Model Context Protocol servers and clients",
    "description_source": "github",
    "language": "Python",
-   "stars": 25300,
+   "stars": 25400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -243,7 +243,7 @@
    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "description_source": "github",
    "language": "Rust",
-   "stars": 42500,
+   "stars": 43100,
    "archived": false,
    "metadata_status": "live"
   }

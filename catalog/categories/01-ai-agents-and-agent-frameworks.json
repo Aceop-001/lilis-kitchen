@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-31T05:37:03+05:30",
+ "metadata_refreshed": "2027-01-01T05:41:54+05:30",
  "category": "🤖 AI agents and agent frameworks",
  "category_id": "01-ai-agents-and-agent-frameworks",
  "repo_count": 42,
@@ -27,7 +27,7 @@
    "description": "Stealth browser infrastructure for AI agents.",
    "description_source": "github",
    "language": "Python",
-   "stars": 124700,
+   "stars": 124800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -75,7 +75,7 @@
    "description": "MacOS & iOS simulators for AI agents, on Linux VMs (No GPU).",
    "description_source": "github",
    "language": "Rust",
-   "stars": 742,
+   "stars": 743,
    "archived": false,
    "metadata_status": "live"
   },
@@ -159,7 +159,7 @@
    "description": "An open-source Real-to-Sim-to-Real system for robot manipulation, from workcell reconstruction and simulated demonstrations to real-robot deployment.",
    "description_source": "github",
    "language": "Python",
-   "stars": 378,
+   "stars": 380,
    "archived": false,
    "metadata_status": "live"
   },
@@ -219,7 +219,7 @@
    "description": "Build resilient agents.",
    "description_source": "github",
    "language": "Python",
-   "stars": 47000,
+   "stars": 47100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -228,7 +228,7 @@
    "url": "https://github.com/letta-ai/letta",
    "category": "🤖 AI agents and agent frameworks",
    "category_id": "01-ai-agents-and-agent-frameworks",
-   "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.",
+   "description": "Build stateful agents: AI that can learn and self-improve over time.",
    "description_source": "github",
    "language": null,
    "stars": 25900,
@@ -255,7 +255,7 @@
    "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 7300,
+   "stars": 7500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -267,7 +267,7 @@
    "description": "Control your Mac by voice. An open-source alternative to OpenAI Skydive that runs on the Claude plan you already have, through your own Claude Code. Also with a ChatGPT plan or a model of your own. Your voice stays on your Mac. Written in Rust.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 220,
+   "stars": 223,
    "archived": false,
    "metadata_status": "live"
   },
@@ -351,7 +351,7 @@
    "description": "🙌 OpenHands: AI-Driven Development",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 96700,
+   "stars": 96800,
    "archived": false,
    "metadata_status": "live"
   },
@@ -387,7 +387,7 @@
    "description": "A browser built for agents - no focus stealing, a tiny footprint, all tabs in one view.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 323,
+   "stars": 324,
    "archived": false,
    "metadata_status": "live"
   },
@@ -435,7 +435,7 @@
    "description": "DSPy: The framework for programming—not prompting—language models",
    "description_source": "github",
    "language": "Python",
-   "stars": 39800,
+   "stars": 39900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -507,7 +507,7 @@
    "description": "OPAL: a reactive optimizer. A coding agent rewrites the optimizer while your model trains.",
    "description_source": "github",
    "language": "Python",
-   "stars": 497,
+   "stars": 498,
    "archived": false,
    "metadata_status": "live"
   }

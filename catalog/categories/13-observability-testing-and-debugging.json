@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2026-12-31T05:37:03+05:30",
+ "metadata_refreshed": "2027-01-01T05:41:54+05:30",
  "category": "🔍 Observability, testing, and debugging",
  "category_id": "13-observability-testing-and-debugging",
  "repo_count": 27,
@@ -63,7 +63,7 @@
    "description": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 493,
+   "stars": 494,
    "archived": false,
    "metadata_status": "live"
   },
@@ -75,7 +75,7 @@
    "description": "Find dependency-update combinations that break your tests in reproducible clean Python environments.",
    "description_source": "github",
    "language": "Python",
-   "stars": 263,
+   "stars": 264,
    "archived": false,
    "metadata_status": "live"
   },
@@ -159,7 +159,7 @@
    "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 39200,
+   "stars": 39300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -219,7 +219,7 @@
    "description": "The pytest framework makes it easy to write small tests, yet scales to support complex functional testing",
    "description_source": "github",
    "language": "Python",
-   "stars": 15100,
+   "stars": 15200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -231,7 +231,7 @@
    "description": "Ultra-low-resource drop-in Playwright alternative built for AI Agents",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 289,
+   "stars": 316,
    "archived": false,
    "metadata_status": "live"
   },
@@ -243,7 +243,7 @@
    "description": "Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores data in PostgreSQL or ClickHouse. Accepts OpenTelemetry data.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 763,
+   "stars": 764,
    "archived": false,
    "metadata_status": "live"
   },
