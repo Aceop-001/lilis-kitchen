@@ -1,0 +1,152 @@
+{
+ "date": "2027-01-02",
+ "source": "Lili daily Top 5 (checked: GitHub search API, GitHub daily and weekly trending pages, GitHub self-hosted topic search, GitHub repo/commit/release/license/readme API, HN Show HN and stories via Algolia, project sites, web search for Reddit and X; failed: Reddit JSON endpoints (403) and RSS, Reddit public mirrors, Arctic Shift and PullPush Reddit archives; no usable posts: Threads public search page, web search for X)",
+ "picks": [
+  {
+   "rank": 1,
+   "name": "watchgoose-dev/watchgoose",
+   "category": "Developer tools / filesystem watching",
+   "url": "https://github.com/watchgoose-dev/watchgoose",
+   "one_liner": "Cross-platform Rust filesystem watcher that provides an embeddable library and a daemon compatible with the Watchman protocol.",
+   "created_or_released": "2027-01-01",
+   "date_type": "repo creation date (IST)",
+   "discovery_case": "new_repository",
+   "license": "MPL-2.0",
+   "maintenance_status": "active (86 commits, pushed 2027-01-01 IST)",
+   "last_activity": "2027-01-01",
+   "usefulness": 9,
+   "technical_quality": 9,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "No release yet; must be built from source with Rust 1.95 or newer",
+    "Platform-specific gaps remain, including late or missed events on macOS and full crawls for vfat and exfat on Linux",
+    "Alternatives: Watchman, notify, inotify-tools"
+   ],
+   "metrics": {
+    "stars": 47,
+    "forks": 1,
+    "observed": "2027-01-02 05:13 IST"
+   },
+   "unverified": [
+    "correctness guarantees under workloads beyond the documented tests"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "anomalyco/blood-sound",
+   "category": "Audio / procedural sound synthesis",
+   "url": "https://github.com/anomalyco/blood-sound",
+   "one_liner": "Code-first sound studio that deterministically synthesizes physically modeled instruments, foley, voice and effects.",
+   "created_or_released": "2027-01-01",
+   "date_type": "repo creation date (IST)",
+   "discovery_case": "new_repository",
+   "license": "MIT",
+   "maintenance_status": "active (190 commits, pushed 2027-01-02 IST)",
+   "last_activity": "2027-01-02",
+   "usefulness": 8,
+   "technical_quality": 9,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Early 0.x release with no backward compatibility promised before 1.0; tied to Blood 0.0.30",
+    "Windows x86_64 and Intel macOS are waiting on upstream Blood support",
+    "Alternatives: SuperCollider, Csound, Faust, Pure Data"
+   ],
+   "metrics": {
+    "stars": 351,
+    "forks": 19,
+    "observed": "2027-01-02 05:13 IST"
+   },
+   "unverified": [
+    "perceived audio quality across the instrument and effects catalog"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "calebj0seph/yonder",
+   "category": "Developer tools / remote file synchronization",
+   "url": "https://github.com/calebj0seph/yonder",
+   "one_liner": "Rust tool that continuously syncs local directories to remote development machines over SSH and waits for pending changes before running remote commands.",
+   "created_or_released": "2027-01-01",
+   "date_type": "release date of v0.1.0 (IST)",
+   "discovery_case": "significant_release",
+   "license": "AGPL-3.0",
+   "maintenance_status": "active (188 commits, pushed 2027-01-01 IST)",
+   "last_activity": "2027-01-01",
+   "usefulness": 9,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Synchronization is one-way; edits made to synced files on the server can be overwritten",
+    "Initial 0.1.0 release; the server runs only on Linux and macOS and clients require non-interactive SSH login",
+    "Alternatives: Mutagen, Unison, rsync"
+   ],
+   "metrics": {
+    "stars": 6,
+    "forks": 0,
+    "observed": "2027-01-02 05:13 IST"
+   },
+   "unverified": [
+    "author-reported synchronization speed and benchmarks against other sync tools"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "hyp3rclaw/crayon-humans",
+   "category": "Creative tools / 3D characters",
+   "url": "https://github.com/hyp3rclaw/crayon-humans",
+   "one_liner": "Local browser-based 3D character creator with sculpting, cloth simulation, animations and export to Blender and game engines.",
+   "created_or_released": "2027-01-01",
+   "date_type": "repo creation date (IST)",
+   "discovery_case": "new_repository",
+   "license": "Apache-2.0",
+   "maintenance_status": "active (2 commits, pushed 2027-01-01 IST)",
+   "last_activity": "2027-01-01",
+   "usefulness": 8,
+   "technical_quality": 8,
+   "originality": "Meaningful variation",
+   "limitations": [
+    "Requires Node.js 20 or newer; files take about 280 MB",
+    "Art and exported characters are CC BY 4.0, and the Blender add-on is GPL 3.0 or later; the rest of the code is Apache-2.0",
+    "Very early public repository with few commits",
+    "Alternatives: MakeHuman, Blender, VRoid Studio"
+   ],
+   "metrics": {
+    "stars": 182,
+    "forks": 34,
+    "observed": "2027-01-02 05:13 IST"
+   },
+   "unverified": [
+    "animation count, cloth simulation quality and compatibility with every export target"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "yigit-art/quartile",
+   "category": "Programming languages / data processing",
+   "url": "https://github.com/yigit-art/quartile",
+   "one_liner": "Compiled data-processing language that checks scripts against the actual columns, types and missing values of input data before running them.",
+   "created_or_released": "2027-01-01",
+   "date_type": "repo creation date (IST)",
+   "discovery_case": "new_repository",
+   "license": "MIT OR Apache-2.0",
+   "maintenance_status": "active (60 commits, pushed 2027-01-01 IST)",
+   "last_activity": "2027-01-01",
+   "usefulness": 7,
+   "technical_quality": 8,
+   "originality": "Original project",
+   "limitations": [
+    "Pre-alpha language that will change; authors say it is not ready for work that matters",
+    "Very little adoption so far",
+    "Alternatives: pandas with Pandera, Polars, DuckDB"
+   ],
+   "metrics": {
+    "stars": 4,
+    "forks": 5,
+    "observed": "2027-01-02 05:13 IST"
+   },
+   "unverified": [
+    "performance compared with established data tools"
+   ]
+  }
+ ]
+}
