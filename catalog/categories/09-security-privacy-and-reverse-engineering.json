@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2027-01-01T05:41:54+05:30",
+ "metadata_refreshed": "2027-01-02T05:40:33+05:30",
  "category": "🔐 Security, privacy, and reverse engineering",
  "category_id": "09-security-privacy-and-reverse-engineering",
  "repo_count": 65,
@@ -27,7 +27,7 @@
    "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
    "description_source": "github",
    "language": "Go",
-   "stars": 2900,
+   "stars": 3000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -63,7 +63,7 @@
    "description": "Open source firewall and network monitor for macOS.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 368,
+   "stars": 372,
    "archived": false,
    "metadata_status": "live"
   },
@@ -87,7 +87,7 @@
    "description": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 619,
+   "stars": 690,
    "archived": false,
    "metadata_status": "live"
   },
@@ -99,7 +99,7 @@
    "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
    "description_source": "github",
    "language": "Rust",
-   "stars": 73600,
+   "stars": 73700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -135,7 +135,7 @@
    "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
    "description_source": "github",
    "language": "Python",
-   "stars": 830,
+   "stars": 831,
    "archived": false,
    "metadata_status": "live"
   },
@@ -147,7 +147,7 @@
    "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 981,
+   "stars": 986,
    "archived": false,
    "metadata_status": "live"
   },
@@ -183,7 +183,7 @@
    "description": "Real time event intelligence, fraud and risk decisioning for financial behavior.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 295,
+   "stars": 296,
    "archived": false,
    "metadata_status": "live"
   },
@@ -207,7 +207,7 @@
    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "description_source": "github",
    "language": "Python",
-   "stars": 14800,
+   "stars": 15000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -231,7 +231,7 @@
    "description": "Nintendo Switch userland code execution using Civilization 7 game cartridge",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 816,
+   "stars": 817,
    "archived": false,
    "metadata_status": "live"
   },
@@ -255,7 +255,7 @@
    "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
    "description_source": "github",
    "language": "C++",
-   "stars": 910,
+   "stars": 909,
    "archived": false,
    "metadata_status": "live"
   },
@@ -291,7 +291,7 @@
    "description": "AI-first external attack surface assessment with continuous discovery, evidence-based vulnerability validation, and developer-agent MCP integration.",
    "description_source": "github",
    "language": "Python",
-   "stars": 978,
+   "stars": 985,
    "archived": false,
    "metadata_status": "live"
   },
@@ -327,7 +327,7 @@
    "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
    "description_source": "github",
    "language": "C#",
-   "stars": 5400,
+   "stars": 5600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -351,7 +351,7 @@
    "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
    "description_source": "github",
    "language": "Python",
-   "stars": 23300,
+   "stars": 23500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -375,7 +375,7 @@
    "description": "KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.",
    "description_source": "github",
    "language": "C++",
-   "stars": 31000,
+   "stars": 31100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -387,7 +387,7 @@
    "description": "See and operate an unmodified iPhone from a Linux PC: AirPlay mirror in, Bluetooth HID mouse/keyboard out, plus a CLI and skill for agents.",
    "description_source": "github",
    "language": "Python",
-   "stars": 764,
+   "stars": 765,
    "archived": false,
    "metadata_status": "live"
   },
@@ -396,10 +396,10 @@
    "url": "https://github.com/manifold-security/chicane",
    "category": "🔐 Security, privacy, and reverse engineering",
    "category_id": "09-security-privacy-and-reverse-engineering",
-   "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+   "description": "Deception proxy & honeypot for AI attackers. Trap autonomous agents in infinite labyrinths, canary creds & shadow writes (0 false positives in our tests, $0 defender LLM cost).",
    "description_source": "github",
    "language": "Go",
-   "stars": 293,
+   "stars": 347,
    "archived": false,
    "metadata_status": "live"
   },
@@ -411,7 +411,7 @@
    "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
    "description_source": "github",
    "language": "Python",
-   "stars": 48200,
+   "stars": 48300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -423,7 +423,7 @@
    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
    "description_source": "github",
    "language": "Kotlin",
-   "stars": 3300,
+   "stars": 3600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -435,7 +435,7 @@
    "description": "Ghidra is a software reverse engineering (SRE) framework",
    "description_source": "github",
    "language": "Java",
-   "stars": 104500,
+   "stars": 104700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -459,7 +459,7 @@
    "description": "the LLM vulnerability scanner",
    "description_source": "github",
    "language": "Python",
-   "stars": 13800,
+   "stars": 13900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -639,7 +639,7 @@
    "description": "Craft Anything: understand how any software works, and craft your own.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 57900,
+   "stars": 58500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -663,7 +663,7 @@
    "description": "Theorem statements about OSS-Fuzz fuzz targets as compiled RISC-V binaries, and machine-checked Rocq proofs of them",
    "description_source": "github",
    "language": "Rocq Prover",
-   "stars": 252,
+   "stars": 253,
    "archived": false,
    "metadata_status": "live"
   },
@@ -687,7 +687,7 @@
    "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
    "description_source": "github",
    "language": "C++",
-   "stars": 24800,
+   "stars": 25600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -735,7 +735,7 @@
    "description": "The Meta Quest emulator. Play the Quest games you own on PC, Steam Frame, Pimax, Pico, & more.",
    "description_source": "github",
    "language": "C++",
-   "stars": 609,
+   "stars": 612,
    "archived": false,
    "metadata_status": "live"
   },
@@ -747,7 +747,7 @@
    "description": "VMProtect devirtualizer: turns virtualized functions of x64 programs back into native code and writes a working exe. Works on VMProtect 3.8 - 3.10.",
    "description_source": "github",
    "language": "C++",
-   "stars": 236,
+   "stars": 247,
    "archived": false,
    "metadata_status": "live"
   },

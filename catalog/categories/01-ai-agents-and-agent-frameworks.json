@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2027-01-01T05:41:54+05:30",
+ "metadata_refreshed": "2027-01-02T05:40:33+05:30",
  "category": "🤖 AI agents and agent frameworks",
  "category_id": "01-ai-agents-and-agent-frameworks",
  "repo_count": 42,
@@ -51,7 +51,7 @@
    "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
    "description_source": "github",
    "language": "Python",
-   "stars": 62400,
+   "stars": 62500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -75,7 +75,7 @@
    "description": "MacOS & iOS simulators for AI agents, on Linux VMs (No GPU).",
    "description_source": "github",
    "language": "Rust",
-   "stars": 743,
+   "stars": 745,
    "archived": false,
    "metadata_status": "live"
   },
@@ -252,10 +252,10 @@
    "url": "https://github.com/lymvista/deskdive",
    "category": "🤖 AI agents and agent frameworks",
    "category_id": "01-ai-agents-and-agent-frameworks",
-   "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+   "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 7500,
+   "stars": 7600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -267,7 +267,7 @@
    "description": "Control your Mac by voice. An open-source alternative to OpenAI Skydive that runs on the Claude plan you already have, through your own Claude Code. Also with a ChatGPT plan or a model of your own. Your voice stays on your Mac. Written in Rust.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 223,
+   "stars": 240,
    "archived": false,
    "metadata_status": "live"
   },
@@ -279,7 +279,7 @@
    "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 30400,
+   "stars": 30500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -291,7 +291,7 @@
    "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
    "description_source": "github",
    "language": "Python",
-   "stars": 71200,
+   "stars": 71300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -363,7 +363,7 @@
    "description": "The harness of Open Math OS, infrastructure for Math 2.0. Built for everyday math research.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 290,
+   "stars": 291,
    "archived": false,
    "metadata_status": "live"
   },
@@ -435,7 +435,7 @@
    "description": "DSPy: The framework for programming—not prompting—language models",
    "description_source": "github",
    "language": "Python",
-   "stars": 39900,
+   "stars": 40100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -483,7 +483,7 @@
    "description": "Open Factory Spec is an open, declarative specification for building software factories.",
    "description_source": "github",
    "language": null,
-   "stars": 2000,
+   "stars": 2200,
    "archived": false,
    "metadata_status": "live"
   },

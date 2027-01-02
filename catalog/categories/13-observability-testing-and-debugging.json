@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2027-01-01T05:41:54+05:30",
+ "metadata_refreshed": "2027-01-02T05:40:33+05:30",
  "category": "🔍 Observability, testing, and debugging",
  "category_id": "13-observability-testing-and-debugging",
  "repo_count": 27,
@@ -63,7 +63,7 @@
    "description": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 494,
+   "stars": 496,
    "archived": false,
    "metadata_status": "live"
   },
@@ -75,7 +75,7 @@
    "description": "Find dependency-update combinations that break your tests in reproducible clean Python environments.",
    "description_source": "github",
    "language": "Python",
-   "stars": 264,
+   "stars": 266,
    "archived": false,
    "metadata_status": "live"
   },
@@ -171,7 +171,7 @@
    "description": "Open one URL in Firefox, Chromium, Epiphany and more side by side, each a real browser in its own Linux VM running in WebAssembly in your tab. A static page, no server.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 191,
+   "stars": 192,
    "archived": false,
    "metadata_status": "live"
   },
@@ -228,10 +228,10 @@
    "url": "https://github.com/raihankhan-rk/bloodwright",
    "category": "🔍 Observability, testing, and debugging",
    "category_id": "13-observability-testing-and-debugging",
-   "description": "Ultra-low-resource drop-in Playwright alternative built for AI Agents",
+   "description": "A fast, low-resource drop-in Playwright alternative built for AI agents.",
    "description_source": "github",
    "language": "JavaScript",
-   "stars": 316,
+   "stars": 333,
    "archived": false,
    "metadata_status": "live"
   },
@@ -243,7 +243,7 @@
    "description": "Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores data in PostgreSQL or ClickHouse. Accepts OpenTelemetry data.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 764,
+   "stars": 765,
    "archived": false,
    "metadata_status": "live"
   },
@@ -267,7 +267,7 @@
    "description": "A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights for NVIDIA, AMD, and Intel GPUs (plus Huawei Ascend on Linux).",
    "description_source": "github",
    "language": "Python",
-   "stars": 4200,
+   "stars": 4300,
    "archived": false,
    "metadata_status": "live"
   },

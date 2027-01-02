@@ -2,10 +2,10 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2027-01-01T05:41:54+05:30",
+ "metadata_refreshed": "2027-01-02T05:40:33+05:30",
  "category": "🐚 Useful command-line tools and small utilities",
  "category_id": "16-useful-command-line-tools-and-small-utilities",
- "repo_count": 71,
+ "repo_count": 72,
  "repositories": [
   {
    "name": "ajeetdsouza/zoxide",
@@ -27,7 +27,19 @@
    "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
    "description_source": "github",
    "language": null,
-   "stars": 985,
+   "stars": 2100,
+   "archived": false,
+   "metadata_status": "live"
+  },
+  {
+   "name": "anomalyco/blood-sound",
+   "url": "https://github.com/anomalyco/blood-sound",
+   "category": "🐚 Useful command-line tools and small utilities",
+   "category_id": "16-useful-command-line-tools-and-small-utilities",
+   "description": "A code-first sound studio written in Blood",
+   "description_source": "github",
+   "language": "C",
+   "stars": 355,
    "archived": false,
    "metadata_status": "live"
   },
@@ -39,7 +51,7 @@
    "description": "A code-first film studio written in Blood",
    "description_source": "github",
    "language": "C",
-   "stars": 8500,
+   "stars": 9100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -51,7 +63,7 @@
    "description": "Local voice dictation for mac, windows and linux",
    "description_source": "github",
    "language": "Rust",
-   "stars": 12700,
+   "stars": 12900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -63,7 +75,7 @@
    "description": "Notifications for Wayland that look like they belong on a computer from this decade. Drawn with Rune.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 283,
+   "stars": 284,
    "archived": false,
    "metadata_status": "live"
   },
@@ -135,7 +147,7 @@
    "description": "High-performance archive(r) written in Rust with language bindings for C, C++, C#, Go, Java, Python, Lua, Swift and node.js",
    "description_source": "github",
    "language": "Rust",
-   "stars": 99,
+   "stars": 98,
    "archived": false,
    "metadata_status": "live"
   },
@@ -159,7 +171,7 @@
    "description": "KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (v1.10.0, 448 KB–2.1 MB, macOS/Win/Linux/UOS)｜官网 kurocat.cc：纯原生桌面打字猫、145+ 皮肤与 11 插件",
    "description_source": "github",
    "language": "C++",
-   "stars": 1200,
+   "stars": 1300,
    "archived": false,
    "metadata_status": "live"
   },
@@ -195,7 +207,7 @@
    "description": "A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches.",
    "description_source": "github",
    "language": "Shell",
-   "stars": 526,
+   "stars": 570,
    "archived": false,
    "metadata_status": "live"
   },
@@ -219,7 +231,7 @@
    "description": "A cross-platform digital audio workstation with a real-time C++ engine and a GPU-drawn Rust interface.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 368,
+   "stars": 370,
    "archived": false,
    "metadata_status": "live"
   },
@@ -279,7 +291,7 @@
    "description": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device.",
    "description_source": "github",
    "language": "Objective-C++",
-   "stars": 699,
+   "stars": 700,
    "archived": false,
    "metadata_status": "live"
   },
@@ -291,7 +303,7 @@
    "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
    "description_source": "github",
    "language": "C",
-   "stars": 71400,
+   "stars": 71500,
    "archived": false,
    "metadata_status": "live"
   },
@@ -303,7 +315,7 @@
    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
    "description_source": "github",
    "language": "Rust",
-   "stars": 14200,
+   "stars": 15400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -315,7 +327,7 @@
    "description": "Open source battle.net client for Linux. Not affiliated with Blizzard Ent.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 344,
+   "stars": 350,
    "archived": false,
    "metadata_status": "live"
   },
@@ -327,7 +339,7 @@
    "description": "Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem",
    "description_source": "github",
    "language": "Rust",
-   "stars": 596,
+   "stars": 597,
    "archived": false,
    "metadata_status": "live"
   },
@@ -339,7 +351,7 @@
    "description": "Smaller images, same picture. Compress PNGs to PNG or WebP with automatic quality. PNG output is 8–12% smaller than TinyPNG at equal quality on the median image. Command line and browser.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 629,
+   "stars": 630,
    "archived": false,
    "metadata_status": "live"
   },
@@ -351,7 +363,7 @@
    "description": "An ExpressLRS receiver with no radio chip",
    "description_source": "github",
    "language": "C",
-   "stars": 212,
+   "stars": 218,
    "archived": false,
    "metadata_status": "live"
   },
@@ -375,7 +387,7 @@
    "description": "A tool to generate normal maps from any sprite and animated sprite sheet.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 927,
+   "stars": 929,
    "archived": false,
    "metadata_status": "live"
   },
@@ -387,7 +399,7 @@
    "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
    "description_source": "github",
    "language": "Python",
-   "stars": 3900,
+   "stars": 4000,
    "archived": false,
    "metadata_status": "live"
   },
@@ -435,7 +447,7 @@
    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
    "description_source": "github",
    "language": "C",
-   "stars": 12500,
+   "stars": 12600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -447,7 +459,7 @@
    "description": "Papero’s browser-based scan restoration engine. Straighten pages, correct perspective, soften shadows and match margins in TypeScript.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 168,
+   "stars": 170,
    "archived": false,
    "metadata_status": "live"
   },
@@ -483,7 +495,7 @@
    "description": "A ⌘Space launcher for the Mac, drawn by nanoui: apps, math, Google suggestions with results in the panel, Grok and X",
    "description_source": "github",
    "language": "Zig",
-   "stars": 424,
+   "stars": 425,
    "archived": false,
    "metadata_status": "live"
   },
@@ -519,7 +531,7 @@
    "description": "Truly independent web browser",
    "description_source": "github",
    "language": "Rust",
-   "stars": 73300,
+   "stars": 73600,
    "archived": false,
    "metadata_status": "live"
   },
@@ -531,7 +543,7 @@
    "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 21800,
+   "stars": 22400,
    "archived": false,
    "metadata_status": "live"
   },
@@ -567,7 +579,7 @@
    "description": "Engines you can drive from your terminal. Every sound is simulated live in C++",
    "description_source": "github",
    "language": "C++",
-   "stars": 653,
+   "stars": 662,
    "archived": false,
    "metadata_status": "live"
   },
@@ -591,7 +603,7 @@
    "description": "QR-like color codes that hold kilobytes and survive photos, damage and cropping.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 32,
+   "stars": 36,
    "archived": false,
    "metadata_status": "live"
   },
@@ -603,7 +615,7 @@
    "description": "OBS Studio - Free and open source software for live streaming and screen recording",
    "description_source": "github",
    "language": "C",
-   "stars": 82100,
+   "stars": 82200,
    "archived": false,
    "metadata_status": "live"
   },
@@ -615,7 +627,7 @@
    "description": "read the color of anything you hold to your macbook's screen, with the camera off",
    "description_source": "github",
    "language": "Swift",
-   "stars": 619,
+   "stars": 622,
    "archived": false,
    "metadata_status": "live"
   },
@@ -651,7 +663,7 @@
    "description": "A cat(1) clone with wings.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 62000,
+   "stars": 62100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -711,7 +723,7 @@
    "description": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
    "description_source": "github",
    "language": "Rust",
-   "stars": 308,
+   "stars": 423,
    "archived": false,
    "metadata_status": "live"
   },
@@ -783,7 +795,7 @@
    "description": "IFTTT for creative files: deterministic conversion & pipelines across 90 formats (Rust CLI, WASM, Tauri v2)",
    "description_source": "github",
    "language": "Rust",
-   "stars": 99,
+   "stars": 101,
    "archived": false,
    "metadata_status": "live"
   },
@@ -807,7 +819,7 @@
    "description": "A feature-rich command-line audio/video downloader",
    "description_source": "github",
    "language": "Python",
-   "stars": 219900,
+   "stars": 220100,
    "archived": false,
    "metadata_status": "live"
   },
@@ -831,7 +843,7 @@
    "description": "Round car gauge for an ESP32-S3 AMOLED display: sixteen faces, OBD data over Bluetooth LE, and an offline OpenStreetMap map",
    "description_source": "github",
    "language": "C",
-   "stars": 139,
+   "stars": 145,
    "archived": false,
    "metadata_status": "live"
   },
@@ -843,7 +855,7 @@
    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
    "description_source": "github",
    "language": "Python",
-   "stars": 25800,
+   "stars": 25900,
    "archived": false,
    "metadata_status": "live"
   },
@@ -855,7 +867,7 @@
    "description": "Feels great. Weighs nothing. The lightweight browser for Mac.",
    "description_source": "github",
    "language": "Swift",
-   "stars": 482,
+   "stars": 485,
    "archived": false,
    "metadata_status": "live"
   }

@@ -2,7 +2,7 @@
  "schema_version": 1,
  "project": "Lili's Kitchen",
  "source": "https://github.com/Aceop-001/lilis-kitchen",
- "metadata_refreshed": "2027-01-01T05:41:54+05:30",
+ "metadata_refreshed": "2027-01-02T05:40:33+05:30",
  "category": "📊 Data engineering and analytics",
  "category_id": "14-data-engineering-and-analytics",
  "repo_count": 23,
@@ -87,7 +87,7 @@
    "description": "Turn messy HTML and text-based PDF tables into clean JSON with a 39 KB model. Runs offline in Node.js and browsers. No API key required.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 232,
+   "stars": 235,
    "archived": false,
    "metadata_status": "live"
   },
@@ -147,7 +147,7 @@
    "description": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
    "description_source": "github",
    "language": "TypeScript",
-   "stars": 670,
+   "stars": 717,
    "archived": false,
    "metadata_status": "live"
   },
